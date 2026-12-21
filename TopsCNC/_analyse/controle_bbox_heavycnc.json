@@ -1,0 +1,1861 @@
+{
+ "n_objets": 1209,
+ "n_composants": 96,
+ "invalides": [],
+ "composants": {
+  "PIED_AVG": {
+   "bbox": [
+    -0.0,
+    -0.0,
+    165.0,
+    60.0,
+    60.0,
+    1165.0
+   ],
+   "vol": 974503.9,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "SEM_AVG": {
+   "bbox": [
+    -14.975,
+    -15.0,
+    145.0,
+    75.025,
+    75.0,
+    165.0
+   ],
+   "vol": 97991.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROUE_AVG": {
+   "bbox": [
+    -10.0,
+    -10.0,
+    0.0,
+    70.0,
+    70.0,
+    145.0
+   ],
+   "vol": 928000.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PIED_AVD": {
+   "bbox": [
+    1560.0,
+    -0.0,
+    165.0,
+    1620.0,
+    60.0,
+    1165.0
+   ],
+   "vol": 974503.9,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "SEM_AVD": {
+   "bbox": [
+    1545.025,
+    -15.0,
+    145.0,
+    1635.025,
+    75.0,
+    165.0
+   ],
+   "vol": 97991.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROUE_AVD": {
+   "bbox": [
+    1550.0,
+    -10.0,
+    0.0,
+    1630.0,
+    70.0,
+    145.0
+   ],
+   "vol": 928000.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PIED_ARG": {
+   "bbox": [
+    -0.0,
+    1560.0,
+    165.0,
+    60.0,
+    1620.0,
+    1165.0
+   ],
+   "vol": 974503.9,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "SEM_ARG": {
+   "bbox": [
+    -14.975,
+    1545.0,
+    145.0,
+    75.025,
+    1635.0,
+    165.0
+   ],
+   "vol": 97991.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROUE_ARG": {
+   "bbox": [
+    -10.0,
+    1550.0,
+    0.0,
+    70.0,
+    1630.0,
+    145.0
+   ],
+   "vol": 928000.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PIED_ARD": {
+   "bbox": [
+    1560.0,
+    1560.0,
+    165.0,
+    1620.0,
+    1620.0,
+    1165.0
+   ],
+   "vol": 974503.9,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "SEM_ARD": {
+   "bbox": [
+    1545.025,
+    1545.0,
+    145.0,
+    1635.025,
+    1635.0,
+    165.0
+   ],
+   "vol": 97991.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROUE_ARD": {
+   "bbox": [
+    1550.0,
+    1550.0,
+    0.0,
+    1630.0,
+    1630.0,
+    145.0
+   ],
+   "vol": 928000.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "TRAV_G": {
+   "bbox": [
+    15.0,
+    60.0,
+    265.0,
+    45.0,
+    1560.0,
+    295.0
+   ],
+   "vol": 502779.3,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "TRAV_D": {
+   "bbox": [
+    1575.0,
+    60.0,
+    265.0,
+    1605.0,
+    1560.0,
+    295.0
+   ],
+   "vol": 502779.3,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "TRAV_AV": {
+   "bbox": [
+    60.0,
+    15.0,
+    265.0,
+    1560.0,
+    45.0,
+    295.0
+   ],
+   "vol": 502779.3,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "TRAV_AR": {
+   "bbox": [
+    60.0,
+    1575.0,
+    265.0,
+    1560.0,
+    1605.0,
+    295.0
+   ],
+   "vol": 502779.3,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "CHAP_AV": {
+   "bbox": [
+    -0.0,
+    -0.0,
+    1165.0,
+    1620.0,
+    60.0,
+    1195.0
+   ],
+   "vol": 965394.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "CHAP_AR": {
+   "bbox": [
+    -0.0,
+    1560.0,
+    1165.0,
+    1620.0,
+    1620.0,
+    1195.0
+   ],
+   "vol": 965394.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "LATTE_1": {
+   "bbox": [
+    0.0,
+    295.0,
+    1165.0,
+    1620.0,
+    325.0,
+    1195.0
+   ],
+   "vol": 543001.7,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "LATTE_2": {
+   "bbox": [
+    0.0,
+    545.0,
+    1165.0,
+    1620.0,
+    575.0,
+    1195.0
+   ],
+   "vol": 543001.7,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "LATTE_3": {
+   "bbox": [
+    0.0,
+    795.0,
+    1165.0,
+    1620.0,
+    825.0,
+    1195.0
+   ],
+   "vol": 543001.7,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "LATTE_4": {
+   "bbox": [
+    0.0,
+    1045.0,
+    1165.0,
+    1620.0,
+    1075.0,
+    1195.0
+   ],
+   "vol": 543001.7,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "LATTE_5": {
+   "bbox": [
+    0.0,
+    1295.0,
+    1165.0,
+    1620.0,
+    1325.0,
+    1195.0
+   ],
+   "vol": 543001.7,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "MDF": {
+   "bbox": [
+    120.0,
+    60.0,
+    1195.0,
+    1500.0,
+    1560.0,
+    1213.0
+   ],
+   "vol": 37260000.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PY_Ge": {
+   "bbox": [
+    -0.0,
+    -0.0,
+    1195.0,
+    30.0,
+    1620.0,
+    1255.0
+   ],
+   "vol": 965394.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PY_Gi": {
+   "bbox": [
+    90.0,
+    -0.0,
+    1195.0,
+    120.0,
+    1620.0,
+    1255.0
+   ],
+   "vol": 965394.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "RAILY_G1": {
+   "bbox": [
+    5.0,
+    120.0,
+    1255.0,
+    25.0,
+    1620.0,
+    1272.5
+   ],
+   "vol": 525000.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PATY_G1a": {
+   "bbox": [
+    -7.0,
+    749.0,
+    1259.6,
+    37.0,
+    826.5,
+    1285.0
+   ],
+   "vol": 65918.7,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "PATY_G1b": {
+   "bbox": [
+    -7.0,
+    913.5,
+    1259.6,
+    37.0,
+    991.0,
+    1285.0
+   ],
+   "vol": 65918.7,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "RAILY_G2": {
+   "bbox": [
+    95.0,
+    120.0,
+    1255.0,
+    115.0,
+    1620.0,
+    1272.5
+   ],
+   "vol": 525000.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PATY_G2a": {
+   "bbox": [
+    83.0,
+    749.0,
+    1259.6,
+    127.0,
+    826.5,
+    1285.0
+   ],
+   "vol": 65918.7,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "PATY_G2b": {
+   "bbox": [
+    83.0,
+    913.5,
+    1259.6,
+    127.0,
+    991.0,
+    1285.0
+   ],
+   "vol": 65918.7,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "VISY_G": {
+   "bbox": [
+    52.0,
+    128.0,
+    1217.0,
+    68.0,
+    1628.0,
+    1233.0
+   ],
+   "vol": 301592.9,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ECY_G": {
+   "bbox": [
+    34.0,
+    850.0,
+    1205.0,
+    86.0,
+    890.0,
+    1245.0
+   ],
+   "vol": 74543.0,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "YKART_G": {
+   "bbox": [
+    -12.0,
+    750.0,
+    1285.0,
+    132.0,
+    990.0,
+    1305.0
+   ],
+   "vol": 668542.8,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "DSGY_G": {
+   "bbox": [
+    33.0,
+    838.0,
+    1245.0,
+    87.0,
+    902.0,
+    1285.0
+   ],
+   "vol": 126928.3,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "MOTY_G": {
+   "bbox": [
+    -0.0,
+    12.0,
+    1195.0,
+    120.0,
+    120.0,
+    1270.0
+   ],
+   "vol": 328132.7,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "MOTY2_G": {
+   "bbox": [
+    37.5,
+    120.0,
+    1202.5,
+    82.5,
+    130.0,
+    1247.5
+   ],
+   "vol": 10205.8,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "NEMAY_G": {
+   "bbox": [
+    31.8,
+    -68.0,
+    1196.8,
+    88.2,
+    44.0,
+    1253.2
+   ],
+   "vol": 356267.5,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ENDY_G": {
+   "bbox": [
+    0.0,
+    1620.0,
+    1195.25,
+    120.0,
+    1654.0,
+    1254.75
+   ],
+   "vol": 110160.6,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "BASE_G": {
+   "bbox": [
+    30.0,
+    750.0,
+    1305.0,
+    90.0,
+    990.0,
+    1335.0
+   ],
+   "vol": 143021.4,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "MONT_G1": {
+   "bbox": [
+    30.0,
+    840.0,
+    1335.0,
+    60.0,
+    900.0,
+    1660.0
+   ],
+   "vol": 193674.8,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "MONT_G2": {
+   "bbox": [
+    60.0,
+    840.0,
+    1335.0,
+    90.0,
+    900.0,
+    1660.0
+   ],
+   "vol": 193674.8,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PY_De": {
+   "bbox": [
+    1500.0,
+    -0.0,
+    1195.0,
+    1530.0,
+    1620.0,
+    1255.0
+   ],
+   "vol": 965394.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PY_Di": {
+   "bbox": [
+    1590.0,
+    -0.0,
+    1195.0,
+    1620.0,
+    1620.0,
+    1255.0
+   ],
+   "vol": 965394.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "RAILY_D1": {
+   "bbox": [
+    1505.0,
+    120.0,
+    1255.0,
+    1525.0,
+    1620.0,
+    1272.5
+   ],
+   "vol": 525000.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PATY_D1a": {
+   "bbox": [
+    1493.0,
+    749.0,
+    1259.6,
+    1537.0,
+    826.5,
+    1285.0
+   ],
+   "vol": 65918.7,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "PATY_D1b": {
+   "bbox": [
+    1493.0,
+    913.5,
+    1259.6,
+    1537.0,
+    991.0,
+    1285.0
+   ],
+   "vol": 65918.7,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "RAILY_D2": {
+   "bbox": [
+    1595.0,
+    120.0,
+    1255.0,
+    1615.0,
+    1620.0,
+    1272.5
+   ],
+   "vol": 525000.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PATY_D2a": {
+   "bbox": [
+    1583.0,
+    749.0,
+    1259.6,
+    1627.0,
+    826.5,
+    1285.0
+   ],
+   "vol": 65918.7,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "PATY_D2b": {
+   "bbox": [
+    1583.0,
+    913.5,
+    1259.6,
+    1627.0,
+    991.0,
+    1285.0
+   ],
+   "vol": 65918.7,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "VISY_D": {
+   "bbox": [
+    1552.0,
+    128.0,
+    1217.0,
+    1568.0,
+    1628.0,
+    1233.0
+   ],
+   "vol": 301592.9,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ECY_D": {
+   "bbox": [
+    1534.0,
+    850.0,
+    1205.0,
+    1586.0,
+    890.0,
+    1245.0
+   ],
+   "vol": 74543.0,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "YKART_D": {
+   "bbox": [
+    1488.0,
+    750.0,
+    1285.0,
+    1632.0,
+    990.0,
+    1305.0
+   ],
+   "vol": 668542.8,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "DSGY_D": {
+   "bbox": [
+    1533.0,
+    838.0,
+    1245.0,
+    1587.0,
+    902.0,
+    1285.0
+   ],
+   "vol": 126928.3,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "MOTY_D": {
+   "bbox": [
+    1500.0,
+    12.0,
+    1195.0,
+    1620.0,
+    120.0,
+    1270.0
+   ],
+   "vol": 328132.7,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "MOTY2_D": {
+   "bbox": [
+    1537.5,
+    120.0,
+    1202.5,
+    1582.5,
+    130.0,
+    1247.5
+   ],
+   "vol": 10205.8,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "NEMAY_D": {
+   "bbox": [
+    1531.8,
+    -68.0,
+    1196.8,
+    1588.2,
+    44.0,
+    1253.2
+   ],
+   "vol": 356267.5,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ENDY_D": {
+   "bbox": [
+    1500.0,
+    1620.0,
+    1195.25,
+    1620.0,
+    1654.0,
+    1254.75
+   ],
+   "vol": 110160.6,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "BASE_D": {
+   "bbox": [
+    1530.0,
+    750.0,
+    1305.0,
+    1590.0,
+    990.0,
+    1335.0
+   ],
+   "vol": 143021.4,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "MONT_D1": {
+   "bbox": [
+    1530.0,
+    840.0,
+    1335.0,
+    1560.0,
+    900.0,
+    1660.0
+   ],
+   "vol": 193674.8,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "MONT_D2": {
+   "bbox": [
+    1560.0,
+    840.0,
+    1335.0,
+    1590.0,
+    900.0,
+    1660.0
+   ],
+   "vol": 193674.8,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "POUTRE_H": {
+   "bbox": [
+    0.0,
+    900.0,
+    1600.0,
+    1620.0,
+    960.0,
+    1660.0
+   ],
+   "vol": 1578696.4,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "POUTRE_B": {
+   "bbox": [
+    0.0,
+    900.0,
+    1510.0,
+    1620.0,
+    960.0,
+    1570.0
+   ],
+   "vol": 1578696.4,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "RAILX_H": {
+   "bbox": [
+    120.0,
+    905.0,
+    1660.0,
+    1620.0,
+    925.0,
+    1677.5
+   ],
+   "vol": 525000.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "RAILX_B": {
+   "bbox": [
+    120.0,
+    905.0,
+    1492.5,
+    1620.0,
+    925.0,
+    1510.0
+   ],
+   "vol": 525000.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PATX_Ha": {
+   "bbox": [
+    746.0,
+    893.0,
+    1664.6,
+    823.5,
+    937.0,
+    1690.0
+   ],
+   "vol": 65918.7,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "PATX_Ba": {
+   "bbox": [
+    746.0,
+    893.0,
+    1480.0,
+    823.5,
+    937.0,
+    1505.4
+   ],
+   "vol": 65902.9,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "PATX_Hb": {
+   "bbox": [
+    834.0,
+    893.0,
+    1664.6,
+    911.5,
+    937.0,
+    1690.0
+   ],
+   "vol": 65918.7,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "PATX_Bb": {
+   "bbox": [
+    834.0,
+    893.0,
+    1480.0,
+    911.5,
+    937.0,
+    1505.4
+   ],
+   "vol": 65902.9,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "CONX_H": {
+   "bbox": [
+    753.75,
+    862.0,
+    1690.0,
+    903.75,
+    940.0,
+    1735.0
+   ],
+   "vol": 273498.3,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "CONX_B": {
+   "bbox": [
+    753.75,
+    862.0,
+    1435.0,
+    903.75,
+    940.0,
+    1480.0
+   ],
+   "vol": 273498.3,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "VISX": {
+   "bbox": [
+    128.0,
+    922.0,
+    1577.0,
+    1628.0,
+    938.0,
+    1593.0
+   ],
+   "vol": 301592.9,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ECX": {
+   "bbox": [
+    808.75,
+    916.0,
+    1571.0,
+    848.75,
+    944.0,
+    1599.0
+   ],
+   "vol": 15973.1,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "ENDX": {
+   "bbox": [
+    1620.0,
+    900.25,
+    1525.0,
+    1654.0,
+    959.75,
+    1645.0
+   ],
+   "vol": 111200.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PZ": {
+   "bbox": [
+    768.75,
+    862.0,
+    1360.0,
+    888.75,
+    892.0,
+    1810.0
+   ],
+   "vol": 524225.8,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "RAILZ_1": {
+   "bbox": [
+    773.75,
+    844.5,
+    1360.0,
+    793.75,
+    862.0,
+    1810.0
+   ],
+   "vol": 157500.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PATZ_1a": {
+   "bbox": [
+    761.75,
+    832.0,
+    1479.0,
+    805.75,
+    857.4,
+    1556.5
+   ],
+   "vol": 65902.9,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "PATZ_1b": {
+   "bbox": [
+    761.75,
+    832.0,
+    1613.5,
+    805.75,
+    857.4,
+    1691.0
+   ],
+   "vol": 65902.9,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "RAILZ_2": {
+   "bbox": [
+    863.75,
+    844.5,
+    1360.0,
+    883.75,
+    862.0,
+    1810.0
+   ],
+   "vol": 157500.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "PATZ_2a": {
+   "bbox": [
+    851.75,
+    832.0,
+    1479.0,
+    895.75,
+    857.4,
+    1556.5
+   ],
+   "vol": 65902.9,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "PATZ_2b": {
+   "bbox": [
+    851.75,
+    832.0,
+    1613.5,
+    895.75,
+    857.4,
+    1691.0
+   ],
+   "vol": 65902.9,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "VISZ": {
+   "bbox": [
+    820.75,
+    827.0,
+    1355.0,
+    836.75,
+    843.0,
+    1805.0
+   ],
+   "vol": 90477.9,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ECZ": {
+   "bbox": [
+    814.75,
+    821.0,
+    1565.0,
+    842.75,
+    849.0,
+    1605.0
+   ],
+   "vol": 15973.1,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "ZKART": {
+   "bbox": [
+    755.25,
+    802.0,
+    1480.0,
+    902.25,
+    832.0,
+    1680.0
+   ],
+   "vol": 787607.1,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ZKEND": {
+   "bbox": [
+    755.25,
+    777.0,
+    1570.0,
+    902.25,
+    800.0,
+    1717.468
+   ],
+   "vol": 82091.9,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ZMOT1": {
+   "bbox": [
+    753.75,
+    802.0,
+    1748.0,
+    903.75,
+    892.0,
+    1825.0
+   ],
+   "vol": 397793.8,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ZMOT2": {
+   "bbox": [
+    769.25,
+    802.0,
+    1810.0,
+    888.25,
+    892.0,
+    1825.0
+   ],
+   "vol": 112722.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ZMOT3": {
+   "bbox": [
+    806.25,
+    812.5,
+    1738.0,
+    851.25,
+    857.5,
+    1748.0
+   ],
+   "vol": 12190.7,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ZSPC": {
+   "bbox": [
+    813.257,
+    819.502,
+    1753.0,
+    844.25,
+    850.498,
+    1758.6
+   ],
+   "vol": 778.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "NEMAZ": {
+   "bbox": [
+    800.55,
+    806.8,
+    1825.0,
+    856.95,
+    863.2,
+    1937.0
+   ],
+   "vol": 356267.5,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ENDZ1": {
+   "bbox": [
+    768.75,
+    808.0,
+    1345.0,
+    888.75,
+    892.0,
+    1360.0
+   ],
+   "vol": 132042.8,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ENDZ2": {
+   "bbox": [
+    806.75,
+    813.0,
+    1356.0,
+    850.75,
+    857.0,
+    1367.0
+   ],
+   "vol": 13566.1,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "COLL": {
+   "bbox": [
+    753.75,
+    697.0,
+    1485.0,
+    903.75,
+    802.0,
+    1569.0
+   ],
+   "vol": 900769.9,
+   "valid": true,
+   "type": "Compound",
+   "nsolids": 1
+  },
+  "BROCHE": {
+   "bbox": [
+    788.75,
+    697.0,
+    1412.0,
+    868.75,
+    777.0,
+    1642.0
+   ],
+   "vol": 1156106.1,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "FRAISE": {
+   "bbox": [
+    825.75,
+    734.0,
+    1362.0,
+    831.75,
+    740.0,
+    1412.0
+   ],
+   "vol": 1413.7,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_DSG16H_to_XKart": {
+   "bbox": [
+    0.0,
+    -450.0,
+    0.0,
+    90.0,
+    -395.0,
+    18.0
+   ],
+   "vol": 75896.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_XY_Nema23_holder_part1": {
+   "bbox": [
+    260.0,
+    -450.0,
+    0.0,
+    368.0,
+    -330.0,
+    75.0
+   ],
+   "vol": 328132.7,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_XY_Nema23_holder_part2": {
+   "bbox": [
+    520.0,
+    -450.0,
+    0.0,
+    530.0,
+    -405.0,
+    45.0
+   ],
+   "vol": 10205.8,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_Nema23_cover_part1": {
+   "bbox": [
+    780.0,
+    -450.0,
+    -0.0,
+    840.9,
+    -359.1,
+    22.5
+   ],
+   "vol": 32916.1,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_Nema23_cover_part2": {
+   "bbox": [
+    1040.0,
+    -450.0,
+    -0.0,
+    1081.98,
+    -418.2,
+    4.0
+   ],
+   "vol": 4459.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_Nema23_spacer_if_needed": {
+   "bbox": [
+    1300.0,
+    -450.0,
+    0.0,
+    1306.0,
+    -390.5,
+    60.0
+   ],
+   "vol": 10186.3,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_Nema23_Holder_Bearing_Spacer": {
+   "bbox": [
+    1560.0,
+    -450.0,
+    0.0,
+    1590.993,
+    -419.003,
+    5.6
+   ],
+   "vol": 778.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_Dragchain_connector_X_to_Z": {
+   "bbox": [
+    1820.0,
+    -450.0,
+    -0.0,
+    1887.498,
+    -392.532,
+    188.0
+   ],
+   "vol": 137902.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_dragchain_support_x_to_y": {
+   "bbox": [
+    -0.0,
+    -710.0,
+    0.0,
+    127.182,
+    -692.0,
+    114.5
+   ],
+   "vol": 49664.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_drag_chain_rail_holder_X": {
+   "bbox": [
+    260.0,
+    -710.0,
+    0.0,
+    290.0,
+    -675.0,
+    120.0
+   ],
+   "vol": 68301.3,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_drag_chain_rail_holder_Y": {
+   "bbox": [
+    520.0,
+    -710.0,
+    0.0,
+    550.0,
+    -675.0,
+    90.0
+   ],
+   "vol": 39243.1,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_drag_chain_rail_holder_claps": {
+   "bbox": [
+    780.0,
+    -710.0,
+    -0.0,
+    810.0,
+    -705.0,
+    55.0
+   ],
+   "vol": 8060.2,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_dragchain": {
+   "bbox": [
+    1040.0,
+    -710.0,
+    0.0,
+    1084.978,
+    -695.0,
+    54.0
+   ],
+   "vol": 6003.0,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_dragchain_claps": {
+   "bbox": [
+    1300.0,
+    -710.0,
+    0.0,
+    1306.0,
+    -656.4,
+    9.8
+   ],
+   "vol": 1310.5,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_End_dragchain_female": {
+   "bbox": [
+    1560.0,
+    -710.0,
+    -0.0,
+    1602.489,
+    -692.0,
+    54.0
+   ],
+   "vol": 12336.7,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_End_dragchain_male": {
+   "bbox": [
+    1820.0,
+    -710.0,
+    0.0,
+    1862.489,
+    -692.0,
+    54.0
+   ],
+   "vol": 12333.6,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  },
+  "ROW_End_bearing_holder_part2": {
+   "bbox": [
+    0.0,
+    -970.0,
+    0.0,
+    10.0,
+    -925.0,
+    45.0
+   ],
+   "vol": 10205.8,
+   "valid": true,
+   "type": "Solid",
+   "nsolids": 1
+  }
+ },
+ "stl": {
+  "WheelFoot": {
+   "vol_fc": 97991.2,
+   "vol_mesh": 97991.3,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 942,
+   "s": 1.4,
+   "err": ""
+  },
+  "Y_kart": {
+   "vol_fc": 668542.8,
+   "vol_mesh": 668545.5,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 2082,
+   "s": 6.6,
+   "err": ""
+  },
+  "DSG16H_to_YAxis_Kart": {
+   "vol_fc": 126928.3,
+   "vol_mesh": 126926.5,
+   "rapport": 1.00001,
+   "type": "solide",
+   "faces": 882,
+   "s": 1.9,
+   "err": ""
+  },
+  "XY_Nema23_holder_part1": {
+   "vol_fc": 328132.7,
+   "vol_mesh": 328132.7,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 1414,
+   "s": 2.7,
+   "err": ""
+  },
+  "XY_Nema23_holder_part2": {
+   "vol_fc": 10205.8,
+   "vol_mesh": 10205.8,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 483,
+   "s": 1.1,
+   "err": ""
+  },
+  "End_bearing_holder_6mm_Y": {
+   "vol_fc": 110160.6,
+   "vol_mesh": 110160.6,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 1284,
+   "s": 1.6,
+   "err": ""
+  },
+  "X_kart_to_ZAxis_connector": {
+   "vol_fc": 273498.3,
+   "vol_mesh": 273498.0,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 1586,
+   "s": 3.0,
+   "err": ""
+  },
+  "End_bearing_holder_5mm_X": {
+   "vol_fc": 111200.0,
+   "vol_mesh": 111200.1,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 1264,
+   "s": 1.5,
+   "err": ""
+  },
+  "Z_kart": {
+   "vol_fc": 787607.1,
+   "vol_mesh": 787605.6,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 2296,
+   "s": 4.9,
+   "err": ""
+  },
+  "ZKart_end_dragchain": {
+   "vol_fc": 82091.9,
+   "vol_mesh": 82091.9,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 668,
+   "s": 1.6,
+   "err": ""
+  },
+  "Z_Nema23_holder_part1": {
+   "vol_fc": 397793.8,
+   "vol_mesh": 397793.5,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 1444,
+   "s": 2.5,
+   "err": ""
+  },
+  "Z_Nema23_holder_part2": {
+   "vol_fc": 112722.2,
+   "vol_mesh": 112721.9,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 1178,
+   "s": 1.6,
+   "err": ""
+  },
+  "Z_Nema23_holder_part3": {
+   "vol_fc": 12190.7,
+   "vol_mesh": 12190.7,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 477,
+   "s": 1.1,
+   "err": ""
+  },
+  "Nema23_Holder_Bearing_Spacer": {
+   "vol_fc": 778.2,
+   "vol_mesh": 778.2,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 207,
+   "s": 0.3,
+   "err": ""
+  },
+  "End_Z_bearing_holder_part1": {
+   "vol_fc": 132042.8,
+   "vol_mesh": 132042.9,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 1252,
+   "s": 1.3,
+   "err": ""
+  },
+  "End_Z_bearing_holder_part2": {
+   "vol_fc": 13566.1,
+   "vol_mesh": 13566.1,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 886,
+   "s": 1.3,
+   "err": ""
+  },
+  "DSG16H_to_XKart": {
+   "vol_fc": 75896.2,
+   "vol_mesh": 75896.1,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 862,
+   "s": 1.4,
+   "err": ""
+  },
+  "Nema23_cover_part1": {
+   "vol_fc": 32916.1,
+   "vol_mesh": 32916.3,
+   "rapport": 0.99999,
+   "type": "solide",
+   "faces": 1150,
+   "s": 2.2,
+   "err": ""
+  },
+  "Nema23_cover_part2": {
+   "vol_fc": 4459.0,
+   "vol_mesh": 4459.0,
+   "rapport": 0.99999,
+   "type": "solide",
+   "faces": 921,
+   "s": 0.6,
+   "err": ""
+  },
+  "Nema23_spacer_if_needed": {
+   "vol_fc": 10186.3,
+   "vol_mesh": 10186.3,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 218,
+   "s": 0.4,
+   "err": ""
+  },
+  "Dragchain_connector_X_to_Z": {
+   "vol_fc": 137902.2,
+   "vol_mesh": 137901.9,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 964,
+   "s": 1.0,
+   "err": ""
+  },
+  "dragchain_support_x_to_y": {
+   "vol_fc": 49664.0,
+   "vol_mesh": 49664.0,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 550,
+   "s": 0.6,
+   "err": ""
+  },
+  "drag_chain_rail_holder_X": {
+   "vol_fc": 68301.3,
+   "vol_mesh": 68301.2,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 219,
+   "s": 0.3,
+   "err": ""
+  },
+  "drag_chain_rail_holder_Y": {
+   "vol_fc": 39243.1,
+   "vol_mesh": 39243.1,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 271,
+   "s": 0.2,
+   "err": ""
+  },
+  "drag_chain_rail_holder_claps": {
+   "vol_fc": 8060.2,
+   "vol_mesh": 8060.2,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 79,
+   "s": 0.1,
+   "err": ""
+  },
+  "dragchain": {
+   "vol_fc": 6003.0,
+   "vol_mesh": 6003.0,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 628,
+   "s": 0.7,
+   "err": ""
+  },
+  "dragchain_claps": {
+   "vol_fc": 1310.5,
+   "vol_mesh": 1310.5,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 14,
+   "s": 0.0,
+   "err": ""
+  },
+  "End_dragchain_female": {
+   "vol_fc": 12336.7,
+   "vol_mesh": 12336.7,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 449,
+   "s": 0.5,
+   "err": ""
+  },
+  "End_dragchain_male": {
+   "vol_fc": 12333.6,
+   "vol_mesh": 12333.6,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 659,
+   "s": 0.5,
+   "err": ""
+  },
+  "End_bearing_holder_part2": {
+   "vol_fc": 10205.8,
+   "vol_mesh": 10205.8,
+   "rapport": 1.0,
+   "type": "solide",
+   "faces": 483,
+   "s": 1.1,
+   "err": ""
+  }
+ }
+}

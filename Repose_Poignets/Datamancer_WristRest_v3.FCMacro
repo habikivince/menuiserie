@@ -1,0 +1,163 @@
+# -*- coding: utf-8 -*-
+# Datamancer Infinity Ergodox Hardwood Wrist Rest : paire gauche/droite
+#
+# SOURCES ET STATUT DES COTES
+#  - DOCUMENTE (fiche Drop/Massdrop d'origine) : 170 x 97 mm aux points les plus
+#    longs/larges, 187 g pièce, chêne rouge ou noyer noir, pieds en caoutchouc.
+#  - DERIVE DE LA PHOTO (vue de dessus ...111406) : contour pentagonal, extrait par
+#    segmentation de couleur puis calé sur 170 x 97 mm. Les deux échelles
+#    indépendantes (0,383 et 0,389 mm/px) concordent à 1,6 % : bon signe pour la
+#    photo comme pour les cotes documentées. Précision estimée : environ +/- 2 mm.
+#  - ESTIME (non documenté) : épaisseur (déduite de la masse), chanfrein supérieur,
+#    dimensions et position des patins.
+#
+# Repère local : X = longueur, Y = profondeur, Y=0 = bord avant (côté utilisateur),
+# Z=0 = dessous du bois, Z>0 vers le haut. Les patins sont sous Z=0.
+#
+# La macro crée un NOUVEAU document ; elle ne touche à aucun document ouvert.
+
+import FreeCAD as App
+import Part
+from FreeCAD import Vector as V
+
+# ------------------------------------------------------------------ paramètres
+ESSENCE = "chene"          # "chene" (chêne rouge) ou "noyer" (noyer noir)
+EPAISSEUR = 21.0           # ESTIME : 19 (chêne) à 23 mm (noyer) d'après 187 g
+CHANFREIN = 3.0            # ESTIME : chanfrein sur le contour de la face supérieure
+PATIN_E = 1.0              # ESTIME : épaisseur des patins caoutchouc
+PATIN_RETRAIT = 3.0        # ESTIME : retrait du patin par rapport au bord
+PATIN_LARGEUR = 6.0        # ESTIME : largeur de chaque branche du L
+PATIN_BRANCHE = 28.0       # ESTIME : longueur de branche mesurée depuis le sommet
+ECART_PAIRE = 20.0         # écart entre les deux pièces de la paire
+
+LONGUEUR_DOC = 170.0       # DOCUMENTE
+LARGEUR_DOC = 97.0         # DOCUMENTE
+MASSE_DOC_G = 187.0        # DOCUMENTE
+
+# Contour pentagonal SYMETRIQUE (axe en X = 85 mm), vue de dessus, sens antihoraire.
+# DERIVE PHOTO : moyenne des deux pièces photographiées, puis symétrisée. Les
+# mesures brutes s'écartent de la symétrie de 3 à 5 mm, avec un signe qui s'inverse
+# d'une pièce à l'autre (effet de perspective), donc compatible avec une pièce
+# parfaitement symétrique. Gauche et droite sont alors la même pièce.
+PTS_G = [(170.0, 77.2), (85.0, 97.0), (0.0, 77.2), (13.45, 0.0), (156.55, 0.0)]
+PTS_D = list(PTS_G)
+
+COULEURS = {
+    "chene": (0.80, 0.62, 0.40),
+    "noyer": (0.36, 0.24, 0.15),
+}
+LABEL_ESSENCE = {"chene": "chene rouge", "noyer": "noyer noir"}
+
+
+def aire_poly(pts):
+    s = 0.0
+    for i in range(len(pts)):
+        x1, y1 = pts[i]
+        x2, y2 = pts[(i + 1) % len(pts)]
+        s += x1 * y2 - x2 * y1
+    return 0.5 * s
+
+
+def decale_pts(pts, x0):
+    return [(x + x0, y) for (x, y) in pts]
+
+
+def fil_offset_interieur(fil, d):
+    """Décale un fil plan vers l'intérieur de d mm (essaie les deux signes)."""
+    aire_base = Part.Face(fil).Area
+    meilleur = None
+    for s in (-d, d):
+        try:
+            w = fil.makeOffset2D(s, 2)   # 2 = jonction par intersection
+            a = Part.Face(w).Area
+            if a < aire_base and (meilleur is None or a > meilleur[0]):
+                meilleur = (a, w)
+        except Exception:
+            pass
+    if meilleur is None:
+        raise RuntimeError("Décalage de contour impossible")
+    return meilleur[1]
+
+
+def cree_pad(doc, nom, pts, x0):
+    sommets = [V(x, y, 0) for (x, y) in decale_pts(pts, x0)]
+    fil = Part.makePolygon(sommets + [sommets[0]])
+    face = Part.Face(fil)
+    solide = face.extrude(V(0, 0, EPAISSEUR))
+
+    # chanfrein sur les arêtes de la face supérieure
+    aretes_haut = [e for e in solide.Edges
+                   if abs(e.BoundBox.ZMin - EPAISSEUR) < 1e-6
+                   and abs(e.BoundBox.ZMax - EPAISSEUR) < 1e-6]
+    try:
+        solide = solide.makeChamfer(CHANFREIN, aretes_haut)
+    except Exception as ex:
+        App.Console.PrintWarning("Chanfrein non appliqué (%s)\n" % ex)
+
+    obj = doc.addObject("Part::Feature", nom)
+    obj.Label = nom
+    obj.Shape = solide
+    if App.GuiUp:
+        obj.ViewObject.ShapeColor = COULEURS[ESSENCE]
+
+    # patins en L aux cinq sommets, sous le bois
+    patins = []
+    try:
+        w1 = fil_offset_interieur(fil, PATIN_RETRAIT)
+        w2 = fil_offset_interieur(fil, PATIN_RETRAIT + PATIN_LARGEUR)
+        anneau = Part.Face(w1).cut(Part.Face(w2))
+        anneau = anneau.extrude(V(0, 0, -PATIN_E))
+        for s in sommets:
+            cyl = Part.makeCylinder(PATIN_BRANCHE, PATIN_E + 2.0,
+                                    V(s.x, s.y, -PATIN_E - 1.0))
+            morceau = anneau.common(cyl)
+            if morceau.Volume > 1e-6:
+                patins.append(morceau)
+    except Exception as ex:
+        App.Console.PrintWarning("Patins non créés (%s)\n" % ex)
+
+    if patins:
+        pat = doc.addObject("Part::Feature", nom + "_patins")
+        pat.Label = nom + "_patins"
+        pat.Shape = Part.makeCompound(patins)
+        if App.GuiUp:
+            pat.ViewObject.ShapeColor = (0.08, 0.08, 0.08)
+    return obj
+
+
+def cree_tableau(doc, aire_mm2):
+    sh = doc.addObject("Spreadsheet::Sheet", "Cotes")
+    lignes = [
+        ("Cote", "Valeur", "Statut"),
+        ("Longueur max (mm)", str(LONGUEUR_DOC), "documenté"),
+        ("Largeur max (mm)", str(LARGEUR_DOC), "documenté"),
+        ("Masse par pièce (g)", str(MASSE_DOC_G), "documenté"),
+        ("Essences", "chêne rouge ou noyer noir", "documenté"),
+        ("Contour pentagonal (5 sommets)", "voir macro", "dérivé des photos, symétrisé, +/- 2 mm"),
+        ("Aire du contour (mm2)", "%.0f" % aire_mm2, "dérivé de la photo"),
+        ("Épaisseur (mm)", str(EPAISSEUR), "estimé (masse/densité/aire, 19 à 23)"),
+        ("Chanfrein supérieur (mm)", str(CHANFREIN), "estimé"),
+        ("Patins caoutchouc", "L aux 5 sommets", "visible photo ...111407, cotes estimées"),
+    ]
+    for i, (a, b, c) in enumerate(lignes, start=1):
+        sh.set("A%d" % i, a)
+        sh.set("B%d" % i, b)
+        sh.set("C%d" % i, c)
+    return sh
+
+
+# ------------------------------------------------------------------ exécution
+doc = App.newDocument("Datamancer_WristRest_" + ESSENCE)
+cree_pad(doc, "Pad_gauche", PTS_G, 0.0)
+cree_pad(doc, "Pad_droit", PTS_D, LONGUEUR_DOC + ECART_PAIRE)
+cree_tableau(doc, abs(aire_poly(PTS_G)))
+doc.recompute()
+
+if App.GuiUp:
+    import FreeCADGui as Gui
+    Gui.ActiveDocument.ActiveView.viewIsometric()
+    Gui.ActiveDocument.ActiveView.fitAll()
+
+App.Console.PrintMessage(
+    "Datamancer WristRest (%s) créé. Aire contour : %.0f mm2, épaisseur estimée : %.1f mm\n"
+    % (LABEL_ESSENCE[ESSENCE], abs(aire_poly(PTS_G)), EPAISSEUR))

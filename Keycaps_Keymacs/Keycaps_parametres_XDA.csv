@@ -1,0 +1,35 @@
+﻿Alias (feuille Params);Valeur;Statut;Description (détail et source)
+pas;19,05;DONNÉE;"Pas entre touches 1U [DONNÉE : les x du CSV de Vincent sont des multiples de 19,05 ; cohérent avec la page keycapspecs.com (¾ de pouce)]"
+base_w;18,4;SOURCE;"Largeur de la base [SOURCE : lispnick (Deskthority, 23/06/2022) « the base of a 1U key is 18.4mm wide » ; cohérent avec le XDA de freek2005 mesuré à 18,3 (bas) – 18,47 (z = 2 mm)]"
+base_d;18,4;SOURCE;"Profondeur de la base [même source ; base carrée comme sur le modèle de référence]"
+r_base;0,4;MESURÉ (référence);"Rayon d'angle de la base, estimé sur les coupes à z = 0,5 mm (0,2 à 0,3) [modèle XDA « xda_keycap.stl » de freek2005 (Thingiverse 4846244, CC-BY), coupé et mesuré le 30/10/2026 ; recoupé avec le modèle XDA de spooknik (GitHub, MIT, d'après des mesures au pied à coulisse sur des XDA Canvas)]"
+top_w;14,4;MESURÉ (référence);"Largeur du plan du dessus à z = 9,6 mm : 14,4 mm, choisie pour que le galbe retombe sur la mesure (14,72 mm à z = 9,4) ; écart maximal sur tout le galbe 0,07 mm (balayage profils_ajuster_headless.py, largeurs exactes des coupes horizontales) [modèle XDA freek2005, Thingiverse 4846244, CC-BY, coupé le 30/10/2026]"
+top_d;14,4;MESURÉ (référence);Profondeur du plan du dessus : carré, comme top_w
+r_top;3,0;MESURÉ (référence);"Rayon d'angle du dessus, estimé sur les coupes à z = 6 et 9 mm (2,9 à 3,1) [modèle XDA « xda_keycap.stl » de freek2005 (Thingiverse 4846244, CC-BY), coupé et mesuré le 30/10/2026 ; recoupé avec le modèle XDA de spooknik (GitHub, MIT, d'après des mesures au pied à coulisse sur des XDA Canvas)]"
+paroi;1,5;MESURÉ (référence);"Épaisseur des parois : 1,5 mm (extérieur 9,15 à 9,2 ; intérieur 7,6 à 7,7 sur z = 0,5 à 4 mm) [modèle XDA freek2005]"
+ep_dessus;1,5;MESURÉ (référence);Distance entre le plan du dessus (z = 9,6 mm) et le plafond de la cavité : 1,5 mm (plafond à z = 8,10 mm sur la coupe médiane) [modèle XDA freek2005, Thingiverse 4846244, CC-BY, coupé le 30/10/2026]
+dish_prof;0,78;MESURÉ (référence);"Profondeur de la cuvette sous le point le plus haut : hauteur 9,6 – centre 8,82 [modèle XDA « xda_keycap.stl » de freek2005 (Thingiverse 4846244, CC-BY), coupé et mesuré le 30/10/2026 ; recoupé avec le modèle XDA de spooknik (GitHub, MIT, d'après des mesures au pied à coulisse sur des XDA Canvas)]"
+dish_R;45,0;MESURÉ (référence);"Rayon de la cuvette sphérique, déduit des flèches (x = 5 mm : 0,28 ; x = 7 mm : 0,55) : 44,6 à 44,8 mm [modèle XDA « xda_keycap.stl » de freek2005 (Thingiverse 4846244, CC-BY), coupé et mesuré le 30/10/2026 ; recoupé avec le modèle XDA de spooknik (GitHub, MIT, d'après des mesures au pied à coulisse sur des XDA Canvas)]"
+h_R2;9,6;MESURÉ (référence);"Hauteur totale : 9,6 mm [modèle XDA « xda_keycap.stl » de freek2005 (Thingiverse 4846244, CC-BY), coupé et mesuré le 30/10/2026 ; recoupé avec le modèle XDA de spooknik (GitHub, MIT, d'après des mesures au pied à coulisse sur des XDA Canvas)]. Profil uniforme : la même hauteur pour toutes les sculptures."
+h_R3;9,6;MESURÉ (référence);Hauteur totale (profil uniforme XDA)
+h_R4;9,6;MESURÉ (référence);Hauteur totale (profil uniforme XDA)
+h_Pouce;9,6;MESURÉ (référence);Hauteur totale (profil uniforme XDA)
+tilt_R2;0,0;MESURÉ (référence);Inclinaison du dessus : nulle sur un profil XDA (uniforme)
+tilt_R3;0,0;MESURÉ (référence);Inclinaison du dessus : nulle (XDA)
+tilt_R4;0,0;MESURÉ (référence);Inclinaison du dessus : nulle (XDA)
+tilt_Pouce;0,0;MESURÉ (référence);Inclinaison du dessus : nulle (XDA)
+pied_d;5,6;MESURÉ (référence);"Diamètre extérieur du pied MX : 5,6 mm [mesuré sur le DSA de Anh Thang : rayon 2,80 ; même pied MX pour tous les profils]"
+pied_bas;0,0;MESURÉ (référence);Le tube du pied part du bas de la jupe [mesuré sur le DSA de Anh Thang, z = 0,5 mm]
+croix_L;4,1;MESURÉ (référence);"Longueur de la croix : 4,10 mm [mesuré sur le DSA de Anh Thang ; confirme la SOURCE keycapspecs.com 4,1 mm]"
+croix_e;1,16;MESURÉ (référence);"Épaisseur des branches : 1,16 mm [mesuré sur le DSA de Anh Thang ; keycapspecs.com : 1,17 ± 0,02]"
+croix_prof;4,7;MESURÉ (référence);Profondeur de la croix : 4,7 mm (présente à z = 4,6, absente à 4,8) [mesuré sur le DSA de Anh Thang]
+leg_prof;0,5;HYPOTHÈSE;"Épaisseur de l'insert de légende sous la cuvette (légende affleurante). Réduite à 0,5 mm pour le XDA : le toit de la cavité n'est qu'à 0,72 mm sous le fond de la cuvette (hauteur 9,6 – cuvette 0,78 – plafond 8,10) ; avec 0,9 mm, la découpe des légendes traversait le toit et détachait des fragments de corps (15 touches à plusieurs solides au premier essai)"
+leg_marge;0,8;HYPOTHÈSE;"Marge libre entre une légende et le bord du dessus ; une légende trop large est réduite pour la respecter [HYPOTHÈSE]"
+police_k;0,72;HYPOTHÈSE;Rapport hauteur de capitale / corps du CSV (police DejaVu Sans, pas Arial/Poppins) [HYPOTHÈSE]
+dish_sph;1,0;MESURÉ (référence);Cuvette sphérique (flèche identique le long de x et de y sur le modèle de référence)
+mid1_z;0,2083;MESURÉ (référence);Section intermédiaire 1 à z = 2,0 mm (2,0 / 9,6) : là où la jupe est la plus large [modèle XDA freek2005]
+mid1_w;18,46;MESURÉ (référence);Largeur à z = 2,0 mm : 18,46 mm (coupe horizontale du maillage) [modèle XDA freek2005]
+mid1_d;18,46;MESURÉ (référence);Profondeur à z = 2,0 mm : 18,46 mm (carré)
+mid2_z;0,5208;MESURÉ (référence);Section intermédiaire 2 à z = 5,0 mm (5,0 / 9,6) [modèle XDA freek2005]
+mid2_w;17,85;MESURÉ (référence);Largeur à z = 5,0 mm : 17,85 mm (coupe horizontale du maillage) [modèle XDA freek2005]
+mid2_d;17,85;MESURÉ (référence);Profondeur à z = 5,0 mm : 17,85 mm (carré)

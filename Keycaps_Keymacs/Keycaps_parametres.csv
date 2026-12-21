@@ -1,0 +1,28 @@
+﻿Alias (feuille Params);Valeur;Statut;Description (détail et source)
+pas;19,05;DONNÉE;"Pas entre touches 1U [DONNÉE : les x du CSV de Vincent sont des multiples de 19,05 ; cohérent avec la page keycapspecs.com (¾ de pouce)]"
+base_w;18,4;SOURCE;"Largeur de la base d'une touche 1U (sens X) [SOURCE : fil Deskthority « Custom Polyurethane Keycaps by Keymacs », message de lispnick du 23/06/2022 d'après un résumé automatique de la page : 18,4 mm ; à vérifier sur une touche réelle]"
+base_d;18,4;SOURCE;"Profondeur de la base (sens Y) [même source ; base supposée carrée]"
+r_base;1,2;HYPOTHÈSE;Rayon des angles de la base [HYPOTHÈSE]
+top_w;14,0;HYPOTHÈSE;"Largeur du dessus (sens X) [HYPOTHÈSE d'après un profil Cherry R1 : dessus 10,7 x 14 mm sur base 18,5 x 18 mm (Jelly Key, d'après keycapspecs.com) ; orientation des deux cotes incertaine]"
+top_d;11,0;HYPOTHÈSE;Profondeur du dessus (sens Y) [HYPOTHÈSE, même source, arrondie]
+r_top;2,0;HYPOTHÈSE;Rayon des angles du dessus [HYPOTHÈSE]
+paroi;1,6;HYPOTHÈSE;Épaisseur des parois [HYPOTHÈSE]
+ep_dessus;2,2;HYPOTHÈSE;Distance entre le plan du dessus et le plafond de la cavité [HYPOTHÈSE]
+dish_prof;0,8;HYPOTHÈSE;Profondeur de la cuvette du dessus (cylindrique, axe X) [HYPOTHÈSE]
+dish_R;45,0;HYPOTHÈSE;Rayon de la cuvette [HYPOTHÈSE]
+h_R2;9,8;HYPOTHÈSE;"Hauteur totale (point le plus haut, bas de jupe = 0), sculpture R2 [HYPOTHÈSE : plage 9,4 (Cherry, Das Keyboard) à 10,2 mm (Cherry R1, Jelly Key) d'après keycapspecs.com ; la page précise que ce sont des ordres de grandeur]"
+h_R3;9,0;HYPOTHÈSE;Hauteur totale (point le plus haut), sculpture R3 [HYPOTHÈSE]
+h_R4;9,6;HYPOTHÈSE;Hauteur totale (point le plus haut), sculpture R4 [HYPOTHÈSE]
+h_Pouce;9,0;HYPOTHÈSE;Hauteur totale (point le plus haut), sculpture Pouce [HYPOTHÈSE]
+tilt_R2;5,0;HYPOTHÈSE;"Inclinaison du dessus, R2 (° ; positif = avant plus bas) [HYPOTHÈSE]"
+tilt_R3;2,0;HYPOTHÈSE;Inclinaison du dessus, R3 [HYPOTHÈSE]
+tilt_R4;-1,0;HYPOTHÈSE;Inclinaison du dessus, R4 [HYPOTHÈSE]
+tilt_Pouce;0,0;HYPOTHÈSE;Inclinaison du dessus, Pouce [HYPOTHÈSE]
+pied_d;5,5;HYPOTHÈSE;Diamètre extérieur du pied MX [HYPOTHÈSE : valeur courante, aucune source primaire consultée]
+pied_bas;0,6;HYPOTHÈSE;Hauteur du bas du pied au-dessus du bas de la jupe [HYPOTHÈSE]
+croix_L;4,1;SOURCE;Longueur de la croix du pied MX [SOURCE : keycapspecs.com, 4,1 mm +0,05]
+croix_e;1,17;SOURCE;Épaisseur des branches de la croix [SOURCE : keycapspecs.com, 1,17 mm ±0,02]
+croix_prof;4,5;HYPOTHÈSE;Profondeur de la croix [HYPOTHÈSE : aucune source publiée consultée]
+leg_prof;0,9;HYPOTHÈSE;Épaisseur de l'insert de légende sous la cuvette (légende affleurante) [HYPOTHÈSE simplifiée : dans la vidéo l'insert est coulé d'abord (Smooth-Cast 310), puis surmoulé en noir]
+leg_marge;0,8;HYPOTHÈSE;"Marge libre entre une légende et le bord du dessus ; une légende trop large est réduite pour la respecter [HYPOTHÈSE]"
+police_k;0,72;HYPOTHÈSE;Rapport hauteur de capitale / corps du CSV (police DejaVu Sans, pas Arial/Poppins) [HYPOTHÈSE]

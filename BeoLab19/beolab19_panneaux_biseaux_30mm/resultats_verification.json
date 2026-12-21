@@ -1,0 +1,2006 @@
+{
+ "memoire": {
+  "controles": [
+   {
+    "nom": "Nombre de solides",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "12 panneaux distincts"
+   },
+   {
+    "nom": "Solides valides (isValid)",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "tous valides"
+   },
+   {
+    "nom": "Coques fermées",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "1 coque fermée par solide"
+   },
+   {
+    "nom": "Topologie 7 faces / 15 arêtes / 10 sommets",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "pentagone ext. + pentagone int. + 5 biseaux"
+   },
+   {
+    "nom": "Faces toutes planes (aucun congé)",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "aucune surface courbe"
+   },
+   {
+    "nom": "Volumes strictement positifs",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "solides bien orientés"
+   },
+   {
+    "nom": "Panneaux appariés à une face de référence (bijection)",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "chaque face de référence a exactement un panneau"
+   },
+   {
+    "nom": "Face intérieure parallèle trouvée",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "une face intérieure par panneau"
+   },
+   {
+    "nom": "Face extérieure : écart au plan de référence (mm)",
+    "val": 1.0052758625533897e-10,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "sommets sur le plan exact"
+   },
+   {
+    "nom": "Face extérieure : écart des sommets au contour d'origine (mm)",
+    "val": 0.0,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "contour identique"
+   },
+   {
+    "nom": "Face extérieure : écart d'aire (mm²)",
+    "val": 1.3802491594105959e-08,
+    "seuil": 0.0001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "aire identique"
+   },
+   {
+    "nom": "Épaisseur : écart min à 30 mm (mm)",
+    "val": 5.684341886080802e-14,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "sommets intérieurs à ep du plan extérieur"
+   },
+   {
+    "nom": "Épaisseur : écart max à 30 mm (mm)",
+    "val": 5.684341886080802e-14,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "idem"
+   },
+   {
+    "nom": "Distance min face extérieure - face intérieure : écart à ep (mm)",
+    "val": 5.53406209746754e-11,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "distance 3D entre les deux faces"
+   },
+   {
+    "nom": "Matière côté intérieur : sondes (ep/2 dedans, 1 mm dehors)",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "12 panneaux OK"
+   },
+   {
+    "nom": "Centre de masse entre 0 et ep sous le plan extérieur",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "profondeur du centre de masse"
+   },
+   {
+    "nom": "Panneau inclus dans le polyèdre : |V(panneau ∩ réf) - V(panneau)| max (mm³)",
+    "val": 0.0,
+    "seuil": 0.001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "aucune matière hors du polyèdre"
+   },
+   {
+    "nom": "Jonctions identifiées (arêtes communes)",
+    "val": 30,
+    "seuil": 30,
+    "mode": "==",
+    "ok": true,
+    "desc": "30 arêtes communes, 2 panneaux chacune"
+   },
+   {
+    "nom": "Jonctions : coïncidence des faces de biseau (mm)",
+    "val": 7.114450104628876e-11,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "mêmes 4 sommets des deux côtés"
+   },
+   {
+    "nom": "Jonctions : normales opposées, écart (°)",
+    "val": 9.756581535022652e-14,
+    "seuil": 1e-05,
+    "mode": "<=",
+    "ok": true,
+    "desc": "faces de biseau face à face"
+   },
+   {
+    "nom": "Jonctions : écart d'aire des faces de biseau (mm²)",
+    "val": 8.581992005929351e-09,
+    "seuil": 0.0001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "biseaux identiques"
+   },
+   {
+    "nom": "Biseau : angle panneau (face ext./biseau) - demi-dièdre de référence (°)",
+    "val": 2.5650592760939617e-12,
+    "seuil": 1e-05,
+    "mode": "<=",
+    "ok": true,
+    "desc": "angle dans la matière = dièdre/2"
+   },
+   {
+    "nom": "Biseau : symétrie entre les deux panneaux (°)",
+    "val": 5.115907697472721e-12,
+    "seuil": 1e-05,
+    "mode": "<=",
+    "ok": true,
+    "desc": "angles égaux de part et d'autre"
+   },
+   {
+    "nom": "Biseau : écart à la bissectrice théorique (°)",
+    "val": 4.474610625925359e-11,
+    "seuil": 1e-05,
+    "mode": "<=",
+    "ok": true,
+    "desc": "plan de biseau = plan bissecteur"
+   },
+   {
+    "nom": "Sommets du polyèdre retrouvés",
+    "val": 20,
+    "seuil": 20,
+    "mode": "==",
+    "ok": true,
+    "desc": "20 sommets"
+   },
+   {
+    "nom": "Sommets avec exactement 3 panneaux",
+    "val": 20,
+    "seuil": 20,
+    "mode": "==",
+    "ok": true,
+    "desc": "3 panneaux concourent à chaque sommet"
+   },
+   {
+    "nom": "Sommets intérieurs : dispersion entre les 3 panneaux (mm)",
+    "val": 7.114450104628876e-11,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "pas de jour aux sommets"
+   },
+   {
+    "nom": "Sommets intérieurs : écart au polyèdre décalé de -ep (mm)",
+    "val": 1.2402443727546706e-10,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "contrôle indépendant (makeOffsetShape)"
+   },
+   {
+    "nom": "Intersection volumique maximale entre 2 panneaux (mm³), 66 paires",
+    "val": 0.0,
+    "seuil": 0.001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "aucune intersection non voulue"
+   },
+   {
+    "nom": "|V(fusion) - ΣV(panneaux)| (mm³)",
+    "val": 1.041218638420105e-06,
+    "seuil": 0.01,
+    "mode": "<=",
+    "ok": true,
+    "desc": "pas de recouvrement"
+   },
+   {
+    "nom": "|V(réf) - ΣV(panneaux) - V(cavité décalée)| (mm³)",
+    "val": 1.5459954738616943e-07,
+    "seuil": 0.01,
+    "mode": "<=",
+    "ok": true,
+    "desc": "pas de jour : les panneaux remplissent exactement la coque de 30 mm"
+   },
+   {
+    "nom": "Volume commun cavité ∩ panneaux (mm³)",
+    "val": 0.0,
+    "seuil": 0.001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "panneaux hors de la cavité"
+   },
+   {
+    "nom": "|V(réf - panneaux) - V(cavité)| (mm³)",
+    "val": 1.5050172805786133e-06,
+    "seuil": 0.01,
+    "mode": "<=",
+    "ok": true,
+    "desc": "contrôle par soustraction booléenne"
+   },
+   {
+    "nom": "Encombrement : écart maximal des 6 bornes (mm)",
+    "val": 0.0,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "même encombrement que la référence"
+   }
+  ],
+  "details": {
+   "jonctions": [
+    {
+     "j": 0,
+     "a": 0,
+     "b": 1,
+     "L": 167.51879690334707,
+     "dih": 107.69999999996665,
+     "th_a": 53.849999999983396,
+     "th_b": 53.849999999983325,
+     "droite": 36.150000000016604,
+     "larg": 37.15283437265734,
+     "coinc": 7.114450104628876e-11
+    },
+    {
+     "j": 1,
+     "a": 0,
+     "b": 4,
+     "L": 99.86375048458689,
+     "dih": 111.8938859063225,
+     "th_a": 55.946942953161255,
+     "th_b": 55.946942953161255,
+     "droite": 34.053057046838745,
+     "larg": 36.20917053195362,
+     "coinc": 2.6918599970838363e-11
+    },
+    {
+     "j": 2,
+     "a": 0,
+     "b": 2,
+     "L": 154.11582658020728,
+     "dih": 129.9260613175057,
+     "th_a": 64.96303065875277,
+     "th_b": 64.96303065875284,
+     "droite": 25.03696934124723,
+     "larg": 33.1113069520735,
+     "coinc": 2.3150537870793577e-11
+    },
+    {
+     "j": 3,
+     "a": 0,
+     "b": 11,
+     "L": 154.11582658021413,
+     "dih": 129.92606131749136,
+     "th_a": 64.96303065874565,
+     "th_b": 64.96303065874568,
+     "droite": 25.03696934125435,
+     "larg": 33.111306952046874,
+     "coinc": 2.65934912391564e-11
+    },
+    {
+     "j": 4,
+     "a": 0,
+     "b": 10,
+     "L": 99.8637504845878,
+     "dih": 111.89388590627873,
+     "th_a": 55.946942953139015,
+     "th_b": 55.94694295313967,
+     "droite": 34.053057046860985,
+     "larg": 36.20917053190268,
+     "coinc": 2.2728085295378728e-11
+    },
+    {
+     "j": 5,
+     "a": 1,
+     "b": 10,
+     "L": 167.5187969033235,
+     "dih": 107.69999999996563,
+     "th_a": 53.84999999998284,
+     "th_b": 53.849999999982785,
+     "droite": 36.15000000001716,
+     "larg": 37.152834372708114,
+     "coinc": 5.779167968051857e-11
+    },
+    {
+     "j": 6,
+     "a": 1,
+     "b": 8,
+     "L": 167.51879690334698,
+     "dih": 107.69999999996602,
+     "th_a": 53.84999999998301,
+     "th_b": 53.84999999998301,
+     "droite": 36.15000000001699,
+     "larg": 37.152834372703936,
+     "coinc": 6.523050736010484e-11
+    },
+    {
+     "j": 7,
+     "a": 1,
+     "b": 9,
+     "L": 167.5187969033102,
+     "dih": 107.69999999996563,
+     "th_a": 53.84999999998281,
+     "th_b": 53.84999999998281,
+     "droite": 36.15000000001719,
+     "larg": 37.152834372717905,
+     "coinc": 5.205516776551144e-11
+    },
+    {
+     "j": 8,
+     "a": 1,
+     "b": 4,
+     "L": 167.518796903307,
+     "dih": 107.69999999996665,
+     "th_a": 53.849999999983396,
+     "th_b": 53.849999999983325,
+     "droite": 36.150000000016604,
+     "larg": 37.15283437272157,
+     "coinc": 6.908262372759873e-11
+    },
+    {
+     "j": 9,
+     "a": 2,
+     "b": 4,
+     "L": 154.11582658017346,
+     "dih": 129.92606131750574,
+     "th_a": 64.96303065875284,
+     "th_b": 64.96303065875287,
+     "droite": 25.036969341247158,
+     "larg": 33.11130695206799,
+     "coinc": 2.6690520869577128e-11
+    },
+    {
+     "j": 10,
+     "a": 2,
+     "b": 6,
+     "L": 99.86375048456927,
+     "dih": 111.8938859063026,
+     "th_a": 55.946942953153865,
+     "th_b": 55.94694295314875,
+     "droite": 34.053057046846135,
+     "larg": 36.20917053191466,
+     "coinc": 3.408995076260486e-11
+    },
+    {
+     "j": 11,
+     "a": 2,
+     "b": 3,
+     "L": 167.51879690334698,
+     "dih": 107.69999999996602,
+     "th_a": 53.84999999998301,
+     "th_b": 53.84999999998301,
+     "droite": 36.15000000001699,
+     "larg": 37.15283437264392,
+     "coinc": 7.06371286365591e-11
+    },
+    {
+     "j": 12,
+     "a": 2,
+     "b": 11,
+     "L": 99.86375048457853,
+     "dih": 111.89388590630257,
+     "th_a": 55.946942953151535,
+     "th_b": 55.94694295315102,
+     "droite": 34.053057046848465,
+     "larg": 36.209170531925615,
+     "coinc": 3.428044043953209e-11
+    },
+    {
+     "j": 13,
+     "a": 3,
+     "b": 5,
+     "L": 167.51879690334718,
+     "dih": 107.69999999996665,
+     "th_a": 53.849999999983325,
+     "th_b": 53.8499999999833,
+     "droite": 36.150000000016675,
+     "larg": 37.152834372714594,
+     "coinc": 5.846306294235545e-11
+    },
+    {
+     "j": 14,
+     "a": 3,
+     "b": 11,
+     "L": 167.51879690335207,
+     "dih": 107.69999999996563,
+     "th_a": 53.849999999982856,
+     "th_b": 53.84999999998281,
+     "droite": 36.150000000017144,
+     "larg": 37.152834372710345,
+     "coinc": 6.11496996027586e-11
+    },
+    {
+     "j": 15,
+     "a": 3,
+     "b": 6,
+     "L": 167.51879690333877,
+     "dih": 107.69999999996563,
+     "th_a": 53.84999999998281,
+     "th_b": 53.84999999998284,
+     "droite": 36.15000000001719,
+     "larg": 37.1528343727201,
+     "coinc": 5.530840373966668e-11
+    },
+    {
+     "j": 16,
+     "a": 3,
+     "b": 7,
+     "L": 167.51879690330688,
+     "dih": 107.69999999996665,
+     "th_a": 53.84999999998334,
+     "th_b": 53.849999999983325,
+     "droite": 36.15000000001666,
+     "larg": 37.152834372721586,
+     "coinc": 5.640815837657348e-11
+    },
+    {
+     "j": 17,
+     "a": 4,
+     "b": 9,
+     "L": 99.86375048459477,
+     "dih": 111.89388590627873,
+     "th_a": 55.94694295313863,
+     "th_b": 55.94694295314008,
+     "droite": 34.05305704686137,
+     "larg": 36.2091705319016,
+     "coinc": 2.475591360202235e-11
+    },
+    {
+     "j": 18,
+     "a": 4,
+     "b": 6,
+     "L": 154.11582658022257,
+     "dih": 129.92606131749136,
+     "th_a": 64.96303065874581,
+     "th_b": 64.96303065874562,
+     "droite": 25.036969341254192,
+     "larg": 33.111306952031796,
+     "coinc": 2.6301973402915034e-11
+    },
+    {
+     "j": 19,
+     "a": 5,
+     "b": 8,
+     "L": 154.1158265802156,
+     "dih": 129.9260613175057,
+     "th_a": 64.9630306587529,
+     "th_b": 64.96303065875293,
+     "droite": 25.0369693412471,
+     "larg": 33.11130695207516,
+     "coinc": 2.1278898403707227e-11
+    },
+    {
+     "j": 20,
+     "a": 5,
+     "b": 10,
+     "L": 154.11582658018798,
+     "dih": 129.92606131749136,
+     "th_a": 64.9630306587457,
+     "th_b": 64.96303065874568,
+     "droite": 25.036969341254306,
+     "larg": 33.11130695203308,
+     "coinc": 3.127362298012355e-11
+    },
+    {
+     "j": 21,
+     "a": 5,
+     "b": 11,
+     "L": 99.8637504845807,
+     "dih": 111.89388590627873,
+     "th_a": 55.9469429531387,
+     "th_b": 55.94694295314001,
+     "droite": 34.0530570468613,
+     "larg": 36.20917053191284,
+     "coinc": 3.1387673440216716e-11
+    },
+    {
+     "j": 22,
+     "a": 5,
+     "b": 7,
+     "L": 99.86375048457761,
+     "dih": 111.8938859063225,
+     "th_a": 55.946942953161255,
+     "th_b": 55.946942953161255,
+     "droite": 34.053057046838745,
+     "larg": 36.20917053195731,
+     "coinc": 2.699987600880239e-11
+    },
+    {
+     "j": 23,
+     "a": 6,
+     "b": 9,
+     "L": 154.1158265802095,
+     "dih": 129.92606131748875,
+     "th_a": 64.96303065874433,
+     "th_b": 64.96303065874437,
+     "droite": 25.03696934125567,
+     "larg": 33.1113069520556,
+     "coinc": 2.7052676201252662e-11
+    },
+    {
+     "j": 24,
+     "a": 6,
+     "b": 7,
+     "L": 99.86375048458768,
+     "dih": 111.89388590627873,
+     "th_a": 55.94694295314041,
+     "th_b": 55.94694295313832,
+     "droite": 34.05305704685959,
+     "larg": 36.20917053191838,
+     "coinc": 3.2051190361851054e-11
+    },
+    {
+     "j": 25,
+     "a": 7,
+     "b": 9,
+     "L": 154.11582658019643,
+     "dih": 129.92606131749136,
+     "th_a": 64.96303065874565,
+     "th_b": 64.96303065874562,
+     "droite": 25.03696934125435,
+     "larg": 33.111306952030915,
+     "coinc": 3.2886583005887775e-11
+    },
+    {
+     "j": 26,
+     "a": 7,
+     "b": 8,
+     "L": 154.11582658018156,
+     "dih": 129.9260613175057,
+     "th_a": 64.96303065875287,
+     "th_b": 64.96303065875287,
+     "droite": 25.03696934124713,
+     "larg": 33.11130695208196,
+     "coinc": 1.6831886048869334e-11
+    },
+    {
+     "j": 27,
+     "a": 8,
+     "b": 10,
+     "L": 99.86375048457911,
+     "dih": 111.89388590630259,
+     "th_a": 55.946942953150796,
+     "th_b": 55.94694295315183,
+     "droite": 34.053057046849204,
+     "larg": 36.209170531910715,
+     "coinc": 2.238260595685448e-11
+    },
+    {
+     "j": 28,
+     "a": 8,
+     "b": 9,
+     "L": 99.86375048456985,
+     "dih": 111.89388590630259,
+     "th_a": 55.94694295315308,
+     "th_b": 55.94694295314949,
+     "droite": 34.05305704684692,
+     "larg": 36.20917053189964,
+     "coinc": 2.3694404590783684e-11
+    },
+    {
+     "j": 29,
+     "a": 10,
+     "b": 11,
+     "L": 154.1158265802095,
+     "dih": 129.92606131748875,
+     "th_a": 64.9630306587444,
+     "th_b": 64.96303065874433,
+     "droite": 25.0369693412556,
+     "larg": 33.1113069520554,
+     "coinc": 2.7024898649670966e-11
+    }
+   ],
+   "bb_ref": [
+    340.75584961802997,
+    293.0,
+    358.29190356161
+   ],
+   "bb_assemblage": [
+    340.75584961802997,
+    293.0,
+    358.29190356161
+   ],
+   "somme_volumes": 9780172.973507684,
+   "volume_cavite": 10518948.69032892,
+   "volume_fusion": 9780172.973508725,
+   "volume_ref": 20299121.66383645,
+   "volumes": [
+    1190521.5095148282,
+    1190521.5095150075,
+    739912.9954479116,
+    739912.9954477189,
+    739912.9954477707,
+    739912.9954478004,
+    739912.9954478623,
+    739912.9954476579,
+    739912.9954477695,
+    739912.9954477375,
+    739912.9954477471,
+    739912.9954478716
+   ]
+  }
+ },
+ "step": {
+  "controles": [
+   {
+    "nom": "Nombre de solides",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "12 panneaux distincts"
+   },
+   {
+    "nom": "Solides valides (isValid)",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "tous valides"
+   },
+   {
+    "nom": "Coques fermées",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "1 coque fermée par solide"
+   },
+   {
+    "nom": "Topologie 7 faces / 15 arêtes / 10 sommets",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "pentagone ext. + pentagone int. + 5 biseaux"
+   },
+   {
+    "nom": "Faces toutes planes (aucun congé)",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "aucune surface courbe"
+   },
+   {
+    "nom": "Volumes strictement positifs",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "solides bien orientés"
+   },
+   {
+    "nom": "Panneaux appariés à une face de référence (bijection)",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "chaque face de référence a exactement un panneau"
+   },
+   {
+    "nom": "Face intérieure parallèle trouvée",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "une face intérieure par panneau"
+   },
+   {
+    "nom": "Face extérieure : écart au plan de référence (mm)",
+    "val": 1.0052758625533897e-10,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "sommets sur le plan exact"
+   },
+   {
+    "nom": "Face extérieure : écart des sommets au contour d'origine (mm)",
+    "val": 0.0,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "contour identique"
+   },
+   {
+    "nom": "Face extérieure : écart d'aire (mm²)",
+    "val": 3.321474650874734e-08,
+    "seuil": 0.0001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "aire identique"
+   },
+   {
+    "nom": "Épaisseur : écart min à 30 mm (mm)",
+    "val": 4.263256414560601e-13,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "sommets intérieurs à ep du plan extérieur"
+   },
+   {
+    "nom": "Épaisseur : écart max à 30 mm (mm)",
+    "val": 6.193090484885033e-11,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "idem"
+   },
+   {
+    "nom": "Distance min face extérieure - face intérieure : écart à ep (mm)",
+    "val": 1.1585754577936314e-10,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "distance 3D entre les deux faces"
+   },
+   {
+    "nom": "Matière côté intérieur : sondes (ep/2 dedans, 1 mm dehors)",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "12 panneaux OK"
+   },
+   {
+    "nom": "Centre de masse entre 0 et ep sous le plan extérieur",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "profondeur du centre de masse"
+   },
+   {
+    "nom": "Panneau inclus dans le polyèdre : |V(panneau ∩ réf) - V(panneau)| max (mm³)",
+    "val": 0.0,
+    "seuil": 0.001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "aucune matière hors du polyèdre"
+   },
+   {
+    "nom": "Jonctions identifiées (arêtes communes)",
+    "val": 30,
+    "seuil": 30,
+    "mode": "==",
+    "ok": true,
+    "desc": "30 arêtes communes, 2 panneaux chacune"
+   },
+   {
+    "nom": "Jonctions : coïncidence des faces de biseau (mm)",
+    "val": 1.0925378031784583e-10,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "mêmes 4 sommets des deux côtés"
+   },
+   {
+    "nom": "Jonctions : normales opposées, écart (°)",
+    "val": 4.261106734345603e-14,
+    "seuil": 1e-05,
+    "mode": "<=",
+    "ok": true,
+    "desc": "faces de biseau face à face"
+   },
+   {
+    "nom": "Jonctions : écart d'aire des faces de biseau (mm²)",
+    "val": 1.9105755200143903e-08,
+    "seuil": 0.0001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "biseaux identiques"
+   },
+   {
+    "nom": "Biseau : angle panneau (face ext./biseau) - demi-dièdre de référence (°)",
+    "val": 2.9245939003885724e-11,
+    "seuil": 1e-05,
+    "mode": "<=",
+    "ok": true,
+    "desc": "angle dans la matière = dièdre/2"
+   },
+   {
+    "nom": "Biseau : symétrie entre les deux panneaux (°)",
+    "val": 5.847766715305625e-11,
+    "seuil": 1e-05,
+    "mode": "<=",
+    "ok": true,
+    "desc": "angles égaux de part et d'autre"
+   },
+   {
+    "nom": "Biseau : écart à la bissectrice théorique (°)",
+    "val": 7.109177101020891e-11,
+    "seuil": 1e-05,
+    "mode": "<=",
+    "ok": true,
+    "desc": "plan de biseau = plan bissecteur"
+   },
+   {
+    "nom": "Sommets du polyèdre retrouvés",
+    "val": 20,
+    "seuil": 20,
+    "mode": "==",
+    "ok": true,
+    "desc": "20 sommets"
+   },
+   {
+    "nom": "Sommets avec exactement 3 panneaux",
+    "val": 20,
+    "seuil": 20,
+    "mode": "==",
+    "ok": true,
+    "desc": "3 panneaux concourent à chaque sommet"
+   },
+   {
+    "nom": "Sommets intérieurs : dispersion entre les 3 panneaux (mm)",
+    "val": 1.0925378031784583e-10,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "pas de jour aux sommets"
+   },
+   {
+    "nom": "Sommets intérieurs : écart au polyèdre décalé de -ep (mm)",
+    "val": 1.270682445341525e-10,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "contrôle indépendant (makeOffsetShape)"
+   },
+   {
+    "nom": "Intersection volumique maximale entre 2 panneaux (mm³), 66 paires",
+    "val": 0.0,
+    "seuil": 0.001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "aucune intersection non voulue"
+   },
+   {
+    "nom": "|V(fusion) - ΣV(panneaux)| (mm³)",
+    "val": 2.9243528842926025e-06,
+    "seuil": 0.01,
+    "mode": "<=",
+    "ok": true,
+    "desc": "pas de recouvrement"
+   },
+   {
+    "nom": "|V(réf) - ΣV(panneaux) - V(cavité décalée)| (mm³)",
+    "val": 1.473352313041687e-06,
+    "seuil": 0.01,
+    "mode": "<=",
+    "ok": true,
+    "desc": "pas de jour : les panneaux remplissent exactement la coque de 30 mm"
+   },
+   {
+    "nom": "Volume commun cavité ∩ panneaux (mm³)",
+    "val": 0.0,
+    "seuil": 0.001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "panneaux hors de la cavité"
+   },
+   {
+    "nom": "|V(réf - panneaux) - V(cavité)| (mm³)",
+    "val": 1.4994293451309204e-06,
+    "seuil": 0.01,
+    "mode": "<=",
+    "ok": true,
+    "desc": "contrôle par soustraction booléenne"
+   },
+   {
+    "nom": "Encombrement : écart maximal des 6 bornes (mm)",
+    "val": 0.0,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "même encombrement que la référence"
+   }
+  ],
+  "details": {
+   "jonctions": [
+    {
+     "j": 0,
+     "a": 0,
+     "b": 1,
+     "L": 167.51879690334707,
+     "dih": 107.69999999996665,
+     "th_a": 53.849999999991354,
+     "th_b": 53.84999999997531,
+     "droite": 36.150000000008646,
+     "larg": 37.15283437266268,
+     "coinc": 7.214723860222614e-11
+    },
+    {
+     "j": 1,
+     "a": 0,
+     "b": 4,
+     "L": 99.86375048458689,
+     "dih": 111.8938859063225,
+     "th_a": 55.946942953161255,
+     "th_b": 55.946942953161255,
+     "droite": 34.053057046838745,
+     "larg": 36.20917053195967,
+     "coinc": 3.160986062875539e-11
+    },
+    {
+     "j": 2,
+     "a": 0,
+     "b": 2,
+     "L": 154.11582658020728,
+     "dih": 129.9260613175057,
+     "th_a": 64.96303065876091,
+     "th_b": 64.96303065874478,
+     "droite": 25.036969341239086,
+     "larg": 33.11130695207969,
+     "coinc": 1.8837216860997677e-11
+    },
+    {
+     "j": 3,
+     "a": 0,
+     "b": 11,
+     "L": 154.11582658021413,
+     "dih": 129.92606131749136,
+     "th_a": 64.96303065874733,
+     "th_b": 64.96303065874405,
+     "droite": 25.03696934125267,
+     "larg": 33.111306952047826,
+     "coinc": 2.7856704486960133e-11
+    },
+    {
+     "j": 4,
+     "a": 0,
+     "b": 10,
+     "L": 99.8637504845878,
+     "dih": 111.89388590627873,
+     "th_a": 55.94694295314146,
+     "th_b": 55.94694295313725,
+     "droite": 34.05305704685854,
+     "larg": 36.2091705319088,
+     "coinc": 2.1197623948660402e-11
+    },
+    {
+     "j": 5,
+     "a": 1,
+     "b": 10,
+     "L": 167.5187969033235,
+     "dih": 107.69999999996563,
+     "th_a": 53.84999999996403,
+     "th_b": 53.850000000001614,
+     "droite": 36.15000000003597,
+     "larg": 37.15283437270831,
+     "coinc": 5.672485350669971e-11
+    },
+    {
+     "j": 6,
+     "a": 1,
+     "b": 8,
+     "L": 167.51879690334698,
+     "dih": 107.69999999996602,
+     "th_a": 53.84999999997919,
+     "th_b": 53.849999999986835,
+     "droite": 36.15000000002081,
+     "larg": 37.15283437270374,
+     "coinc": 6.403527349770838e-11
+    },
+    {
+     "j": 7,
+     "a": 1,
+     "b": 9,
+     "L": 167.5187969033102,
+     "dih": 107.69999999996563,
+     "th_a": 53.84999999995357,
+     "th_b": 53.850000000012045,
+     "droite": 36.15000000004643,
+     "larg": 37.15283437274067,
+     "coinc": 1.0778581279652696e-10
+    },
+    {
+     "j": 8,
+     "a": 1,
+     "b": 4,
+     "L": 167.518796903307,
+     "dih": 107.69999999996665,
+     "th_a": 53.84999999997531,
+     "th_b": 53.849999999991354,
+     "droite": 36.15000000002469,
+     "larg": 37.15283437272152,
+     "coinc": 1.0775328087632122e-10
+    },
+    {
+     "j": 9,
+     "a": 2,
+     "b": 4,
+     "L": 154.11582658017346,
+     "dih": 129.92606131750574,
+     "th_a": 64.96303065876252,
+     "th_b": 64.96303065874324,
+     "droite": 25.03696934123748,
+     "larg": 33.11130695207253,
+     "coinc": 3.089073159109476e-11
+    },
+    {
+     "j": 10,
+     "a": 2,
+     "b": 6,
+     "L": 99.86375048456927,
+     "dih": 111.8938859063026,
+     "th_a": 55.9469429531658,
+     "th_b": 55.9469429531368,
+     "droite": 34.0530570468342,
+     "larg": 36.20917053191958,
+     "coinc": 3.4639995380795296e-11
+    },
+    {
+     "j": 11,
+     "a": 2,
+     "b": 3,
+     "L": 167.51879690334698,
+     "dih": 107.69999999996602,
+     "th_a": 53.849999999986835,
+     "th_b": 53.84999999997919,
+     "droite": 36.150000000013165,
+     "larg": 37.15283437264433,
+     "coinc": 7.161221812039576e-11
+    },
+    {
+     "j": 12,
+     "a": 2,
+     "b": 11,
+     "L": 99.86375048457853,
+     "dih": 111.89388590630257,
+     "th_a": 55.94694295316992,
+     "th_b": 55.94694295313265,
+     "droite": 34.05305704683008,
+     "larg": 36.20917053192776,
+     "coinc": 3.1551691585055726e-11
+    },
+    {
+     "j": 13,
+     "a": 3,
+     "b": 5,
+     "L": 167.51879690334718,
+     "dih": 107.69999999996665,
+     "th_a": 53.84999999997531,
+     "th_b": 53.849999999991354,
+     "droite": 36.15000000002469,
+     "larg": 37.15283437271932,
+     "coinc": 5.449216876016396e-11
+    },
+    {
+     "j": 14,
+     "a": 3,
+     "b": 11,
+     "L": 167.51879690335207,
+     "dih": 107.69999999996563,
+     "th_a": 53.84999999996403,
+     "th_b": 53.850000000001614,
+     "droite": 36.15000000003597,
+     "larg": 37.152834372710046,
+     "coinc": 6.099671662437993e-11
+    },
+    {
+     "j": 15,
+     "a": 3,
+     "b": 6,
+     "L": 167.51879690333877,
+     "dih": 107.69999999996563,
+     "th_a": 53.84999999995357,
+     "th_b": 53.850000000012045,
+     "droite": 36.15000000004643,
+     "larg": 37.152834372740095,
+     "coinc": 1.0925378031784583e-10
+    },
+    {
+     "j": 16,
+     "a": 3,
+     "b": 7,
+     "L": 167.51879690330688,
+     "dih": 107.69999999996665,
+     "th_a": 53.84999999997531,
+     "th_b": 53.849999999991354,
+     "droite": 36.15000000002469,
+     "larg": 37.15283437272631,
+     "coinc": 1.0662771164682099e-10
+    },
+    {
+     "j": 17,
+     "a": 4,
+     "b": 9,
+     "L": 99.86375048459477,
+     "dih": 111.89388590627873,
+     "th_a": 55.946942953142184,
+     "th_b": 55.946942953136514,
+     "droite": 34.053057046857816,
+     "larg": 36.209170531960474,
+     "coinc": 8.000711204658728e-12
+    },
+    {
+     "j": 18,
+     "a": 4,
+     "b": 6,
+     "L": 154.11582658022257,
+     "dih": 129.92606131749136,
+     "th_a": 64.96303065874733,
+     "th_b": 64.96303065874405,
+     "droite": 25.03696934125267,
+     "larg": 33.11130695208367,
+     "coinc": 2.2357902090130086e-11
+    },
+    {
+     "j": 19,
+     "a": 5,
+     "b": 8,
+     "L": 154.1158265802156,
+     "dih": 129.9260613175057,
+     "th_a": 64.96303065876091,
+     "th_b": 64.96303065874478,
+     "droite": 25.036969341239086,
+     "larg": 33.11130695210452,
+     "coinc": 2.3575264008026884e-11
+    },
+    {
+     "j": 20,
+     "a": 5,
+     "b": 10,
+     "L": 154.11582658018798,
+     "dih": 129.92606131749136,
+     "th_a": 64.96303065874733,
+     "th_b": 64.96303065874405,
+     "droite": 25.03696934125267,
+     "larg": 33.11130695206157,
+     "coinc": 3.742180019195396e-11
+    },
+    {
+     "j": 21,
+     "a": 5,
+     "b": 11,
+     "L": 99.8637504845807,
+     "dih": 111.89388590627873,
+     "th_a": 55.94694295314204,
+     "th_b": 55.9469429531367,
+     "droite": 34.05305704685796,
+     "larg": 36.2091705319153,
+     "coinc": 3.741990123484883e-11
+    },
+    {
+     "j": 22,
+     "a": 5,
+     "b": 7,
+     "L": 99.86375048457761,
+     "dih": 111.8938859063225,
+     "th_a": 55.946942953161255,
+     "th_b": 55.946942953161255,
+     "droite": 34.053057046838745,
+     "larg": 36.20917053198265,
+     "coinc": 2.999911430379143e-11
+    },
+    {
+     "j": 23,
+     "a": 6,
+     "b": 9,
+     "L": 154.1158265802095,
+     "dih": 129.92606131748875,
+     "th_a": 64.96303065874433,
+     "th_b": 64.96303065874437,
+     "droite": 25.03696934125567,
+     "larg": 33.111306952099994,
+     "coinc": 2.8276737143911314e-11
+    },
+    {
+     "j": 24,
+     "a": 6,
+     "b": 7,
+     "L": 99.86375048458768,
+     "dih": 111.89388590627873,
+     "th_a": 55.94694295313596,
+     "th_b": 55.94694295314278,
+     "droite": 34.05305704686404,
+     "larg": 36.20917053195683,
+     "coinc": 1.999467258428922e-11
+    },
+    {
+     "j": 25,
+     "a": 7,
+     "b": 9,
+     "L": 154.11582658019643,
+     "dih": 129.92606131749136,
+     "th_a": 64.96303065874733,
+     "th_b": 64.96303065874405,
+     "droite": 25.03696934125267,
+     "larg": 33.111306952083446,
+     "coinc": 1.999467258428922e-11
+    },
+    {
+     "j": 26,
+     "a": 7,
+     "b": 8,
+     "L": 154.11582658018156,
+     "dih": 129.9260613175057,
+     "th_a": 64.96303065874324,
+     "th_b": 64.96303065876249,
+     "droite": 25.036969341256764,
+     "larg": 33.11130695210302,
+     "coinc": 1.597630649756837e-11
+    },
+    {
+     "j": 27,
+     "a": 8,
+     "b": 10,
+     "L": 99.86375048457911,
+     "dih": 111.89388590630259,
+     "th_a": 55.946942953171344,
+     "th_b": 55.946942953131256,
+     "droite": 34.053057046828656,
+     "larg": 36.20917053195733,
+     "coinc": 1.4148417163691233e-11
+    },
+    {
+     "j": 28,
+     "a": 8,
+     "b": 9,
+     "L": 99.86375048456985,
+     "dih": 111.89388590630259,
+     "th_a": 55.94694295316721,
+     "th_b": 55.94694295313539,
+     "droite": 34.05305704683279,
+     "larg": 36.209170531951344,
+     "coinc": 2.23515468029546e-11
+    },
+    {
+     "j": 29,
+     "a": 10,
+     "b": 11,
+     "L": 154.1158265802095,
+     "dih": 129.92606131748875,
+     "th_a": 64.9630306587444,
+     "th_b": 64.96303065874433,
+     "droite": 25.0369693412556,
+     "larg": 33.111306952060005,
+     "coinc": 2.8281761886065817e-11
+    }
+   ],
+   "bb_ref": [
+    340.75584961802997,
+    293.0,
+    358.29190356161
+   ],
+   "bb_assemblage": [
+    340.75584961802997,
+    293.0,
+    358.29190356161
+   ],
+   "somme_volumes": 9780172.973509002,
+   "volume_cavite": 10518948.69032892,
+   "volume_fusion": 9780172.973506078,
+   "volume_ref": 20299121.66383645,
+   "volumes": [
+    1190521.5095146135,
+    1190521.5095147765,
+    739912.9954479849,
+    739912.9954477826,
+    739912.9954476149,
+    739912.9954478326,
+    739912.9954482277,
+    739912.9954480149,
+    739912.9954480267,
+    739912.9954480815,
+    739912.9954480168,
+    739912.9954480293
+   ]
+  }
+ },
+ "fcstd": {
+  "controles": [
+   {
+    "nom": "Nombre de solides",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "12 panneaux distincts"
+   },
+   {
+    "nom": "Solides valides (isValid)",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "tous valides"
+   },
+   {
+    "nom": "Coques fermées",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "1 coque fermée par solide"
+   },
+   {
+    "nom": "Topologie 7 faces / 15 arêtes / 10 sommets",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "pentagone ext. + pentagone int. + 5 biseaux"
+   },
+   {
+    "nom": "Faces toutes planes (aucun congé)",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "aucune surface courbe"
+   },
+   {
+    "nom": "Volumes strictement positifs",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "solides bien orientés"
+   },
+   {
+    "nom": "Panneaux appariés à une face de référence (bijection)",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "chaque face de référence a exactement un panneau"
+   },
+   {
+    "nom": "Face intérieure parallèle trouvée",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "une face intérieure par panneau"
+   },
+   {
+    "nom": "Face extérieure : écart au plan de référence (mm)",
+    "val": 1.0052758625533897e-10,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "sommets sur le plan exact"
+   },
+   {
+    "nom": "Face extérieure : écart des sommets au contour d'origine (mm)",
+    "val": 3.319789447999951e-16,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "contour identique"
+   },
+   {
+    "nom": "Face extérieure : écart d'aire (mm²)",
+    "val": 1.3802491594105959e-08,
+    "seuil": 0.0001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "aire identique"
+   },
+   {
+    "nom": "Épaisseur : écart min à 30 mm (mm)",
+    "val": 5.684341886080802e-14,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "sommets intérieurs à ep du plan extérieur"
+   },
+   {
+    "nom": "Épaisseur : écart max à 30 mm (mm)",
+    "val": 5.684341886080802e-14,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "idem"
+   },
+   {
+    "nom": "Distance min face extérieure - face intérieure : écart à ep (mm)",
+    "val": 5.53406209746754e-11,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "distance 3D entre les deux faces"
+   },
+   {
+    "nom": "Matière côté intérieur : sondes (ep/2 dedans, 1 mm dehors)",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "12 panneaux OK"
+   },
+   {
+    "nom": "Centre de masse entre 0 et ep sous le plan extérieur",
+    "val": 12,
+    "seuil": 12,
+    "mode": "==",
+    "ok": true,
+    "desc": "profondeur du centre de masse"
+   },
+   {
+    "nom": "Panneau inclus dans le polyèdre : |V(panneau ∩ réf) - V(panneau)| max (mm³)",
+    "val": 2.3283064365386963e-10,
+    "seuil": 0.001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "aucune matière hors du polyèdre"
+   },
+   {
+    "nom": "Jonctions identifiées (arêtes communes)",
+    "val": 30,
+    "seuil": 30,
+    "mode": "==",
+    "ok": true,
+    "desc": "30 arêtes communes, 2 panneaux chacune"
+   },
+   {
+    "nom": "Jonctions : coïncidence des faces de biseau (mm)",
+    "val": 7.114450104628876e-11,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "mêmes 4 sommets des deux côtés"
+   },
+   {
+    "nom": "Jonctions : normales opposées, écart (°)",
+    "val": 9.756581535022652e-14,
+    "seuil": 1e-05,
+    "mode": "<=",
+    "ok": true,
+    "desc": "faces de biseau face à face"
+   },
+   {
+    "nom": "Jonctions : écart d'aire des faces de biseau (mm²)",
+    "val": 8.581992005929351e-09,
+    "seuil": 0.0001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "biseaux identiques"
+   },
+   {
+    "nom": "Biseau : angle panneau (face ext./biseau) - demi-dièdre de référence (°)",
+    "val": 2.5650592760939617e-12,
+    "seuil": 1e-05,
+    "mode": "<=",
+    "ok": true,
+    "desc": "angle dans la matière = dièdre/2"
+   },
+   {
+    "nom": "Biseau : symétrie entre les deux panneaux (°)",
+    "val": 5.115907697472721e-12,
+    "seuil": 1e-05,
+    "mode": "<=",
+    "ok": true,
+    "desc": "angles égaux de part et d'autre"
+   },
+   {
+    "nom": "Biseau : écart à la bissectrice théorique (°)",
+    "val": 4.47512597698587e-11,
+    "seuil": 1e-05,
+    "mode": "<=",
+    "ok": true,
+    "desc": "plan de biseau = plan bissecteur"
+   },
+   {
+    "nom": "Sommets du polyèdre retrouvés",
+    "val": 20,
+    "seuil": 20,
+    "mode": "==",
+    "ok": true,
+    "desc": "20 sommets"
+   },
+   {
+    "nom": "Sommets avec exactement 3 panneaux",
+    "val": 20,
+    "seuil": 20,
+    "mode": "==",
+    "ok": true,
+    "desc": "3 panneaux concourent à chaque sommet"
+   },
+   {
+    "nom": "Sommets intérieurs : dispersion entre les 3 panneaux (mm)",
+    "val": 7.114450104628876e-11,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "pas de jour aux sommets"
+   },
+   {
+    "nom": "Sommets intérieurs : écart au polyèdre décalé de -ep (mm)",
+    "val": 1.2402443727546706e-10,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "contrôle indépendant (makeOffsetShape)"
+   },
+   {
+    "nom": "Intersection volumique maximale entre 2 panneaux (mm³), 66 paires",
+    "val": 0.0,
+    "seuil": 0.001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "aucune intersection non voulue"
+   },
+   {
+    "nom": "|V(fusion) - ΣV(panneaux)| (mm³)",
+    "val": 1.041218638420105e-06,
+    "seuil": 0.01,
+    "mode": "<=",
+    "ok": true,
+    "desc": "pas de recouvrement"
+   },
+   {
+    "nom": "|V(réf) - ΣV(panneaux) - V(cavité décalée)| (mm³)",
+    "val": 1.5459954738616943e-07,
+    "seuil": 0.01,
+    "mode": "<=",
+    "ok": true,
+    "desc": "pas de jour : les panneaux remplissent exactement la coque de 30 mm"
+   },
+   {
+    "nom": "Volume commun cavité ∩ panneaux (mm³)",
+    "val": 0.0,
+    "seuil": 0.001,
+    "mode": "<=",
+    "ok": true,
+    "desc": "panneaux hors de la cavité"
+   },
+   {
+    "nom": "|V(réf - panneaux) - V(cavité)| (mm³)",
+    "val": 1.5068799257278442e-06,
+    "seuil": 0.01,
+    "mode": "<=",
+    "ok": true,
+    "desc": "contrôle par soustraction booléenne"
+   },
+   {
+    "nom": "Encombrement : écart maximal des 6 bornes (mm)",
+    "val": 0.0,
+    "seuil": 1e-06,
+    "mode": "<=",
+    "ok": true,
+    "desc": "même encombrement que la référence"
+   }
+  ],
+  "details": {
+   "jonctions": [
+    {
+     "j": 0,
+     "a": 0,
+     "b": 1,
+     "L": 167.51879690334707,
+     "dih": 107.69999999996665,
+     "th_a": 53.849999999983396,
+     "th_b": 53.849999999983325,
+     "droite": 36.150000000016604,
+     "larg": 37.15283437265734,
+     "coinc": 7.114450104628876e-11
+    },
+    {
+     "j": 1,
+     "a": 0,
+     "b": 4,
+     "L": 99.86375048458689,
+     "dih": 111.8938859063225,
+     "th_a": 55.946942953161255,
+     "th_b": 55.946942953161255,
+     "droite": 34.053057046838745,
+     "larg": 36.20917053195362,
+     "coinc": 2.6918599970838363e-11
+    },
+    {
+     "j": 2,
+     "a": 0,
+     "b": 2,
+     "L": 154.11582658020728,
+     "dih": 129.9260613175057,
+     "th_a": 64.96303065875277,
+     "th_b": 64.96303065875284,
+     "droite": 25.03696934124723,
+     "larg": 33.1113069520735,
+     "coinc": 2.3150537870793577e-11
+    },
+    {
+     "j": 3,
+     "a": 0,
+     "b": 11,
+     "L": 154.11582658021413,
+     "dih": 129.92606131749136,
+     "th_a": 64.96303065874565,
+     "th_b": 64.96303065874568,
+     "droite": 25.03696934125435,
+     "larg": 33.111306952046874,
+     "coinc": 2.65934912391564e-11
+    },
+    {
+     "j": 4,
+     "a": 0,
+     "b": 10,
+     "L": 99.8637504845878,
+     "dih": 111.89388590627873,
+     "th_a": 55.946942953139015,
+     "th_b": 55.94694295313967,
+     "droite": 34.053057046860985,
+     "larg": 36.20917053190268,
+     "coinc": 2.2728085295378728e-11
+    },
+    {
+     "j": 5,
+     "a": 1,
+     "b": 10,
+     "L": 167.5187969033235,
+     "dih": 107.69999999996563,
+     "th_a": 53.84999999998284,
+     "th_b": 53.849999999982785,
+     "droite": 36.15000000001716,
+     "larg": 37.152834372708114,
+     "coinc": 5.779167968051857e-11
+    },
+    {
+     "j": 6,
+     "a": 1,
+     "b": 8,
+     "L": 167.51879690334698,
+     "dih": 107.69999999996602,
+     "th_a": 53.84999999998301,
+     "th_b": 53.84999999998301,
+     "droite": 36.15000000001699,
+     "larg": 37.152834372703936,
+     "coinc": 6.523050736010484e-11
+    },
+    {
+     "j": 7,
+     "a": 1,
+     "b": 9,
+     "L": 167.5187969033102,
+     "dih": 107.69999999996563,
+     "th_a": 53.84999999998281,
+     "th_b": 53.84999999998281,
+     "droite": 36.15000000001719,
+     "larg": 37.152834372717905,
+     "coinc": 5.205516776551144e-11
+    },
+    {
+     "j": 8,
+     "a": 1,
+     "b": 4,
+     "L": 167.518796903307,
+     "dih": 107.69999999996665,
+     "th_a": 53.849999999983396,
+     "th_b": 53.849999999983325,
+     "droite": 36.150000000016604,
+     "larg": 37.15283437272157,
+     "coinc": 6.908262372759873e-11
+    },
+    {
+     "j": 9,
+     "a": 2,
+     "b": 4,
+     "L": 154.11582658017346,
+     "dih": 129.92606131750574,
+     "th_a": 64.96303065875284,
+     "th_b": 64.96303065875284,
+     "droite": 25.036969341247158,
+     "larg": 33.11130695206799,
+     "coinc": 2.669035349070728e-11
+    },
+    {
+     "j": 10,
+     "a": 2,
+     "b": 6,
+     "L": 99.86375048456927,
+     "dih": 111.8938859063026,
+     "th_a": 55.946942953153865,
+     "th_b": 55.94694295314875,
+     "droite": 34.053057046846135,
+     "larg": 36.20917053191466,
+     "coinc": 3.408995076260486e-11
+    },
+    {
+     "j": 11,
+     "a": 2,
+     "b": 3,
+     "L": 167.51879690334698,
+     "dih": 107.69999999996602,
+     "th_a": 53.84999999998301,
+     "th_b": 53.84999999998301,
+     "droite": 36.15000000001699,
+     "larg": 37.15283437264392,
+     "coinc": 7.06371286365591e-11
+    },
+    {
+     "j": 12,
+     "a": 2,
+     "b": 11,
+     "L": 99.86375048457853,
+     "dih": 111.89388590630257,
+     "th_a": 55.946942953151535,
+     "th_b": 55.94694295315102,
+     "droite": 34.053057046848465,
+     "larg": 36.209170531925615,
+     "coinc": 3.428044043953209e-11
+    },
+    {
+     "j": 13,
+     "a": 3,
+     "b": 5,
+     "L": 167.51879690334718,
+     "dih": 107.69999999996665,
+     "th_a": 53.849999999983325,
+     "th_b": 53.8499999999833,
+     "droite": 36.150000000016675,
+     "larg": 37.152834372714594,
+     "coinc": 5.846306294235545e-11
+    },
+    {
+     "j": 14,
+     "a": 3,
+     "b": 11,
+     "L": 167.51879690335207,
+     "dih": 107.69999999996563,
+     "th_a": 53.849999999982856,
+     "th_b": 53.84999999998281,
+     "droite": 36.150000000017144,
+     "larg": 37.152834372710345,
+     "coinc": 6.11496996027586e-11
+    },
+    {
+     "j": 15,
+     "a": 3,
+     "b": 6,
+     "L": 167.51879690333877,
+     "dih": 107.69999999996563,
+     "th_a": 53.84999999998281,
+     "th_b": 53.84999999998284,
+     "droite": 36.15000000001719,
+     "larg": 37.1528343727201,
+     "coinc": 5.530840373966668e-11
+    },
+    {
+     "j": 16,
+     "a": 3,
+     "b": 7,
+     "L": 167.51879690330688,
+     "dih": 107.69999999996665,
+     "th_a": 53.84999999998334,
+     "th_b": 53.8499999999833,
+     "droite": 36.15000000001666,
+     "larg": 37.152834372721586,
+     "coinc": 5.640815837657348e-11
+    },
+    {
+     "j": 17,
+     "a": 4,
+     "b": 9,
+     "L": 99.86375048459477,
+     "dih": 111.89388590627873,
+     "th_a": 55.94694295313863,
+     "th_b": 55.94694295314008,
+     "droite": 34.05305704686137,
+     "larg": 36.2091705319016,
+     "coinc": 2.475591360202235e-11
+    },
+    {
+     "j": 18,
+     "a": 4,
+     "b": 6,
+     "L": 154.11582658022257,
+     "dih": 129.92606131749136,
+     "th_a": 64.96303065874581,
+     "th_b": 64.96303065874562,
+     "droite": 25.036969341254192,
+     "larg": 33.111306952031796,
+     "coinc": 2.6301973402915034e-11
+    },
+    {
+     "j": 19,
+     "a": 5,
+     "b": 8,
+     "L": 154.1158265802156,
+     "dih": 129.9260613175057,
+     "th_a": 64.9630306587529,
+     "th_b": 64.96303065875293,
+     "droite": 25.0369693412471,
+     "larg": 33.11130695207516,
+     "coinc": 2.127862659343249e-11
+    },
+    {
+     "j": 20,
+     "a": 5,
+     "b": 10,
+     "L": 154.11582658018798,
+     "dih": 129.92606131749136,
+     "th_a": 64.9630306587457,
+     "th_b": 64.96303065874568,
+     "droite": 25.036969341254306,
+     "larg": 33.11130695203308,
+     "coinc": 3.127362298012355e-11
+    },
+    {
+     "j": 21,
+     "a": 5,
+     "b": 11,
+     "L": 99.8637504845807,
+     "dih": 111.89388590627873,
+     "th_a": 55.9469429531387,
+     "th_b": 55.94694295314001,
+     "droite": 34.0530570468613,
+     "larg": 36.20917053191284,
+     "coinc": 3.1387673440216716e-11
+    },
+    {
+     "j": 22,
+     "a": 5,
+     "b": 7,
+     "L": 99.86375048457761,
+     "dih": 111.8938859063225,
+     "th_a": 55.946942953161255,
+     "th_b": 55.946942953161255,
+     "droite": 34.053057046838745,
+     "larg": 36.20917053195731,
+     "coinc": 2.699987600880239e-11
+    },
+    {
+     "j": 23,
+     "a": 6,
+     "b": 9,
+     "L": 154.1158265802095,
+     "dih": 129.92606131748875,
+     "th_a": 64.96303065874433,
+     "th_b": 64.96303065874437,
+     "droite": 25.03696934125567,
+     "larg": 33.1113069520556,
+     "coinc": 2.7052676201252662e-11
+    },
+    {
+     "j": 24,
+     "a": 6,
+     "b": 7,
+     "L": 99.86375048458768,
+     "dih": 111.89388590627873,
+     "th_a": 55.94694295314041,
+     "th_b": 55.94694295313832,
+     "droite": 34.05305704685959,
+     "larg": 36.20917053191838,
+     "coinc": 3.2051190361851054e-11
+    },
+    {
+     "j": 25,
+     "a": 7,
+     "b": 9,
+     "L": 154.11582658019643,
+     "dih": 129.92606131749136,
+     "th_a": 64.96303065874565,
+     "th_b": 64.96303065874562,
+     "droite": 25.03696934125435,
+     "larg": 33.111306952030915,
+     "coinc": 3.2886583005887775e-11
+    },
+    {
+     "j": 26,
+     "a": 7,
+     "b": 8,
+     "L": 154.11582658018156,
+     "dih": 129.9260613175057,
+     "th_a": 64.96303065875287,
+     "th_b": 64.96303065875287,
+     "droite": 25.03696934124713,
+     "larg": 33.11130695208196,
+     "coinc": 1.683154242455398e-11
+    },
+    {
+     "j": 27,
+     "a": 8,
+     "b": 10,
+     "L": 99.86375048457911,
+     "dih": 111.89388590630259,
+     "th_a": 55.946942953150796,
+     "th_b": 55.94694295315183,
+     "droite": 34.053057046849204,
+     "larg": 36.209170531910715,
+     "coinc": 2.238260595685448e-11
+    },
+    {
+     "j": 28,
+     "a": 8,
+     "b": 9,
+     "L": 99.86375048456985,
+     "dih": 111.89388590630259,
+     "th_a": 55.94694295315308,
+     "th_b": 55.94694295314949,
+     "droite": 34.05305704684692,
+     "larg": 36.20917053189964,
+     "coinc": 2.3694404590783684e-11
+    },
+    {
+     "j": 29,
+     "a": 10,
+     "b": 11,
+     "L": 154.1158265802095,
+     "dih": 129.92606131748875,
+     "th_a": 64.9630306587444,
+     "th_b": 64.96303065874433,
+     "droite": 25.0369693412556,
+     "larg": 33.1113069520554,
+     "coinc": 2.7024898649670966e-11
+    }
+   ],
+   "bb_ref": [
+    340.75584961802997,
+    293.0,
+    358.29190356161
+   ],
+   "bb_assemblage": [
+    340.75584961802997,
+    293.0,
+    358.29190356161
+   ],
+   "somme_volumes": 9780172.973507684,
+   "volume_cavite": 10518948.69032892,
+   "volume_fusion": 9780172.973508725,
+   "volume_ref": 20299121.66383645,
+   "volumes": [
+    1190521.5095148282,
+    1190521.5095150075,
+    739912.9954479116,
+    739912.9954477189,
+    739912.9954477707,
+    739912.9954478004,
+    739912.9954478623,
+    739912.9954476579,
+    739912.9954477693,
+    739912.9954477375,
+    739912.995447747,
+    739912.9954478716
+   ]
+  }
+ }
+}

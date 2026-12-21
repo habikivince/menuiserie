@@ -1,0 +1,71 @@
+{
+ "avertissements": [
+  "régénéré (sortie de ce script) : Banc_Ishitani_assemblage.step",
+  "régénéré (sortie de ce script) : B01_assise.step",
+  "régénéré (sortie de ce script) : B02_pied_gauche.step",
+  "régénéré (sortie de ce script) : B03_pied_droit.step",
+  "régénéré (sortie de ce script) : B04_traverse.step",
+  "régénéré (sortie de ce script) : Banc_Ishitani_nomenclature.csv",
+  "régénéré (sortie de ce script) : Banc_Ishitani_parametres.csv"
+ ],
+ "step_assemblage": {
+  "fichier": "/home/vincent/Menuiserie/Banc_Ishitani/STEP/Banc_Ishitani_assemblage.step",
+  "octets": 171727
+ },
+ "step_pieces": {
+  "B01": {
+   "fichier": "/home/vincent/Menuiserie/Banc_Ishitani/STEP/pieces/B01_assise.step",
+   "octets": 62189
+  },
+  "B02": {
+   "fichier": "/home/vincent/Menuiserie/Banc_Ishitani/STEP/pieces/B02_pied_gauche.step",
+   "octets": 42227
+  },
+  "B03": {
+   "fichier": "/home/vincent/Menuiserie/Banc_Ishitani/STEP/pieces/B03_pied_droit.step",
+   "octets": 42347
+  },
+  "B04": {
+   "fichier": "/home/vincent/Menuiserie/Banc_Ishitani/STEP/pieces/B04_traverse.step",
+   "octets": 17536
+  }
+ },
+ "nomenclature": "/home/vincent/Menuiserie/Banc_Ishitani/Banc_Ishitani_nomenclature.csv",
+ "masse_totale_kg": 11.58,
+ "parametres": "/home/vincent/Menuiserie/Banc_Ishitani/Banc_Ishitani_parametres.csv",
+ "verif_step_assemblage": {
+  "solides": 4,
+  "attendu": 4,
+  "volume_STEP": 19962807.6,
+  "volume_modele": 19962807.6,
+  "ecart_volume_pct": 0.0,
+  "ecart_bbox_max_mm": 0.0,
+  "valide": true
+ },
+ "verif_pieces": {
+  "B01": {
+   "solides": 1,
+   "valide": true,
+   "ecart_volume_pct": 0.0,
+   "ecart_bbox_max_mm": 0.0
+  },
+  "B02": {
+   "solides": 1,
+   "valide": true,
+   "ecart_volume_pct": 0.0,
+   "ecart_bbox_max_mm": 0.0
+  },
+  "B03": {
+   "solides": 1,
+   "valide": true,
+   "ecart_volume_pct": 0.0,
+   "ecart_bbox_max_mm": 0.0
+  },
+  "B04": {
+   "solides": 1,
+   "valide": true,
+   "ecart_volume_pct": 0.0,
+   "ecart_bbox_max_mm": 0.0
+  }
+ }
+}

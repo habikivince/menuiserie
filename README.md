@@ -1,0 +1,43 @@
+# Menuiserie — modèles FreeCAD de Vincent
+
+Projets de menuiserie, d'outillage et de fabrication modélisés dans FreeCAD
+(fichiers `.FCStd`, exports `.step`, plans, nomenclatures et scripts Python).
+
+## Projets
+
+### Assemblages japonais
+| Dossier | Contenu |
+|---|---|
+| `Kanawa_Tsugi/` | Enture en trait de Jupiter japonaise (*kanawa tsugi*), plusieurs sections de poutre |
+| `Kawai_Tsugite/` | Assemblage *kawai tsugite* |
+| `Nejire_Kumi_Tsugi/` | Queue d'aronde tordue (*nejire kumi tsugi* / *nejiri arigata*) |
+| `Sunrise_Dovetail/` | Queue d'aronde « sunrise » |
+
+### Mobilier et objets
+| Dossier | Contenu |
+|---|---|
+| `Banc_Ishitani/` | Banc à pieds hexagonaux et queues d'aronde d'onglet, reconstruit d'après la vidéo d'ISHITANI *Making a Bench for Hexagonal Legs Dining Table* (https://www.youtube.com/watch?v=oFg3L0h7HyU) |
+| `Pietement Intersection/` | Piétement à intersection |
+| `BeoLab19/` | Coque polyédrique en panneaux de bois biseautés, inspirée de la forme de l'enceinte Bang & Olufsen BeoLab 19 |
+| `Manche_Chene_Octogonal/`, `Manche_Hadi_Bois_de_fer/` | Manches d'outils (chêne octogonal, bois de fer) |
+| `Plateau_3_joueurs/` | Plateau d'échecs à trois joueurs (plateau seul) |
+
+### Claviers et CNC
+| Dossier | Contenu |
+|---|---|
+| `Keycaps_Keymacs/` | Jeux de touches pour clavier Kyria (profils DSA/XDA, disposition Ergo-L), d'après la série vidéo de Keymacs sur les touches double-injection |
+| `Repose_Poignets/` | Repose-poignets en bois inspiré du Datamancer Infinity Ergodox Hardwood Wrist Rest |
+| `Drop_Keycaps_Claviers/` | Script et catalogue CSV des jeux de touches Drop (les photos du catalogue ne sont pas incluses) |
+| `TopsCNC/` | Étude de la CNC « TopsCNC Heavy Metal » (design de Topsie, https://createforcuriosity.com/fr/designs/topscnc-heavy-metal) : générateur paramétrique, nomenclature, plans, assemblage **sans** les pièces imprimées. Les STL originaux ne sont pas redistribués : récupérez-les sur la page de l'auteur et placez-les dans `TopsCNC/STL_createforcuriosity/` pour régénérer le modèle complet. |
+
+## Ce qui n'est pas inclus
+Les vidéos de référence, les images qui en sont extraites et les sauvegardes
+automatiques de FreeCAD (`.FCBak`) ne sont pas publiées.
+
+## Licence
+Sauf mention contraire, les modèles, plans et scripts de ce dépôt sont publiés sous
+licence **Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International
+(CC BY-SA 4.0)** : voir `LICENSE`.
+Cette licence ne couvre que mon propre travail de modélisation. Les objets reconstruits
+d'après le travail d'autres créateurs restent leur création : les sources sont citées ci-dessus.
+Les noms de marques sont cités à titre descriptif.

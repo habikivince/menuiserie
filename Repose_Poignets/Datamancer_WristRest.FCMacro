@@ -1,0 +1,103 @@
+# -*- coding: utf-8 -*-
+# Datamancer Infinity Ergodox Hardwood Wrist Rest - modèle FreeCAD (workbench Part), version à chanfreins
+#
+# SOURCES
+#  - Cotes hors-tout 170 x 97 mm, poids 187 g, chêne rouge ou noyer noir :
+#    fiche produit Drop/Massdrop (drop.com/buy/datamancer-infinity-ergodox-hardwood-wrist-rest/details)
+#  - Contour : relevé sur la photo vue de dessus (pièce de droite), mis à l'échelle
+#    sur la longueur publiée de 170 mm ; la largeur obtenue (97,2 mm) retombe sur les 97 mm publiés.
+#
+# ESTIMATIONS (non publiées par Datamancer, à corriger si vous mesurez une pièce réelle)
+#  - Épaisseur 19 mm (3/4") : déduite du poids, 187 g / 710 kg/m3 (chêne rouge à 12 % d'humidité)
+#    sur l'aire de 139 cm2. La photo oblique suggère un peu moins, d'où ce paramètre à ajuster.
+#  - Chanfreins (symétriques, à 45 degrés) : 2 mm sur les arêtes verticales, 2 mm sur le pourtour
+#    supérieur, 1 mm sur le pourtour inférieur, estimés sur photo.
+#  - Non modélisé : le large pan incliné visible sur l'arête avant gauche, et d'éventuels patins.
+#
+# Repère : X le long de l'arête longue (avant), Y vers l'arrière, Z vers le haut, origine au coin
+# arrière-gauche de la boîte englobante, pièce vue de dessus comme sur la photo.
+
+import FreeCAD as App
+import Part
+from FreeCAD import Vector
+
+# ----------------------------------------------------------------------------------------
+# Paramètres (mm)
+# ----------------------------------------------------------------------------------------
+NOM_DOC   = "Datamancer_WristRest"
+NOM_OBJET = "Datamancer_Infinity_WristRest"
+CONTOUR   = [(12.8, 0.0), (158.2, 0.0), (170.0, 78.0), (88.4, 97.2), (0.0, 76.9)]  # sens anti-horaire
+EPAISSEUR = 19.0
+CH_VERT   = 2.0     # chanfrein des 5 arêtes verticales
+CH_HAUT   = 2.0     # chanfrein du pourtour supérieur
+CH_BAS    = 1.0     # chanfrein du pourtour inférieur
+DENSITE   = 0.710   # g/cm3, chêne rouge à 12 % d'humidité (noyer noir : environ 0,55 à 0,60)
+
+TOL = 1e-3
+
+
+def _vertical(e):
+    b = e.BoundBox
+    return b.XLength < TOL and b.YLength < TOL and b.ZLength > 1.0
+
+
+def _a_hauteur(z):
+    def critere(e):
+        b = e.BoundBox
+        return abs(b.ZMin - z) < TOL and abs(b.ZMax - z) < TOL
+    return critere
+
+
+def _chanfrein(forme, distance, critere, libelle):
+    aretes = [e for e in forme.Edges if critere(e)]
+    if not aretes:
+        raise RuntimeError("Aucune arête trouvée pour : " + libelle)
+    res = forme.makeChamfer(distance, aretes)
+    App.Console.PrintMessage("%s : %d arêtes, chanfrein %.1f mm\n" % (libelle, len(aretes), distance))
+    return res
+
+
+# ----------------------------------------------------------------------------------------
+# Construction
+# ----------------------------------------------------------------------------------------
+pts = [Vector(x, y, 0) for x, y in CONTOUR]
+fil = Part.makePolygon(pts + [pts[0]])
+prisme = Part.Face(fil).extrude(Vector(0, 0, EPAISSEUR))
+
+solide = _chanfrein(prisme, CH_VERT, _vertical, "Arêtes verticales")
+solide = _chanfrein(solide, CH_HAUT, _a_hauteur(EPAISSEUR), "Pourtour supérieur")
+solide = _chanfrein(solide, CH_BAS, _a_hauteur(0.0), "Pourtour inférieur")
+
+if solide.ShapeType == "Compound" and solide.Solids:
+    solide = solide.Solids[0]
+
+# ----------------------------------------------------------------------------------------
+# Document et objet (le script peut être relancé : l'objet précédent est remplacé)
+# ----------------------------------------------------------------------------------------
+if NOM_DOC in App.listDocuments():
+    doc = App.getDocument(NOM_DOC)
+else:
+    doc = App.newDocument(NOM_DOC)
+
+if doc.getObject(NOM_OBJET):
+    doc.removeObject(NOM_OBJET)
+
+obj = doc.addObject("Part::Feature", NOM_OBJET)
+obj.Shape = solide
+obj.Label = "Datamancer Infinity Ergodox - repose-poignets"
+doc.recompute()
+
+if App.GuiUp:
+    import FreeCADGui as Gui
+    obj.ViewObject.ShapeColor = (0.80, 0.62, 0.38)
+    Gui.SendMsgToActiveView("ViewFit")
+    Gui.activeDocument().activeView().viewIsometric()
+
+# ----------------------------------------------------------------------------------------
+# Contrôles
+# ----------------------------------------------------------------------------------------
+bb = solide.BoundBox
+vol_cm3 = solide.Volume / 1000.0
+App.Console.PrintMessage(
+    "Valide : %s | boîte %.1f x %.1f x %.1f mm | volume %.1f cm3 | masse %.0f g (à %.3f g/cm3), publié : 187 g\n"
+    % (solide.isValid(), bb.XLength, bb.YLength, bb.ZLength, vol_cm3, vol_cm3 * DENSITE, DENSITE))

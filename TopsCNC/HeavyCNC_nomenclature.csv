@@ -1,0 +1,65 @@
+﻿Groupe;Désignation;Matière;Dimensions;Qté modélisée;Qté liste source;Statut;Source;Remarques;Repères
+Profilés;Profilé alu 30120 fente 6;Aluminium;30120 x 450;1;1;SOURCE;liste de composants;"section réelle : item Profile 6 120x30 light (0.0.419.08) ; Section 30 (y) x 120 (x) ; dans l'etrier des connecteurs";PZ
+Profilés;Profilé alu 3030 fente 6;Aluminium;3030 x 1620;5;5;SOURCE;liste de composants;"section réelle : Motedis Profile 30x30L I-Type Slot 6 (019597) ; 3030x1620 x5 ; repartition regulière INTERPRETEE (images f_01442 / f_01502)";LATTE_1 LATTE_2 LATTE_3 LATTE_4 LATTE_5
+Profilés;Profilé alu 3030 fente 6;Aluminium;3030 x 1500;4;4;SOURCE;liste de composants;"section réelle : Motedis Profile 30x30L I-Type Slot 6 (019597) ; 3030x1500 x4 ; hauteur ESTIMEE";TRAV_G TRAV_D TRAV_AV TRAV_AR
+Profilés;Profilé alu 3060 fente 6;Aluminium;3060 x 1620;6;6;SOURCE;liste de composants;"section réelle : Motedis Profile 30x60L I-Type Slot 6 (019598) ; 3060x1620 (6 au total : 2 traverses + 4 profils Y) ; a plat sur les pieds : INTERPRETE …";CHAP_AV CHAP_AR PY_Ge PY_Gi PY_De PY_Di
+Profilés;Profilé alu 3060 fente 6;Aluminium;3060 x 325;4;4;SOURCE;liste de composants;"section réelle : Motedis Profile 30x60L I-Type Slot 6 (019598) ; 3060x325 (x4); 3060x325 (x4) : deux montants cote a cote, section 60 x 60 : INTERPRETE";MONT_G1 MONT_G2 MONT_D1 MONT_D2
+Profilés;Profilé alu 3060 fente 6;Aluminium;3060 x 240;2;2;SOURCE;liste de composants;"section réelle : Motedis Profile 30x60L I-Type Slot 6 (019598) ; 3060x240 (x2) a plat (trous de plaque x=-10/20 aux stations des patins) ; epaisseur 30 = petit cote du 3060";BASE_G BASE_D
+Profilés;Profilé alu 6060 fente 6;Aluminium;6060 x 1620;2;2;SOURCE;liste de composants;"section réelle : Motedis Profile 60x60L I-Type Slot 6 ; 6060x1620 x2, entraxe 60+Gap_X ; hauteur INTERPRETEE";POUTRE_H POUTRE_B
+Profilés;Profilé alu 6060 fente 6;Aluminium;6060 x 1000;4;4;SOURCE;liste de composants;"section réelle : Motedis Profile 60x60L I-Type Slot 6 ; 6060x1000 x4 ; position INTERPRETEE (coins, sous les traverses)";PIED_AVG PIED_AVD PIED_ARG PIED_ARD
+Guidage;Rail HIWIN HGR20;Acier;HGR20 x 1500;6;6;SOURCE;liste de composants;;RAILY_G1 RAILY_G2 RAILY_D1 RAILY_D2 RAILX_H RAILX_B
+Guidage;Rail HIWIN HGR20;Acier;HGR20 x 450;2;2;SOURCE;liste de composants;;RAILZ_1 RAILZ_2
+Guidage;Patin HIWIN HGH20CA;Acier;44 x 77,5 x 30;16;16;SOURCE;"liste ; cotes catalogue HIWIN";canal de rail découpé (jeu 0,2);PATY_G1a PATY_G1b PATY_G2a PATY_G2b PATY_D1a PATY_D1b PATY_D2a PATY_D2b PATX_Ha PATX_Ba PATX_Hb PATX_Bb PATZ_1a PATZ_1b PATZ_2a PATZ_2b
+Entraînement;Vis à billes SFU1605;Acier;Ø16 x 1500;3;3;SOURCE;liste de composants;début/fin ESTIMÉS;VISY_G VISY_D VISX
+Entraînement;Vis à billes SFU1605;Acier;Ø16 x 450;1;1;SOURCE;liste de composants;début/fin ESTIMÉS;VISZ
+Entraînement;Écrou SFU1605 / boîtier DSG16H (simplifié);Acier;"boîtier 52x40x40 (Y) ; tube Ø28x40 (X, Z)";4;;ESTIMÉ;non listé séparément;dimensions estimées;ECY_G ECY_D ECX ECZ
+Entraînement;Moteur pas à pas NEMA23 4,2 A / 3 Nm;Moteur;56,4 x 56,4 x 112 (estimé);3;4;SOURCE;liste de composants;moteur X NON modélisé (montage non établi);NEMAY_G NEMAY_D NEMAZ
+Broche;Broche 2,2 kW refroidie par eau;Broche;Ø80 x 230 (estimé);1;1;SOURCE;liste de composants;dimensions ESTIMÉES;BROCHE
+Broche;Collier de broche 2 demi-coquilles (hors liste);Aluminium;150 x 105 x 84 (estimé);1;;ESTIMÉ;hors liste;trous M8 du Z_kart;COLL
+Cadre;Roulette pivotante (volume indicatif, hors liste);—;80 x 80 x 145;4;;ESTIMÉ;hors liste;hauteur déduite du STL WheelFoot;ROUE_*
+Cadre;Plateau sacrificiel MDF (optionnel, masqué);MDF;1380 x 1500 x 18;1;;HYPOTHÈSE;hors liste;dimensions non fournies;MDF
+Pièces imprimées;DSG16H to XKart;Plastique (PETG/PLA);75.9 cm³;0;non listée;NON PLACÉ;STL createforcuriosity (30 fichiers);"motif 60x35 / 24x40 ; fixation precise non etablie";
+Pièces imprimées;DSG16H to YAxis Kart;Plastique (PETG/PLA);126.9 cm³;2;non listée;MESURÉ (STL);STL createforcuriosity (30 fichiers);placé : DSGY_G DSGY_D;DSGY_G DSGY_D
+Pièces imprimées;Dragchain connector X to Z;Plastique (PETG/PLA);137.9 cm³;0;1;NON PLACÉ;STL createforcuriosity (30 fichiers);repere non etabli;
+Pièces imprimées;End Z bearing holder part1;Plastique (PETG/PLA);132.0 cm³;1;1;MESURÉ (STL);STL createforcuriosity (30 fichiers);placé : ENDZ1;ENDZ1
+Pièces imprimées;End Z bearing holder part2;Plastique (PETG/PLA);13.6 cm³;1;1;MESURÉ (STL);STL createforcuriosity (30 fichiers);placé : ENDZ2;ENDZ2
+Pièces imprimées;End bearing holder 5mm X;Plastique (PETG/PLA);111.2 cm³;1;1;MESURÉ (STL);STL createforcuriosity (30 fichiers);placé : ENDX;ENDX
+Pièces imprimées;End bearing holder 6mm Y;Plastique (PETG/PLA);110.2 cm³;2;2;MESURÉ (STL);STL createforcuriosity (30 fichiers);placé : ENDY_G ENDY_D;ENDY_G ENDY_D
+Pièces imprimées;End bearing holder part2;Plastique (PETG/PLA);10.2 cm³;0;3;NON PLACÉ;STL createforcuriosity (30 fichiers);"geometrie identique (10 x 45 x 45) ; usage avec les brides d'about (non etabli)";
+Pièces imprimées;End dragchain female;Plastique (PETG/PLA);12.3 cm³;0;2;NON PLACÉ;STL createforcuriosity (30 fichiers);repere non etabli;
+Pièces imprimées;End dragchain male;Plastique (PETG/PLA);12.3 cm³;0;2;NON PLACÉ;STL createforcuriosity (30 fichiers);repere non etabli;
+Pièces imprimées;Nema23 Holder Bearing Spacer;Plastique (PETG/PLA);0.8 cm³;1;4;MESURÉ (STL);STL createforcuriosity (30 fichiers);"placé : ZSPC ; + 1 exemplaire en rangée d'exposition (non placé) : idem";ZSPC
+Pièces imprimées;Nema23 cover part1;Plastique (PETG/PLA);32.9 cm³;0;4;NON PLACÉ;STL createforcuriosity (30 fichiers);position non etablie : dans le repere Z_Nema23_holder il chevauche le moteur (16,7 cm3) -> n'est pas un manchon autour du moteur;
+Pièces imprimées;Nema23 cover part2;Plastique (PETG/PLA);4.5 cm³;0;4;NON PLACÉ;STL createforcuriosity (30 fichiers);idem;
+Pièces imprimées;Nema23 spacer if needed;Plastique (PETG/PLA);10.2 cm³;0;variable;NON PLACÉ;STL createforcuriosity (30 fichiers);"6 x 59,5 x 60 ; a placer entre bride moteur et support si besoin";
+Pièces imprimées;WheelFoot;Plastique (PETG/PLA);98.0 cm³;4;4;MESURÉ (STL);STL createforcuriosity (30 fichiers);placé : SEM_AVG SEM_AVD SEM_ARG SEM_ARD;SEM_AVG SEM_AVD SEM_ARG SEM_ARD
+Pièces imprimées;XY Nema23 holder part1;Plastique (PETG/PLA);328.1 cm³;2;3;MESURÉ (STL);STL createforcuriosity (30 fichiers);"placé : MOTY_G MOTY_D ; + 1 exemplaire en rangée d'exposition (non placé) : moteur X : montage non etabli (vide entre poutres = 30 mm < moteur)";MOTY_G MOTY_D
+Pièces imprimées;XY Nema23 holder part2;Plastique (PETG/PLA);10.2 cm³;2;3;MESURÉ (STL);STL createforcuriosity (30 fichiers);"placé : MOTY2_G MOTY2_D ; + 1 exemplaire en rangée d'exposition (non placé) : idem";MOTY2_G MOTY2_D
+Pièces imprimées;X kart to ZAxis connector;Plastique (PETG/PLA);273.5 cm³;2;2;MESURÉ (STL);STL createforcuriosity (30 fichiers);placé : CONX_H CONX_B;CONX_H CONX_B
+Pièces imprimées;Y kart;Plastique (PETG/PLA);668.5 cm³;2;2;MESURÉ (STL);STL createforcuriosity (30 fichiers);placé : YKART_G YKART_D;YKART_G YKART_D
+Pièces imprimées;ZKart end dragchain;Plastique (PETG/PLA);82.1 cm³;1;1;MESURÉ (STL);STL createforcuriosity (30 fichiers);placé : ZKEND;ZKEND
+Pièces imprimées;Z Nema23 holder part1;Plastique (PETG/PLA);397.8 cm³;1;1;MESURÉ (STL);STL createforcuriosity (30 fichiers);placé : ZMOT1;ZMOT1
+Pièces imprimées;Z Nema23 holder part2;Plastique (PETG/PLA);112.7 cm³;1;1;MESURÉ (STL);STL createforcuriosity (30 fichiers);placé : ZMOT2;ZMOT2
+Pièces imprimées;Z Nema23 holder part3;Plastique (PETG/PLA);12.2 cm³;1;1;MESURÉ (STL);STL createforcuriosity (30 fichiers);placé : ZMOT3;ZMOT3
+Pièces imprimées;Z kart;Plastique (PETG/PLA);787.6 cm³;1;1;MESURÉ (STL);STL createforcuriosity (30 fichiers);placé : ZKART;ZKART
+Pièces imprimées;drag chain rail holder X;Plastique (PETG/PLA);68.3 cm³;0;3;NON PLACÉ;STL createforcuriosity (30 fichiers);repere non etabli;
+Pièces imprimées;drag chain rail holder Y;Plastique (PETG/PLA);39.2 cm³;0;4;NON PLACÉ;STL createforcuriosity (30 fichiers);repere non etabli;
+Pièces imprimées;drag chain rail holder claps;Plastique (PETG/PLA);8.1 cm³;0;7;NON PLACÉ;STL createforcuriosity (30 fichiers);repere non etabli;
+Pièces imprimées;dragchain;Plastique (PETG/PLA);6.0 cm³;0;variable;NON PLACÉ;STL createforcuriosity (30 fichiers);repete N fois;
+Pièces imprimées;dragchain claps;Plastique (PETG/PLA);1.3 cm³;0;variable;NON PLACÉ;STL createforcuriosity (30 fichiers);repete N fois;
+Pièces imprimées;dragchain support x to y;Plastique (PETG/PLA);49.7 cm³;0;1;NON PLACÉ;STL createforcuriosity (30 fichiers);repere non etabli;
+Hors modèle;Profile 6060x145 (jonction Y/X);;;0;2;SOURCE;liste de composants;position non etablie (jonction Y/X);
+Hors modèle;Equerre 6060 (supports);;;0;8;SOURCE;liste de composants;non modelisee;
+Hors modèle;Equerre 3030;;;0;40;SOURCE;liste de composants;non modelisee;
+Hors modèle;Plaque perforee 60x120 (8 trous Ø6);;;0;10;SOURCE;liste de composants;non modelisee;
+Hors modèle;Plaque perforee 30x90 (3 trous Ø6);;;0;10;SOURCE;liste de composants;non modelisee;
+Hors modèle;Plaque d'angle 90° 120x120 (12 trous Ø6);;;0;4;SOURCE;liste de composants;non modelisee (gousset base de colonne);
+Hors modèle;Driver moteur pas a pas;;;0;4;SOURCE;liste de composants;non modelise;
+Hors modèle;Variateur (VFD) pour broche;;;0;1;SOURCE;liste de composants;non modelise;
+Hors modèle;Carte Arduino / GRBL + convertisseur PWM 5->10 V;;;0;1;SOURCE;liste de composants;non modelise;
+Hors modèle;Vis M5x10;;;0;100;SOURCE;liste de composants;non modelisee;
+Hors modèle;Vis M5x18;;;0;400;SOURCE;liste de composants;non modelisee;
+Hors modèle;Vis M5x50;;;0;20;SOURCE;liste de composants;non modelisee;
+Hors modèle;Vis M6x16;;;0;50;SOURCE;liste de composants;non modelisee;
+Hors modèle;Ecrou en T M5 (fente 6);;;0;500;SOURCE;liste de composants;non modelise;
+Hors modèle;Chaines porte-cables (~1 kg de plastique);;;0;1;SOURCE;liste de composants;plastique total ~4 kg (~5 kg avec chaines);

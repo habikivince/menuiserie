@@ -1,0 +1,68 @@
+﻿Alias;Valeur;Formule;Unité;Statut;Description
+L_cadre;1620;;mm;CALCULÉ;Empattement carre : 1500 (traverses basses 3030x1500) + 2 x 60 (pieds 6060)
+S_pied;60;;mm;SOURCE;Section des pieds 6060
+H_pied;1000;;mm;SOURCE;Longueur des pieds 6060x1000 (x4, optionnels selon la page)
+H_roue;145;;mm;HYPOTHÈSE;"Hauteur sol -> dessous de la semelle (roulette) ; deduit de la cote Z=145 du STL WheelFoot (repere assemblage ?)"
+E_semelle;20;;mm;MESURÉ (STL);Epaisseur de la piece imprimee WheelFoot (Z 145..165 dans le STL)
+Z_pied_bas;165;H_roue + E_semelle;mm;CALCULÉ;Dessous des pieds 6060
+Z_pied_haut;1165;Z_pied_bas + H_pied;mm;CALCULÉ;Dessus des pieds 6060
+H_trav_bas;100;;mm;ESTIMÉ;Hauteur du dessous des traverses basses 3030 au-dessus du pied (images)
+Z_table;1195;Z_pied_haut + 30;mm;CALCULÉ;Dessus des lattes 3030 (support du plateau sacrificiel)
+Ent_rail;90;;mm;MESURÉ (STL);Entraxe des rails (et des profils 3060 de la paire) : trous de patins des STL Y_kart/Z_kart
+X_Y_G;60;;mm;CALCULÉ;Axe de la paire Y gauche (paire 3060 de 30 + vide 60 + 30 = 120 de large, au coin)
+X_Y_D;1560;L_cadre - 60;mm;CALCULÉ;Axe de la paire Y droite
+Z_paire_h;1255;Z_pied_haut + 30 + 60;mm;CALCULÉ;Dessus de la paire 3060 debout (traverse 3060 a plat de 30 sous la paire)
+Rail_L;1500;;mm;SOURCE;Rail HGR20 (x6 de 1500)
+Rail_W;20;;mm;DONNÉE (catalogue);Largeur rail HIWIN HGR20
+Rail_H;17.5;;mm;DONNÉE (catalogue);Hauteur rail HIWIN HGR20
+Pat_L;77.5;;mm;DONNÉE (catalogue);Longueur totale patin HGH20CA
+Pat_W;44;;mm;DONNÉE (catalogue);Largeur patin HGH20CA
+Pat_H;30;;mm;DONNÉE (catalogue);Hauteur patin HGH20CA (base du rail -> dessus)
+Pat_H1;4.6;;mm;DONNÉE (catalogue);Garde au sol du patin HGH20CA
+Pat_EY;164.5;;mm;MESURÉ (STL);Entraxe des 2 patins d'un meme rail (axe Y) : STL Y_kart
+Pat_EX;88;;mm;MESURÉ (STL);Entraxe des 2 patins d'un meme rail (axe X) : STL X_kart_to_ZAxis_connector
+Pat_EZ;134.5;;mm;MESURÉ (STL);Entraxe des 2 patins d'un meme rail (axe Z) : STL Z_kart
+Y_rail_y0;120;;mm;HYPOTHÈSE;Debut des rails Y (le bout avant de la paire, 120 mm, porte le support moteur)
+Y_course;1258;Rail_L - Pat_EY - Pat_L;mm;CALCULÉ;Course Y utile : longueur de rail - encombrement des 2 patins (hypothese : butees = bout des patins)
+Pos_Y;629;;mm;PARAMÈTRE;Position Y du chariot dans sa course (0 = avant, Y_course = arriere)
+Yk;870;Y_rail_y0 + (Pat_EY + Pat_L)/2 + Pos_Y;mm;CALCULÉ;Y du centre du chariot Y_kart
+Vis_D;16;;mm;SOURCE;Diametre vis a billes SFU1605
+Vis_L;1500;;mm;SOURCE;Longueur vis SFU1605 (x3 de 1500, x1 de 450)
+Vis_dep;128;;mm;HYPOTHÈSE;"Debut des vis X et Y (palier cote moteur) ; l'autre extremite entre dans la bride d'about"
+Z_axe_Y;1225;Z_paire_h - 30;mm;MESURÉ (STL);Axe de la vis Y : mi-hauteur de la paire (support moteur XY retourne, axe a 30 sous le dessus)
+Ec_W;52;;mm;ESTIMÉ;Boitier d'ecrou DSG16H : largeur
+Ec_L;40;;mm;ESTIMÉ;Boitier d'ecrou DSG16H : longueur (axe)
+Ec_H;40;;mm;ESTIMÉ;Boitier d'ecrou DSG16H : hauteur
+Y_mot0;72;Y_rail_y0 - 48;mm;MESURÉ (STL);Origine Y du support moteur XY (face palier a Y = Y_rail_y0)
+Z_plaque_h;1305;Z_paire_h + 50;mm;MESURÉ (STL);Dessus de la plaque Y_kart (dessus du patin Z_paire_h+30, plaque de 20)
+E_base;30;;mm;SOURCE;Base 3060x240 a plat sur la plaque
+H_col;325;;mm;SOURCE;Montants 3060x325
+Z_col_bas;1335;Z_plaque_h + E_base;mm;CALCULÉ;Pied des montants
+Z_pout_h;1660;Z_col_bas + H_col;mm;INTERPRÉTÉ;Dessus de la poutre X haute (a ras du sommet des montants)
+Gap_X;30;;mm;INTERPRÉTÉ;"Vide entre les deux poutres 6060 (trous d'about 90 x 30 des brides => entraxe 90 ; images : ~30-45)"
+Z_pout_b;1510;Z_pout_h - 120 - Gap_X;mm;CALCULÉ;Dessous de la poutre X basse
+Y_pout_av;900;Yk + 30;mm;INTERPRÉTÉ;Face avant des poutres (contre la face arriere des montants)
+Y_pout_c;930;Y_pout_av + 30;mm;CALCULÉ;Axe Y des poutres
+X_rail_x0;120;;mm;HYPOTHÈSE;Debut des rails X (par analogie avec Y)
+Con_L;150;;mm;MESURÉ (STL);Largeur du connecteur X_kart_to_ZAxis
+X_cmin;202.75;X_rail_x0 + (Pat_EX + Pat_L)/2;mm;CALCULÉ;X mini du centre du portique mobile (patins en butee gauche)
+X_cmax;1455;L_cadre - 90 - Con_L/2;mm;CALCULÉ;X maxi du centre (connecteur contre la face interieure du montant droit)
+X_course;1252.25;X_cmax - X_cmin;mm;CALCULÉ;Course X utile (hypothese)
+Pos_X;626;;mm;PARAMÈTRE;Position X du chariot portant l'axe Z (0 = gauche, X_course = droite)
+Xc;828.75;X_cmin + Pos_X;mm;CALCULÉ;X de l'axe Z
+Y_rail_X;915;Y_pout_av + 15;mm;INTERPRÉTÉ;Axe Y des rails X : fente avant des poutres 6060
+Z_vis_X;1585;Z_pout_b + 60 + Gap_X/2;mm;CALCULÉ;Axe de la vis X : milieu du vide entre poutres
+Zp_L;450;;mm;SOURCE;Profile 30120x450
+Zp_mid;1585;(Z_pout_h + Z_pout_b)/2;mm;CALCULÉ;Milieu des poutres : le profile Z est centre sur les deux rangees de boulons des connecteurs (90 mm de depassement de chaque cote)
+Zp_bas;1360;Zp_mid - Zp_L/2;mm;CALCULÉ;Bas du profile Z
+Zp_haut;1810;Zp_bas + Zp_L;mm;CALCULÉ;Haut du profile Z
+Y_zf;862;Yk - 8;mm;MESURÉ (STL);Face avant (120) du profile Z : le profile occupe y_zf..y_zf+30 dans l'etrier du connecteur
+Z_course;238;Zp_L - Pat_EZ - Pat_L;mm;CALCULÉ;"Course Z theorique (rail 450 - patins) ; reelle plus faible (supports moteur/palier)"
+Pos_Z;119;;mm;PARAMÈTRE;Position Z du chariot (0 = bas, Z_course = haut)
+Zc;1585;Zp_bas + (Pat_EZ + Pat_L)/2 + Pos_Z;mm;CALCULÉ;Z du centre du chariot Z_kart
+Y_vis_Z;835;Y_zf - 27;mm;MESURÉ (STL);Axe de la vis Z : 27 mm devant la face du profile (paliers End_Z et Z_Nema23_holder + gorge du Z_kart)
+Br_D;80;;mm;ESTIMÉ;Diametre de la broche (2,2 kW refroidie par eau, colliers 80 mm)
+Br_L;230;;mm;ESTIMÉ;Longueur du corps de broche
+Out_D;6;;mm;ESTIMÉ;Diametre de fraise (illustratif)
+Out_L;50;;mm;ESTIMÉ;Longueur sortie de fraise (illustratif)
+MDF_E;18;;mm;HYPOTHÈSE;Epaisseur du plateau MDF sur les lattes (non fournie)

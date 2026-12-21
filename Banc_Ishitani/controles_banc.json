@@ -1,0 +1,603 @@
+{
+ "nominal": {
+  "validite": {
+   "B01": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 10784640.0
+   },
+   "B02": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 3302695.8
+   },
+   "B03": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 3302695.8
+   },
+   "B04": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 2572776.0
+   }
+  },
+  "volumes_vs_analytique": {
+   "B01": {
+    "mesure": 10784640.0,
+    "analytique": 10784640.0,
+    "ecart_mm3": 0.0
+   },
+   "B02": {
+    "mesure": 3302695.8,
+    "analytique": 3302695.8,
+    "ecart_mm3": -0.0
+   },
+   "B03": {
+    "mesure": 3302695.8,
+    "analytique": 3302695.8,
+    "ecart_mm3": 0.0
+   },
+   "B04": {
+    "mesure": 2572776.0,
+    "analytique": 2572776.0,
+    "ecart_mm3": 0.0
+   }
+  },
+  "interferences_mm3": [],
+  "assise_pieds_sans_vide": {
+   "somme_volumes": 17390031.6,
+   "attendu_boite_moins_evidements": 17390031.6,
+   "ecart_mm3": 0.0
+  },
+  "fusion_totale": {
+   "solides": 1,
+   "volume": 19962807.6,
+   "somme_volumes_pieces": 19962807.6
+  },
+  "verrouillage_vertical_queues": {
+   "interference_si_pied_descend_1mm_mm3": 824.2,
+   "sens_queues": 1.0,
+   "verrouille": true
+  },
+  "broches_identiques": {
+   "gauche": {
+    "nombre": 5,
+    "attendu": 5,
+    "ecart_max_aire_mm2": 0.0,
+    "aire_attendue_mm2": 192.0,
+    "y_min_premiere_mm": 24.0,
+    "y_max_derniere_mm": 306.0,
+    "marge_attendue_mm": 24.0,
+    "W_moins_marge_mm": 306.0,
+    "prolongement_onglet_max_attendu_mm": 4.0
+   },
+   "droite": {
+    "nombre": 5,
+    "attendu": 5,
+    "ecart_max_aire_mm2": 0.0,
+    "aire_attendue_mm2": 192.0,
+    "y_min_premiere_mm": 24.0,
+    "y_max_derniere_mm": 306.0,
+    "marge_attendue_mm": 24.0,
+    "W_moins_marge_mm": 306.0,
+    "prolongement_onglet_max_attendu_mm": 4.0
+   }
+  },
+  "onglet_jusqu_a_la_queue": {
+   "onglet_a_la_queue": 1.0,
+   "bois_du_pied_au_dela_de_la_diagonale_mm3": {
+    "gauche": 0.0,
+    "droit": 0.0
+   },
+   "attendu": "aucun (0) si onglet_a_la_queue = 1 ; languette de bois du pied si 0"
+  },
+  "encombrement": {
+   "X": 1400.0,
+   "Y": 330.0,
+   "Z": 430.0
+  },
+  "traverse": {
+   "dessus_z": 406.0,
+   "dessous_assise_z": 406.0,
+   "distance_au_dessous_assise": 0.0,
+   "distance_tenon_pied_G": 0.0,
+   "retrait_avant_mm": 156.0
+  }
+ },
+ "parametrique_1500_450_30": {
+  "validite": {
+   "B01": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 14478960.0
+   },
+   "B02": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 3447415.8
+   },
+   "B03": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 3447415.8
+   },
+   "B04": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 2761776.0
+   }
+  },
+  "volumes_vs_analytique": {
+   "B01": {
+    "mesure": 14478960.0,
+    "analytique": 14478960.0,
+    "ecart_mm3": -0.0
+   },
+   "B02": {
+    "mesure": 3447415.8,
+    "analytique": 3447415.8,
+    "ecart_mm3": -0.0
+   },
+   "B03": {
+    "mesure": 3447415.8,
+    "analytique": 3447415.8,
+    "ecart_mm3": -0.0
+   },
+   "B04": {
+    "mesure": 2761776.0,
+    "analytique": 2761776.0,
+    "ecart_mm3": 0.0
+   }
+  },
+  "interferences_mm3": [],
+  "assise_pieds_sans_vide": {
+   "somme_volumes": 21373791.6,
+   "attendu_boite_moins_evidements": 21373791.6,
+   "ecart_mm3": -0.0
+  },
+  "fusion_totale": {
+   "solides": 1,
+   "volume": 24135567.6,
+   "somme_volumes_pieces": 24135567.6
+  },
+  "verrouillage_vertical_queues": {
+   "interference_si_pied_descend_1mm_mm3": 1040.1,
+   "sens_queues": 1.0,
+   "verrouille": true
+  },
+  "broches_identiques": {
+   "gauche": {
+    "nombre": 5,
+    "attendu": 5,
+    "ecart_max_aire_mm2": 0.0,
+    "aire_attendue_mm2": 270.0,
+    "y_min_premiere_mm": 24.0,
+    "y_max_derniere_mm": 306.0,
+    "marge_attendue_mm": 24.0,
+    "W_moins_marge_mm": 306.0,
+    "prolongement_onglet_max_attendu_mm": 5.0
+   },
+   "droite": {
+    "nombre": 5,
+    "attendu": 5,
+    "ecart_max_aire_mm2": 0.0,
+    "aire_attendue_mm2": 270.0,
+    "y_min_premiere_mm": 24.0,
+    "y_max_derniere_mm": 306.0,
+    "marge_attendue_mm": 24.0,
+    "W_moins_marge_mm": 306.0,
+    "prolongement_onglet_max_attendu_mm": 5.0
+   }
+  },
+  "onglet_jusqu_a_la_queue": {
+   "onglet_a_la_queue": 1.0,
+   "bois_du_pied_au_dela_de_la_diagonale_mm3": {
+    "gauche": 0.0,
+    "droit": 0.0
+   },
+   "attendu": "aucun (0) si onglet_a_la_queue = 1 ; languette de bois du pied si 0"
+  },
+  "encombrement": {
+   "X": 1500.0,
+   "Y": 330.0,
+   "Z": 450.0
+  },
+  "traverse": {
+   "dessus_z": 420.0,
+   "dessous_assise_z": 420.0,
+   "distance_au_dessous_assise": 0.0,
+   "distance_tenon_pied_G": 0.0,
+   "retrait_avant_mm": 156.0
+  }
+ },
+ "sens_queues_moins1": {
+  "validite": {
+   "B01": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 10783104.0
+   },
+   "B02": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 3303463.8
+   },
+   "B03": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 3303463.8
+   },
+   "B04": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 2572776.0
+   }
+  },
+  "volumes_vs_analytique": {
+   "B01": {
+    "mesure": 10783104.0,
+    "analytique": 10783104.0,
+    "ecart_mm3": 0.0
+   },
+   "B02": {
+    "mesure": 3303463.8,
+    "analytique": 3303463.8,
+    "ecart_mm3": -0.0
+   },
+   "B03": {
+    "mesure": 3303463.8,
+    "analytique": 3303463.8,
+    "ecart_mm3": 0.0
+   },
+   "B04": {
+    "mesure": 2572776.0,
+    "analytique": 2572776.0,
+    "ecart_mm3": 0.0
+   }
+  },
+  "interferences_mm3": [],
+  "assise_pieds_sans_vide": {
+   "somme_volumes": 17390031.6,
+   "attendu_boite_moins_evidements": 17390031.6,
+   "ecart_mm3": 0.0
+  },
+  "fusion_totale": {
+   "solides": 1,
+   "volume": 19962807.6,
+   "somme_volumes_pieces": 19962807.6
+  },
+  "verrouillage_vertical_queues": {
+   "interference_si_pied_descend_1mm_mm3": 0.0,
+   "sens_queues": -1.0,
+   "verrouille": false
+  },
+  "broches_identiques": {
+   "gauche": {
+    "nombre": 5,
+    "attendu": 5,
+    "ecart_max_aire_mm2": 0.0,
+    "aire_attendue_mm2": 192.0,
+    "y_min_premiere_mm": 24.0,
+    "y_max_derniere_mm": 306.0,
+    "marge_attendue_mm": 24.0,
+    "W_moins_marge_mm": 306.0,
+    "prolongement_onglet_max_attendu_mm": 4.0
+   },
+   "droite": {
+    "nombre": 5,
+    "attendu": 5,
+    "ecart_max_aire_mm2": 0.0,
+    "aire_attendue_mm2": 192.0,
+    "y_min_premiere_mm": 24.0,
+    "y_max_derniere_mm": 306.0,
+    "marge_attendue_mm": 24.0,
+    "W_moins_marge_mm": 306.0,
+    "prolongement_onglet_max_attendu_mm": 4.0
+   }
+  },
+  "onglet_jusqu_a_la_queue": {
+   "onglet_a_la_queue": 1.0,
+   "bois_du_pied_au_dela_de_la_diagonale_mm3": {
+    "gauche": 0.0,
+    "droit": 0.0
+   },
+   "attendu": "aucun (0) si onglet_a_la_queue = 1 ; languette de bois du pied si 0"
+  },
+  "encombrement": {
+   "X": 1400.0,
+   "Y": 330.0,
+   "Z": 430.0
+  },
+  "traverse": {
+   "dessus_z": 406.0,
+   "dessous_assise_z": 406.0,
+   "distance_au_dessous_assise": 0.0,
+   "distance_tenon_pied_G": 0.0,
+   "retrait_avant_mm": 156.0
+  }
+ },
+ "six_queues": {
+  "validite": {
+   "B01": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 10803072.0
+   },
+   "B02": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 3293479.8
+   },
+   "B03": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 3293479.8
+   },
+   "B04": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 2572776.0
+   }
+  },
+  "volumes_vs_analytique": {
+   "B01": {
+    "mesure": 10803072.0,
+    "analytique": 10803072.0,
+    "ecart_mm3": 0.0
+   },
+   "B02": {
+    "mesure": 3293479.8,
+    "analytique": 3293479.8,
+    "ecart_mm3": -0.0
+   },
+   "B03": {
+    "mesure": 3293479.8,
+    "analytique": 3293479.8,
+    "ecart_mm3": 0.0
+   },
+   "B04": {
+    "mesure": 2572776.0,
+    "analytique": 2572776.0,
+    "ecart_mm3": 0.0
+   }
+  },
+  "interferences_mm3": [],
+  "assise_pieds_sans_vide": {
+   "somme_volumes": 17390031.6,
+   "attendu_boite_moins_evidements": 17390031.6,
+   "ecart_mm3": 0.0
+  },
+  "fusion_totale": {
+   "solides": 1,
+   "volume": 19962807.6,
+   "somme_volumes_pieces": 19962807.6
+  },
+  "verrouillage_vertical_queues": {
+   "interference_si_pied_descend_1mm_mm3": 1192.2,
+   "sens_queues": 1.0,
+   "verrouille": true
+  },
+  "broches_identiques": {
+   "gauche": {
+    "nombre": 7,
+    "attendu": 7,
+    "ecart_max_aire_mm2": 0.0,
+    "aire_attendue_mm2": 192.0,
+    "y_min_premiere_mm": 24.0,
+    "y_max_derniere_mm": 306.0,
+    "marge_attendue_mm": 24.0,
+    "W_moins_marge_mm": 306.0,
+    "prolongement_onglet_max_attendu_mm": 4.0
+   },
+   "droite": {
+    "nombre": 7,
+    "attendu": 7,
+    "ecart_max_aire_mm2": 0.0,
+    "aire_attendue_mm2": 192.0,
+    "y_min_premiere_mm": 24.0,
+    "y_max_derniere_mm": 306.0,
+    "marge_attendue_mm": 24.0,
+    "W_moins_marge_mm": 306.0,
+    "prolongement_onglet_max_attendu_mm": 4.0
+   }
+  },
+  "onglet_jusqu_a_la_queue": {
+   "onglet_a_la_queue": 1.0,
+   "bois_du_pied_au_dela_de_la_diagonale_mm3": {
+    "gauche": 0.0,
+    "droit": 0.0
+   },
+   "attendu": "aucun (0) si onglet_a_la_queue = 1 ; languette de bois du pied si 0"
+  },
+  "encombrement": {
+   "X": 1400.0,
+   "Y": 330.0,
+   "Z": 430.0
+  },
+  "traverse": {
+   "dessus_z": 406.0,
+   "dessous_assise_z": 406.0,
+   "distance_au_dessous_assise": 0.0,
+   "distance_tenon_pied_G": 0.0,
+   "retrait_avant_mm": 156.0
+  }
+ },
+ "ancienne_version_onglet_a_la_queue_0": {
+  "validite": {
+   "B01": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 10781568.0
+   },
+   "B02": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 3304231.8
+   },
+   "B03": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 3304231.8
+   },
+   "B04": {
+    "valide": true,
+    "solides": 1,
+    "volume_mm3": 2572776.0
+   }
+  },
+  "volumes_vs_analytique": {
+   "B01": {
+    "mesure": 10781568.0,
+    "analytique": 10781568.0,
+    "ecart_mm3": 0.0
+   },
+   "B02": {
+    "mesure": 3304231.8,
+    "analytique": 3304231.8,
+    "ecart_mm3": -0.0
+   },
+   "B03": {
+    "mesure": 3304231.8,
+    "analytique": 3304231.8,
+    "ecart_mm3": 0.0
+   },
+   "B04": {
+    "mesure": 2572776.0,
+    "analytique": 2572776.0,
+    "ecart_mm3": 0.0
+   }
+  },
+  "interferences_mm3": [],
+  "assise_pieds_sans_vide": {
+   "somme_volumes": 17390031.6,
+   "attendu_boite_moins_evidements": 17390031.6,
+   "ecart_mm3": 0.0
+  },
+  "fusion_totale": {
+   "solides": 1,
+   "volume": 19962807.6,
+   "somme_volumes_pieces": 19962807.6
+  },
+  "verrouillage_vertical_queues": {
+   "interference_si_pied_descend_1mm_mm3": 920.0,
+   "sens_queues": 1.0,
+   "verrouille": true
+  },
+  "broches_identiques": {
+   "gauche": {
+    "nombre": 5,
+    "attendu": 5,
+    "ecart_max_aire_mm2": 0.0,
+    "aire_attendue_mm2": 192.0,
+    "y_min_premiere_mm": 24.0,
+    "y_max_derniere_mm": 306.0,
+    "marge_attendue_mm": 24.0,
+    "W_moins_marge_mm": 306.0,
+    "prolongement_onglet_max_attendu_mm": 0.0
+   },
+   "droite": {
+    "nombre": 5,
+    "attendu": 5,
+    "ecart_max_aire_mm2": 0.0,
+    "aire_attendue_mm2": 192.0,
+    "y_min_premiere_mm": 24.0,
+    "y_max_derniere_mm": 306.0,
+    "marge_attendue_mm": 24.0,
+    "W_moins_marge_mm": 306.0,
+    "prolongement_onglet_max_attendu_mm": 0.0
+   }
+  },
+  "onglet_jusqu_a_la_queue": {
+   "onglet_a_la_queue": 0.0,
+   "bois_du_pied_au_dela_de_la_diagonale_mm3": {
+    "gauche": 1536.0,
+    "droit": 1536.0
+   },
+   "attendu": "aucun (0) si onglet_a_la_queue = 1 ; languette de bois du pied si 0"
+  },
+  "encombrement": {
+   "X": 1400.0,
+   "Y": 330.0,
+   "Z": 430.0
+  },
+  "traverse": {
+   "dessus_z": 406.0,
+   "dessous_assise_z": 406.0,
+   "distance_au_dessous_assise": 0.0,
+   "distance_tenon_pied_G": 0.0,
+   "retrait_avant_mm": 156.0
+  },
+  "comparaison_v3": {
+   "B01": {
+    "v3": 10781568.0,
+    "maintenant": 10781568.0,
+    "ecart_mm3": 0.0
+   },
+   "B02": {
+    "v3": 3304231.8,
+    "maintenant": 3304231.8,
+    "ecart_mm3": 0.0
+   },
+   "B03": {
+    "v3": 3304231.8,
+    "maintenant": 3304231.8,
+    "ecart_mm3": 0.0
+   },
+   "B04": {
+    "v3": 2572776.0,
+    "maintenant": 2572776.0,
+    "ecart_mm3": 0.0
+   }
+  }
+ },
+ "synthese": {
+  "nominal": {
+   "valide": true,
+   "sans_interference": true,
+   "volumes_ok": true,
+   "zone_angle_sans_vide": true,
+   "fusion_1_solide": true,
+   "broches_identiques_contre_onglets": true,
+   "onglet_jusqu_a_la_queue_sans_languette": true
+  },
+  "parametrique_1500_450_30": {
+   "valide": true,
+   "sans_interference": true,
+   "volumes_ok": true,
+   "zone_angle_sans_vide": true,
+   "fusion_1_solide": true,
+   "broches_identiques_contre_onglets": true,
+   "onglet_jusqu_a_la_queue_sans_languette": true
+  },
+  "sens_queues_moins1": {
+   "valide": true,
+   "sans_interference": true,
+   "volumes_ok": true,
+   "zone_angle_sans_vide": true,
+   "fusion_1_solide": true,
+   "broches_identiques_contre_onglets": true,
+   "onglet_jusqu_a_la_queue_sans_languette": true
+  },
+  "six_queues": {
+   "valide": true,
+   "sans_interference": true,
+   "volumes_ok": true,
+   "zone_angle_sans_vide": true,
+   "fusion_1_solide": true,
+   "broches_identiques_contre_onglets": true,
+   "onglet_jusqu_a_la_queue_sans_languette": true
+  },
+  "ancienne_version_onglet_a_la_queue_0": {
+   "valide": true,
+   "sans_interference": true,
+   "volumes_ok": true,
+   "zone_angle_sans_vide": true,
+   "fusion_1_solide": true,
+   "broches_identiques_contre_onglets": true,
+   "onglet_jusqu_a_la_queue_sans_languette": true,
+   "identique_a_v3_au_mm3": true,
+   "languette_presente_attendue": true
+  }
+ }
+}

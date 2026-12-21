@@ -1,0 +1,1617 @@
+{
+ "resume": {
+  "n_touches": 48,
+  "couleurs_corps": {
+   "#2B2B30": 30,
+   "#E8604C": 9,
+   "#F1DC6E": 9
+  },
+  "n_inserts": 72,
+  "maitres": {
+   "R2": {
+    "volume": 1106.93,
+    "valide": true,
+    "solides": 1,
+    "hauteur_max": 7.91,
+    "hauteur_min": 0.0,
+    "h_plan_centre": 7.91,
+    "tilt_deg": 0.0,
+    "xlen": 18.221,
+    "ylen": 18.221
+   },
+   "R3": {
+    "volume": 1106.93,
+    "valide": true,
+    "solides": 1,
+    "hauteur_max": 7.91,
+    "hauteur_min": 0.0,
+    "h_plan_centre": 7.91,
+    "tilt_deg": 0.0,
+    "xlen": 18.221,
+    "ylen": 18.221
+   },
+   "R4": {
+    "volume": 1106.93,
+    "valide": true,
+    "solides": 1,
+    "hauteur_max": 7.91,
+    "hauteur_min": 0.0,
+    "h_plan_centre": 7.91,
+    "tilt_deg": 0.0,
+    "xlen": 18.221,
+    "ylen": 18.221
+   },
+   "Pouce": {
+    "volume": 1106.93,
+    "valide": true,
+    "solides": 1,
+    "hauteur_max": 7.91,
+    "hauteur_min": 0.0,
+    "h_plan_centre": 7.91,
+    "tilt_deg": 0.0,
+    "xlen": 18.221,
+    "ylen": 18.221
+   }
+  },
+  "toutes_valides": true,
+  "inserts_valides": true,
+  "interferences_corps": [],
+  "distance_min_voisines_mm": {
+   "min": 0.232,
+   "par_touche": {
+    "0": 0.828,
+    "1": 0.818,
+    "2": 0.818,
+    "3": 0.828,
+    "4": 0.828,
+    "5": 0.818,
+    "6": 0.828,
+    "7": 0.828,
+    "8": 0.818,
+    "9": 0.828,
+    "10": 0.818,
+    "11": 0.828,
+    "12": 0.828,
+    "13": 0.818,
+    "14": 0.828,
+    "15": 0.828,
+    "16": 0.358,
+    "17": 0.232,
+    "18": 0.358,
+    "19": 0.232,
+    "20": 0.691,
+    "21": 0.492,
+    "22": 0.691,
+    "23": 1.327,
+    "24": 0.828,
+    "25": 0.828,
+    "26": 0.818,
+    "27": 0.828,
+    "28": 0.828,
+    "29": 0.828,
+    "30": 0.818,
+    "31": 0.818,
+    "32": 0.828,
+    "33": 0.828,
+    "34": 0.263,
+    "35": 0.358,
+    "36": 0.828,
+    "37": 0.828,
+    "38": 0.828,
+    "39": 0.828,
+    "40": 0.828,
+    "41": 0.828,
+    "42": 1.305,
+    "43": 0.423,
+    "44": 0.774,
+    "45": 0.423,
+    "46": 0.263,
+    "47": 0.344
+   }
+  },
+  "parametres": {
+   "pas": [
+    19.05,
+    "DONNÉE"
+   ],
+   "base_w": [
+    18.2,
+    "MESURÉ (référence)"
+   ],
+   "base_d": [
+    18.2,
+    "MESURÉ (référence)"
+   ],
+   "r_base": [
+    0.3,
+    "MESURÉ (référence)"
+   ],
+   "top_w": [
+    12.3,
+    "MESURÉ (référence)"
+   ],
+   "top_d": [
+    12.3,
+    "MESURÉ (référence)"
+   ],
+   "r_top": [
+    3.3,
+    "MESURÉ (référence)"
+   ],
+   "paroi": [
+    1.8,
+    "MESURÉ (référence)"
+   ],
+   "ep_dessus": [
+    2.2,
+    "MESURÉ (référence)"
+   ],
+   "dish_prof": [
+    0.66,
+    "MESURÉ (référence)"
+   ],
+   "dish_R": [
+    37.0,
+    "MESURÉ (référence)"
+   ],
+   "h_R2": [
+    7.91,
+    "MESURÉ (référence)"
+   ],
+   "h_R3": [
+    7.91,
+    "MESURÉ (référence)"
+   ],
+   "h_R4": [
+    7.91,
+    "MESURÉ (référence)"
+   ],
+   "h_Pouce": [
+    7.91,
+    "MESURÉ (référence)"
+   ],
+   "tilt_R2": [
+    0.0,
+    "MESURÉ (référence)"
+   ],
+   "tilt_R3": [
+    0.0,
+    "MESURÉ (référence)"
+   ],
+   "tilt_R4": [
+    0.0,
+    "MESURÉ (référence)"
+   ],
+   "tilt_Pouce": [
+    0.0,
+    "MESURÉ (référence)"
+   ],
+   "pied_d": [
+    5.6,
+    "MESURÉ (référence)"
+   ],
+   "pied_bas": [
+    0.0,
+    "MESURÉ (référence)"
+   ],
+   "croix_L": [
+    4.1,
+    "MESURÉ (référence)"
+   ],
+   "croix_e": [
+    1.16,
+    "MESURÉ (référence)"
+   ],
+   "croix_prof": [
+    4.7,
+    "MESURÉ (référence)"
+   ],
+   "leg_prof": [
+    0.9,
+    "HYPOTHÈSE"
+   ],
+   "leg_marge": [
+    0.8,
+    "HYPOTHÈSE"
+   ],
+   "police_k": [
+    0.72,
+    "HYPOTHÈSE"
+   ],
+   "dish_sph": [
+    1.0,
+    "MESURÉ (référence)"
+   ],
+   "mid1_z": [
+    0.3793,
+    "MESURÉ (référence)"
+   ],
+   "mid1_w": [
+    17.63,
+    "MESURÉ (référence)"
+   ],
+   "mid1_d": [
+    17.63,
+    "MESURÉ (référence)"
+   ],
+   "mid2_z": [
+    0.7585,
+    "MESURÉ (référence)"
+   ],
+   "mid2_w": [
+    15.19,
+    "MESURÉ (référence)"
+   ],
+   "mid2_d": [
+    15.19,
+    "MESURÉ (référence)"
+   ]
+  },
+  "duree_s": 32.3,
+  "GLOBAL": true
+ },
+ "touches": [
+  {
+   "id": 0,
+   "row": "R2",
+   "sculpture": "R2",
+   "legendes": "Échap",
+   "couleur": "#E8604C",
+   "corps_volume": 1093.24,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K00_leg1",
+     "legende": 1,
+     "texte": "Échap",
+     "couleur": "#0C2060",
+     "volume": 13.692,
+     "valide": true,
+     "solides": 6,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": [
+    "légende « Échap » réduite à 74 % pour tenir sur le dessus (largeur disponible 10.7 mm)"
+   ]
+  },
+  {
+   "id": 1,
+   "row": "R3",
+   "sculpture": "R3",
+   "legendes": "↹ Tab",
+   "couleur": "#F1DC6E",
+   "corps_volume": 1093.59,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K01_leg1",
+     "legende": 1,
+     "texte": "↹ Tab",
+     "couleur": "#0C2060",
+     "volume": 13.34,
+     "valide": true,
+     "solides": 5,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": [
+    "légende « ↹ Tab » réduite à 79 % pour tenir sur le dessus (largeur disponible 10.7 mm)"
+   ]
+  },
+  {
+   "id": 2,
+   "row": "R4",
+   "sculpture": "R4",
+   "legendes": "Ctrl",
+   "couleur": "#E8604C",
+   "corps_volume": 1093.77,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K02_leg1",
+     "legende": 1,
+     "texte": "Ctrl",
+     "couleur": "#0C2060",
+     "volume": 13.165,
+     "valide": true,
+     "solides": 4,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 3,
+   "row": "R2",
+   "sculpture": "R2",
+   "legendes": "Q",
+   "couleur": "#2B2B30",
+   "corps_volume": 1099.71,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K03_leg1",
+     "legende": 1,
+     "texte": "Q",
+     "couleur": "#4A8FE0",
+     "volume": 7.219,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 4,
+   "row": "R2",
+   "sculpture": "R2",
+   "legendes": "C · ç",
+   "couleur": "#2B2B30",
+   "corps_volume": 1100.47,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K04_leg1",
+     "legende": 1,
+     "texte": "C",
+     "couleur": "#4A8FE0",
+     "volume": 4.694,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K04_leg2",
+     "legende": 2,
+     "texte": "ç",
+     "couleur": "#4A8FE0",
+     "volume": 1.768,
+     "valide": true,
+     "solides": 3,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 5,
+   "row": "R2",
+   "sculpture": "R2",
+   "legendes": "O · /",
+   "couleur": "#2B2B30",
+   "corps_volume": 1099.22,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K05_leg1",
+     "legende": 1,
+     "texte": "O",
+     "couleur": "#FF8020",
+     "volume": 6.603,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K05_leg2",
+     "legende": 2,
+     "texte": "/",
+     "couleur": "#FF8020",
+     "volume": 1.116,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 6,
+   "row": "R2",
+   "sculpture": "R2",
+   "legendes": "P · @",
+   "couleur": "#2B2B30",
+   "corps_volume": 1097.24,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K06_leg1",
+     "legende": 1,
+     "texte": "P",
+     "couleur": "#4A8FE0",
+     "volume": 5.645,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K06_leg2",
+     "legende": 2,
+     "texte": "@",
+     "couleur": "#4A8FE0",
+     "volume": 4.05,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 7,
+   "row": "R2",
+   "sculpture": "R2",
+   "legendes": "W",
+   "couleur": "#2B2B30",
+   "corps_volume": 1098.0,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K07_leg1",
+     "legende": 1,
+     "texte": "W",
+     "couleur": "#4A8FE0",
+     "volume": 8.937,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 8,
+   "row": "R3",
+   "sculpture": "R3",
+   "legendes": "A · à · {",
+   "couleur": "#2B2B30",
+   "corps_volume": 1096.89,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K08_leg1",
+     "legende": 1,
+     "texte": "A",
+     "couleur": "#4A8FE0",
+     "volume": 5.807,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K08_leg2",
+     "legende": 2,
+     "texte": "à",
+     "couleur": "#4A8FE0",
+     "volume": 2.504,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K08_leg3",
+     "legende": 3,
+     "texte": "{",
+     "couleur": "#4A8FE0",
+     "volume": 1.731,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 9,
+   "row": "R3",
+   "sculpture": "R3",
+   "legendes": "S · é · (",
+   "couleur": "#2B2B30",
+   "corps_volume": 1097.79,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K09_leg1",
+     "legende": 1,
+     "texte": "S",
+     "couleur": "#FF8020",
+     "volume": 5.352,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K09_leg2",
+     "legende": 2,
+     "texte": "é",
+     "couleur": "#FF8020",
+     "volume": 2.463,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K09_leg3",
+     "legende": 3,
+     "texte": "(",
+     "couleur": "#FF8020",
+     "volume": 1.331,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 10,
+   "row": "R3",
+   "sculpture": "R3",
+   "legendes": "E · è · )",
+   "couleur": "#2B2B30",
+   "corps_volume": 1097.58,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K10_leg1",
+     "legende": 1,
+     "texte": "E",
+     "couleur": "#FF8020",
+     "volume": 5.59,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K10_leg2",
+     "legende": 2,
+     "texte": "è",
+     "couleur": "#FF8020",
+     "volume": 2.454,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K10_leg3",
+     "legende": 3,
+     "texte": ")",
+     "couleur": "#FF8020",
+     "volume": 1.312,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 11,
+   "row": "R3",
+   "sculpture": "R3",
+   "legendes": "N · ê · }",
+   "couleur": "#2B2B30",
+   "corps_volume": 1095.51,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K11_leg1",
+     "legende": 1,
+     "texte": "N",
+     "couleur": "#FF8020",
+     "volume": 7.095,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K11_leg2",
+     "legende": 2,
+     "texte": "ê",
+     "couleur": "#FF8020",
+     "volume": 2.593,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K11_leg3",
+     "legende": 3,
+     "texte": "}",
+     "couleur": "#FF8020",
+     "volume": 1.74,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 12,
+   "row": "R3",
+   "sculpture": "R3",
+   "legendes": "F",
+   "couleur": "#2B2B30",
+   "corps_volume": 1102.22,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K12_leg1",
+     "legende": 1,
+     "texte": "F",
+     "couleur": "#4A8FE0",
+     "volume": 4.718,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 13,
+   "row": "R4",
+   "sculpture": "R4",
+   "legendes": "Z · €",
+   "couleur": "#2B2B30",
+   "corps_volume": 1098.91,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K13_leg1",
+     "legende": 1,
+     "texte": "Z",
+     "couleur": "#4A8FE0",
+     "volume": 5.564,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K13_leg2",
+     "legende": 2,
+     "texte": "€",
+     "couleur": "#4A8FE0",
+     "volume": 2.456,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 14,
+   "row": "R4",
+   "sculpture": "R4",
+   "legendes": "X · %",
+   "couleur": "#2B2B30",
+   "corps_volume": 1098.46,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K14_leg1",
+     "legende": 1,
+     "texte": "X",
+     "couleur": "#4A8FE0",
+     "volume": 5.476,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K14_leg2",
+     "legende": 2,
+     "texte": "%",
+     "couleur": "#4A8FE0",
+     "volume": 2.996,
+     "valide": true,
+     "solides": 3,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 15,
+   "row": "R4",
+   "sculpture": "R4",
+   "legendes": "'- · ? · _",
+   "couleur": "#2B2B30",
+   "corps_volume": 1103.45,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K15_leg1",
+     "legende": 1,
+     "texte": "'-",
+     "couleur": "#4A8FE0",
+     "volume": 1.505,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K15_leg2",
+     "legende": 2,
+     "texte": "?",
+     "couleur": "#4A8FE0",
+     "volume": 1.402,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K15_leg3",
+     "legende": 3,
+     "texte": "_",
+     "couleur": "#4A8FE0",
+     "volume": 0.582,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 16,
+   "row": "R4",
+   "sculpture": "R4",
+   "legendes": "V",
+   "couleur": "#2B2B30",
+   "corps_volume": 1101.62,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K16_leg1",
+     "legende": 1,
+     "texte": "V",
+     "couleur": "#4A8FE0",
+     "volume": 5.31,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 17,
+   "row": "R4",
+   "sculpture": "R4",
+   "legendes": "B",
+   "couleur": "#2B2B30",
+   "corps_volume": 1100.09,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K17_leg1",
+     "legende": 1,
+     "texte": "B",
+     "couleur": "#4A8FE0",
+     "volume": 6.84,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 18,
+   "row": "Thumb",
+   "sculpture": "Pouce",
+   "legendes": "Alt",
+   "couleur": "#E8604C",
+   "corps_volume": 1095.7,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K18_leg1",
+     "legende": 1,
+     "texte": "Alt",
+     "couleur": "#0C2060",
+     "volume": 11.234,
+     "valide": true,
+     "solides": 3,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 19,
+   "row": "Thumb",
+   "sculpture": "Pouce",
+   "legendes": "↑ Maj",
+   "couleur": "#F1DC6E",
+   "corps_volume": 1094.16,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K19_leg1",
+     "legende": 1,
+     "texte": "↑ Maj",
+     "couleur": "#0C2060",
+     "volume": 12.776,
+     "valide": true,
+     "solides": 5,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": [
+    "légende « ↑ Maj » réduite à 82 % pour tenir sur le dessus (largeur disponible 10.7 mm)"
+   ]
+  },
+  {
+   "id": 20,
+   "row": "Thumb",
+   "sculpture": "Pouce",
+   "legendes": "espace · Nav",
+   "couleur": "#E8604C",
+   "corps_volume": 1100.71,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K20_leg2",
+     "legende": 2,
+     "texte": "Nav",
+     "couleur": "#0C2060",
+     "volume": 6.226,
+     "valide": true,
+     "solides": 3,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": [
+    "légende 1 « espace » ignorée (corps 0.5 trop petit)"
+   ]
+  },
+  {
+   "id": 21,
+   "row": "Thumb",
+   "sculpture": "Pouce",
+   "legendes": "Num",
+   "couleur": "#F1DC6E",
+   "corps_volume": 1088.62,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K21_leg1",
+     "legende": 1,
+     "texte": "Num",
+     "couleur": "#0C2060",
+     "volume": 18.31,
+     "valide": true,
+     "solides": 3,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": [
+    "légende « Num » réduite à 99 % pour tenir sur le dessus (largeur disponible 10.7 mm)"
+   ]
+  },
+  {
+   "id": 22,
+   "row": "Thumb",
+   "sculpture": "Pouce",
+   "legendes": "Tux",
+   "couleur": "#F1DC6E",
+   "corps_volume": 1098.34,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K22_leg1",
+     "legende": 1,
+     "texte": "Tux",
+     "couleur": "#0C2060",
+     "volume": 8.592,
+     "valide": true,
+     "solides": 3,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 23,
+   "row": "Thumb",
+   "sculpture": "Pouce",
+   "legendes": "Gaming",
+   "couleur": "#E8604C",
+   "corps_volume": 1096.67,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K23_leg1",
+     "legende": 1,
+     "texte": "Gaming",
+     "couleur": "#0C2060",
+     "volume": 10.259,
+     "valide": true,
+     "solides": 7,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": [
+    "légende « Gaming » réduite à 58 % pour tenir sur le dessus (largeur disponible 10.7 mm)"
+   ]
+  },
+  {
+   "id": 24,
+   "row": "R2",
+   "sculpture": "R2",
+   "legendes": "J",
+   "couleur": "#2B2B30",
+   "corps_volume": 1103.15,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K24_leg1",
+     "legende": 1,
+     "texte": "J",
+     "couleur": "#FF3878",
+     "volume": 3.787,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 25,
+   "row": "R2",
+   "sculpture": "R2",
+   "legendes": "M",
+   "couleur": "#2B2B30",
+   "corps_volume": 1098.63,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K25_leg1",
+     "legende": 1,
+     "texte": "M",
+     "couleur": "#FF3878",
+     "volume": 8.307,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 26,
+   "row": "R2",
+   "sculpture": "R2",
+   "legendes": "D",
+   "couleur": "#2B2B30",
+   "corps_volume": 1100.16,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K26_leg1",
+     "legende": 1,
+     "texte": "D",
+     "couleur": "#FF3878",
+     "volume": 6.771,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 27,
+   "row": "R2",
+   "sculpture": "R2",
+   "legendes": "★ · !",
+   "couleur": "#2B2B30",
+   "corps_volume": 1102.26,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K27_leg1",
+     "legende": 1,
+     "texte": "★",
+     "couleur": "#FF8020",
+     "volume": 3.672,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K27_leg2",
+     "legende": 2,
+     "texte": "!",
+     "couleur": "#FF8020",
+     "volume": 1.006,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 28,
+   "row": "R2",
+   "sculpture": "R2",
+   "legendes": "Y · û",
+   "couleur": "#2B2B30",
+   "corps_volume": 1100.16,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K28_leg1",
+     "legende": 1,
+     "texte": "Y",
+     "couleur": "#4A8FE0",
+     "volume": 4.439,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K28_leg2",
+     "legende": 2,
+     "texte": "û",
+     "couleur": "#4A8FE0",
+     "volume": 2.332,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 29,
+   "row": "R3",
+   "sculpture": "R3",
+   "legendes": "L",
+   "couleur": "#2B2B30",
+   "corps_volume": 1103.24,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K29_leg1",
+     "legende": 1,
+     "texte": "L",
+     "couleur": "#FF8020",
+     "volume": 3.691,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 30,
+   "row": "R3",
+   "sculpture": "R3",
+   "legendes": "R",
+   "couleur": "#2B2B30",
+   "corps_volume": 1100.5,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K30_leg1",
+     "legende": 1,
+     "texte": "R",
+     "couleur": "#FF8020",
+     "volume": 6.433,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 31,
+   "row": "R3",
+   "sculpture": "R3",
+   "legendes": "T · î",
+   "couleur": "#2B2B30",
+   "corps_volume": 1101.35,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K31_leg1",
+     "legende": 1,
+     "texte": "T",
+     "couleur": "#FF8020",
+     "volume": 4.377,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K31_leg2",
+     "legende": 2,
+     "texte": "î",
+     "couleur": "#FF8020",
+     "volume": 1.211,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 32,
+   "row": "R3",
+   "sculpture": "R3",
+   "legendes": "I · ï",
+   "couleur": "#2B2B30",
+   "corps_volume": 1103.01,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K32_leg1",
+     "legende": 1,
+     "texte": "I",
+     "couleur": "#4A8FE0",
+     "volume": 2.8,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K32_leg2",
+     "legende": 2,
+     "texte": "ï",
+     "couleur": "#4A8FE0",
+     "volume": 1.128,
+     "valide": true,
+     "solides": 3,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 33,
+   "row": "R3",
+   "sculpture": "R3",
+   "legendes": "U · ù",
+   "couleur": "#2B2B30",
+   "corps_volume": 1098.78,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K33_leg1",
+     "legende": 1,
+     "texte": "U",
+     "couleur": "#4A8FE0",
+     "volume": 5.958,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K33_leg2",
+     "legende": 2,
+     "texte": "ù",
+     "couleur": "#4A8FE0",
+     "volume": 2.193,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 34,
+   "row": "R4",
+   "sculpture": "R4",
+   "legendes": ". · : · |",
+   "couleur": "#2B2B30",
+   "corps_volume": 1104.4,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K34_leg1",
+     "legende": 1,
+     "texte": ".",
+     "couleur": "#80D020",
+     "volume": 0.673,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K34_leg2",
+     "legende": 2,
+     "texte": ":",
+     "couleur": "#80D020",
+     "volume": 0.438,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K34_leg3",
+     "legende": 3,
+     "texte": "|",
+     "couleur": "#80D020",
+     "volume": 1.423,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 35,
+   "row": "R4",
+   "sculpture": "R4",
+   "legendes": "H",
+   "couleur": "#2B2B30",
+   "corps_volume": 1100.46,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K35_leg1",
+     "legende": 1,
+     "texte": "H",
+     "couleur": "#80D020",
+     "volume": 6.477,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 36,
+   "row": "R4",
+   "sculpture": "R4",
+   "legendes": "G",
+   "couleur": "#2B2B30",
+   "corps_volume": 1100.71,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K36_leg1",
+     "legende": 1,
+     "texte": "G",
+     "couleur": "#80D020",
+     "volume": 6.224,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 37,
+   "row": "R4",
+   "sculpture": "R4",
+   "legendes": ", · ; · :",
+   "couleur": "#2B2B30",
+   "corps_volume": 1104.86,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K37_leg1",
+     "legende": 1,
+     "texte": ",",
+     "couleur": "#4A8FE0",
+     "volume": 1.051,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K37_leg2",
+     "legende": 2,
+     "texte": ";",
+     "couleur": "#4A8FE0",
+     "volume": 0.587,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K37_leg3",
+     "legende": 3,
+     "texte": ":",
+     "couleur": "#4A8FE0",
+     "volume": 0.438,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 38,
+   "row": "R4",
+   "sculpture": "R4",
+   "legendes": "K",
+   "couleur": "#2B2B30",
+   "corps_volume": 1100.85,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K38_leg1",
+     "legende": 1,
+     "texte": "K",
+     "couleur": "#4A8FE0",
+     "volume": 6.081,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 39,
+   "row": "R2",
+   "sculpture": "R2",
+   "legendes": "⏯",
+   "couleur": "#F1DC6E",
+   "corps_volume": 1096.75,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K39_leg1",
+     "legende": 1,
+     "texte": "⏯",
+     "couleur": "#0C2060",
+     "volume": 10.185,
+     "valide": true,
+     "solides": 3,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": [
+    "« ⏯ » : pictogramme simplifié"
+   ]
+  },
+  {
+   "id": 40,
+   "row": "R3",
+   "sculpture": "R3",
+   "legendes": "🎮",
+   "couleur": "#E8604C",
+   "corps_volume": 1086.25,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K40_leg1",
+     "legende": 1,
+     "texte": "🎮",
+     "couleur": "#0C2060",
+     "volume": 20.681,
+     "valide": true,
+     "solides": 5,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": [
+    "« 🎮 » : pictogramme simplifié"
+   ]
+  },
+  {
+   "id": 41,
+   "row": "R4",
+   "sculpture": "R4",
+   "legendes": "",
+   "couleur": "#F1DC6E",
+   "corps_volume": 1106.93,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [],
+   "avertissements": []
+  },
+  {
+   "id": 42,
+   "row": "Thumb",
+   "sculpture": "Pouce",
+   "legendes": "libre",
+   "couleur": "#F1DC6E",
+   "corps_volume": 1089.23,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K42_leg1",
+     "legende": 1,
+     "texte": "libre",
+     "couleur": "#0C2060",
+     "volume": 17.706,
+     "valide": true,
+     "solides": 6,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": [
+    "légende « libre » réduite à 99 % pour tenir sur le dessus (largeur disponible 10.7 mm)"
+   ]
+  },
+  {
+   "id": 43,
+   "row": "Thumb",
+   "sculpture": "Pouce",
+   "legendes": "Fn",
+   "couleur": "#E8604C",
+   "corps_volume": 1098.68,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K43_leg1",
+     "legende": 1,
+     "texte": "Fn",
+     "couleur": "#0C2060",
+     "volume": 8.259,
+     "valide": true,
+     "solides": 2,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 44,
+   "row": "Thumb",
+   "sculpture": "Pouce",
+   "legendes": "suppr",
+   "couleur": "#E8604C",
+   "corps_volume": 1094.53,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K44_leg1",
+     "legende": 1,
+     "texte": "suppr",
+     "couleur": "#0C2060",
+     "volume": 12.401,
+     "valide": true,
+     "solides": 5,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": [
+    "légende « suppr » réduite à 76 % pour tenir sur le dessus (largeur disponible 10.7 mm)"
+   ]
+  },
+  {
+   "id": 45,
+   "row": "Thumb",
+   "sculpture": "Pouce",
+   "legendes": "↵ · Shift",
+   "couleur": "#F1DC6E",
+   "corps_volume": 1096.78,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K45_leg1",
+     "legende": 1,
+     "texte": "↵",
+     "couleur": "#0C2060",
+     "volume": 2.556,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K45_leg2",
+     "legende": 2,
+     "texte": "Shift",
+     "couleur": "#0C2060",
+     "volume": 7.599,
+     "valide": true,
+     "solides": 6,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 46,
+   "row": "Thumb",
+   "sculpture": "Pouce",
+   "legendes": "← · AltGr",
+   "couleur": "#E8604C",
+   "corps_volume": 1095.65,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [
+    {
+     "nom": "K46_leg1",
+     "legende": 1,
+     "texte": "←",
+     "couleur": "#0C2060",
+     "volume": 3.19,
+     "valide": true,
+     "solides": 1,
+     "recouvrement_corps": 0.0
+    },
+    {
+     "nom": "K46_leg2",
+     "legende": 2,
+     "texte": "AltGr",
+     "couleur": "#0C2060",
+     "volume": 8.095,
+     "valide": true,
+     "solides": 5,
+     "recouvrement_corps": 0.0
+    }
+   ],
+   "avertissements": []
+  },
+  {
+   "id": 47,
+   "row": "Thumb",
+   "sculpture": "Pouce",
+   "legendes": "",
+   "couleur": "#F1DC6E",
+   "corps_volume": 1106.93,
+   "corps_valide": true,
+   "corps_solides": 1,
+   "inserts": [],
+   "avertissements": []
+  }
+ ]
+}

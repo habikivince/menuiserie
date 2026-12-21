@@ -1,0 +1,17 @@
+# -*- coding: utf-8 -*-
+# Macro FreeCAD « Keycaps_couleurs » : applique les couleurs de la feuille « Touches » du document actif.
+#   - colonne « color » : couleur du corps de chaque touche ;
+#   - colonnes « legend1_font_color » à « legend4_font_color » : couleur de chaque légende.
+# Couleurs acceptées : #RRGGBB, ou black / red / yellow / white / blue / orange / pink / green / navy (et leurs noms français).
+# Instantané (aucun recalcul des formes). Penser à enregistrer le document ensuite (Ctrl+S).
+import FreeCAD as App
+
+BASE = '/home/vincent/Menuiserie/Keycaps_Keymacs'
+KC = {}
+exec(open(BASE + '/outils/keycaps_couleurs.py', encoding='utf-8').read(), KC)
+
+doc = App.ActiveDocument
+if doc is None or doc.getObject('Touches') is None:
+    App.Console.PrintError("Keycaps_couleurs : ouvrir d'abord Keycaps_Keymacs_Kyria_ergoL.FCStd (feuille « Touches » introuvable).\n")
+else:
+    App.Console.PrintMessage('Keycaps_couleurs : ' + KC['appliquer'](doc, verbose=False) + '\n')

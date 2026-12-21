@@ -1,0 +1,45 @@
+# -*- coding: utf-8 -*-
+# Macro FreeCAD « Keycaps_mettre_a_jour » : régénère TOUTES les formes à partir des feuilles du document actif.
+#   - feuille « Params » : cotes du modèle (colonne B), statut (C), source (D) ;
+#   - feuille « Touches » : couleurs, textes et tailles des légendes, positions et rotations des touches.
+# Étapes : (1) exporte les feuilles dans Keycaps_parametres.csv et entrees/touches_courantes.csv (anciens fichiers archivés,
+# le CSV d'origine du configurateur n'est jamais modifié) ; (2) relance generer_keycaps.py ; (3) applique les couleurs ;
+# (4) enregistre le fichier (l'ancien est archivé dans _archive), régénère STEP, nomenclature et contrôles.
+# Durée : environ une minute, FreeCAD ne répond pas pendant ce temps.
+import os, csv, time, shutil
+import FreeCAD as App
+
+BASE = '/home/vincent/Menuiserie/Keycaps_Keymacs'
+KC = {}
+exec(open(BASE + '/outils/keycaps_couleurs.py', encoding='utf-8').read(), KC)
+
+doc = App.ActiveDocument
+if doc is None or doc.getObject('Touches') is None or doc.getObject('Params') is None:
+    App.Console.PrintError("Keycaps_mettre_a_jour : ouvrir d'abord Keycaps_Keymacs_Kyria_ergoL.FCStd (feuilles Params et Touches).\n")
+else:
+    ts = time.strftime('%Y%m%d-%H%M%S')
+    arch = BASE + '/_archive/%s_avant_mise_a_jour' % ts
+    os.makedirs(arch, exist_ok=True)
+    # (1a) Params -> Keycaps_parametres.csv
+    cible_p = BASE + '/Keycaps_parametres.csv'
+    if os.path.exists(cible_p):
+        shutil.copy2(cible_p, arch)
+    with open(cible_p, 'w', encoding='utf-8-sig', newline='') as f:
+        w = csv.writer(f, delimiter=';')
+        w.writerow(['Alias (feuille Params)', 'Valeur', 'Statut', 'Description (détail et source)'])
+        for a, v, s, d in KC['lire_params'](doc):
+            w.writerow([a, v.replace('.', ','), s, d])
+    # (1b) Touches -> entrees/touches_courantes.csv (mêmes colonnes que le CSV du configurateur)
+    cible_t = BASE + '/entrees/touches_courantes.csv'
+    if os.path.exists(cible_t):
+        shutil.copy2(cible_t, arch)
+    entetes, lignes = KC['lire_touches'](doc)
+    with open(cible_t, 'w', encoding='utf-8', newline='') as f:
+        w = csv.writer(f)
+        w.writerow(entetes)
+        for r in lignes:
+            w.writerow([r[h] for h in entetes])
+    App.Console.PrintMessage('Keycaps_mettre_a_jour : feuilles exportées (%d touches), régénération en cours…\n' % len(lignes))
+    g = {'CSV_IN_OVERRIDE': cible_t}
+    exec(open(BASE + '/outils/generer_keycaps.py', encoding='utf-8').read(), g)
+    App.Console.PrintMessage('Keycaps_mettre_a_jour : terminé. Anciennes versions dans %s\n' % arch)

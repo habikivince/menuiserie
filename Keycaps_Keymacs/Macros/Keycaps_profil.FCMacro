@@ -1,0 +1,69 @@
+# -*- coding: utf-8 -*-
+# Macro FreeCAD « Keycaps_profil » : régénère les 48 touches avec un autre PROFIL de touche.
+#   - « origine »  : profil par hypothèse (flancs droits, hauteurs et inclinaisons par rangée R2, R3, R4, Pouce) ;
+#   - « XDA »      : mesuré sur le modèle XDA de freek2005 (profils/Keycaps_parametres_XDA.csv) ;
+#   - « DSA »      : mesuré sur le modèle DSA de Anh Thang (profils/Keycaps_parametres_DSA.csv).
+# Deux modes :
+#   - « variante » (par défaut, recommandé) : crée Keycaps_Keymacs_Kyria_ergoL_XDA.FCStd (ou _DSA, _origine), ses STEP, sa
+#     nomenclature et ses contrôles, suffixés ; le modèle principal et sa feuille Params ne sont PAS modifiés ;
+#   - « principal » : remplace le modèle principal (ancien fichier archivé dans _archive) et réécrit Keycaps_parametres.csv.
+# Les couleurs, textes et positions de la feuille « Touches » du document actif sont conservés (exportés dans
+# entrees/touches_courantes.csv, ancien fichier archivé). Durée : environ 40 secondes, FreeCAD ne répond pas pendant ce temps.
+# Sans fenêtre de dialogue : définir avant l'exécution PROFIL_CHOIX = 'XDA' (ou 'DSA', 'origine') et MODE_CHOIX = 'variante' (ou 'principal').
+import os, csv, time, shutil
+import FreeCAD as App
+
+BASE = '/home/vincent/Menuiserie/Keycaps_Keymacs'
+KC = {}
+exec(open(BASE + '/outils/keycaps_couleurs.py', encoding='utf-8').read(), KC)
+
+doc = App.ActiveDocument
+if doc is None or doc.getObject('Touches') is None:
+    App.Console.PrintError("Keycaps_profil : ouvrir d'abord Keycaps_Keymacs_Kyria_ergoL.FCStd (feuille Touches).\n")
+else:
+    profil = globals().get('PROFIL_CHOIX')
+    mode = globals().get('MODE_CHOIX')
+    if profil is None or mode is None:
+        try:
+            try:
+                from PySide import QtWidgets as _Q
+                _Q.QInputDialog
+            except Exception:
+                from PySide import QtGui as _Q
+            parent = _Q.QApplication.activeWindow()
+            if profil is None:
+                profil, ok = _Q.QInputDialog.getItem(parent, 'Keycaps : profil', 'Profil de touche à générer :', ['XDA', 'DSA', 'origine'], 0, False)
+                if not ok:
+                    profil = None
+            if profil is not None and mode is None:
+                mode, ok = _Q.QInputDialog.getItem(parent, 'Keycaps : mode', 'variante = fichiers suffixés, modèle principal intact ; principal = remplace le modèle principal :', ['variante', 'principal'], 0, False)
+                if not ok:
+                    mode = None
+        except Exception as e:
+            App.Console.PrintError('Keycaps_profil : pas de fenêtre de dialogue (%s) ; définir PROFIL_CHOIX et MODE_CHOIX.\n' % e)
+            profil = None
+    if profil is None or mode is None:
+        App.Console.PrintMessage('Keycaps_profil : annulé.\n')
+    else:
+        pid = 'defaut' if profil == 'origine' else profil
+        tag = ('_' + profil) if mode == 'variante' else ''
+        ts = time.strftime('%Y%m%d-%H%M%S')
+        arch = BASE + '/_archive/%s_avant_profil_%s' % (ts, profil)
+        os.makedirs(arch, exist_ok=True)
+        cible_t = BASE + '/entrees/touches_courantes.csv'
+        if os.path.exists(cible_t):
+            shutil.copy2(cible_t, arch)
+        entetes, lignes = KC['lire_touches'](doc)
+        with open(cible_t, 'w', encoding='utf-8', newline='') as f:
+            w = csv.writer(f)
+            w.writerow(entetes)
+            for r in lignes:
+                w.writerow([r[h] for h in entetes])
+        App.Console.PrintMessage('Keycaps_profil : profil %s, mode %s, %d touches exportées, génération en cours…\n' % (profil, mode, len(lignes)))
+        g = {'PROFIL': pid, 'CSV_IN_OVERRIDE': cible_t}
+        if tag:
+            g['OUT_TAG'] = tag
+        exec(open(BASE + '/outils/generer_keycaps.py', encoding='utf-8').read(), g)
+        r = g['resume']
+        App.Console.PrintMessage('Keycaps_profil : terminé (GLOBAL %s, interférences %d, distance minimale %s mm). Fichier : %s\n' % (
+            r['GLOBAL'], len(r['interferences_corps']), r['distance_min_voisines_mm']['min'], BASE + '/Keycaps_Keymacs_Kyria_ergoL' + tag + '.FCStd'))

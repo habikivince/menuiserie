@@ -1,0 +1,49 @@
+﻿Id;Rangée;Sculpture;Couleur du corps;Légendes;Couleurs des légendes;x (mm);z (mm);Rotation (°, sens horaire);Corps;Inserts;Avertissements
+0;R2;R2;#E8604C;Échap;#0C2060;15.24;32.38;0;K00_corps;K00_leg1;légende « Échap » réduite à 74 % pour tenir sur le dessus (largeur disponible 10.7 mm)
+1;R3;R3;#F1DC6E;↹ Tab;#0C2060;15.24;51.44;0;K01_corps;K01_leg1;légende « ↹ Tab » réduite à 79 % pour tenir sur le dessus (largeur disponible 10.7 mm)
+2;R4;R4;#E8604C;Ctrl;#0C2060;15.24;70.48;0;K02_corps;K02_leg1;
+3;R2;R2;#2B2B30;Q;#4A8FE0;34.29;32.38;0;K03_corps;K03_leg1;
+4;R2;R2;#2B2B30;C · ç;#4A8FE0,#4A8FE0;53.34;20.48;0;K04_corps;K04_leg1,K04_leg2;
+5;R2;R2;#2B2B30;O · /;#FF8020,#FF8020;72.39;13.34;0;K05_corps;K05_leg1,K05_leg2;
+6;R2;R2;#2B2B30;P · @;#4A8FE0,#4A8FE0;91.44;20.00;0;K06_corps;K06_leg1,K06_leg2;
+7;R2;R2;#2B2B30;W;#4A8FE0;110.49;22.38;0;K07_corps;K07_leg1;
+8;R3;R3;#2B2B30;A · à · {;#4A8FE0,#4A8FE0,#4A8FE0;34.29;51.44;0;K08_corps;K08_leg1,K08_leg2,K08_leg3;
+9;R3;R3;#2B2B30;S · é · (;#FF8020,#FF8020,#FF8020;53.34;39.53;0;K09_corps;K09_leg1,K09_leg2,K09_leg3;
+10;R3;R3;#2B2B30;E · è · );#FF8020,#FF8020,#FF8020;72.39;32.38;0;K10_corps;K10_leg1,K10_leg2,K10_leg3;
+11;R3;R3;#2B2B30;N · ê · };#FF8020,#FF8020,#FF8020;91.44;39.05;0;K11_corps;K11_leg1,K11_leg2,K11_leg3;
+12;R3;R3;#2B2B30;F;#4A8FE0;110.49;41.43;0;K12_corps;K12_leg1;
+13;R4;R4;#2B2B30;Z · €;#4A8FE0,#4A8FE0;34.29;70.48;0;K13_corps;K13_leg1,K13_leg2;
+14;R4;R4;#2B2B30;X · %;#4A8FE0,#4A8FE0;53.34;58.58;0;K14_corps;K14_leg1,K14_leg2;
+15;R4;R4;#2B2B30;'- · ? · _;#4A8FE0,#4A8FE0,#4A8FE0;72.39;51.44;0;K15_corps;K15_leg1,K15_leg2,K15_leg3;
+16;R4;R4;#2B2B30;V;#4A8FE0;91.44;58.10;0;K16_corps;K16_leg1;
+17;R4;R4;#2B2B30;B;#4A8FE0;110.49;60.48;0;K17_corps;K17_leg1;
+18;Thumb;Pouce;#E8604C;Alt;#0C2060;80.01;76.68;0;K18_corps;K18_leg1;
+19;Thumb;Pouce;#F1DC6E;↑ Maj;#0C2060;100.97;79.06;15;K19_corps;K19_leg1;légende « ↑ Maj » réduite à 82 % pour tenir sur le dessus (largeur disponible 10.7 mm)
+20;Thumb;Pouce;#E8604C;espace · Nav;#0C2060;120.49;87.15;30;K20_corps;K20_leg2;légende 1 « espace » ignorée (corps 0.5 trop petit)
+21;Thumb;Pouce;#F1DC6E;Num;#0C2060;130.02;70.48;30;K21_corps;K21_leg1;légende « Num » réduite à 99 % pour tenir sur le dessus (largeur disponible 10.7 mm)
+22;Thumb;Pouce;#F1DC6E;Tux;#0C2060;137.16;99.54;43;K22_corps;K22_leg1;
+23;Thumb;Pouce;#E8604C;Gaming;#0C2060;150.50;85.25;43;K23_corps;K23_leg1;légende « Gaming » réduite à 58 % pour tenir sur le dessus (largeur disponible 10.7 mm)
+24;R2;R2;#2B2B30;J;#FF3878;232.89;20.48;0;K24_corps;K24_leg1;
+25;R2;R2;#2B2B30;M;#FF3878;251.94;17.14;0;K25_corps;K25_leg1;
+26;R2;R2;#2B2B30;D;#FF3878;270.99;9.53;0;K26_corps;K26_leg1;
+27;R2;R2;#2B2B30;★ · !;#FF8020,#FF8020;290.04;15.24;0;K27_corps;K27_leg1,K27_leg2;
+28;R2;R2;#2B2B30;Y · û;#4A8FE0,#4A8FE0;309.09;25.24;0;K28_corps;K28_leg1,K28_leg2;
+29;R3;R3;#2B2B30;L;#FF8020;232.89;39.53;0;K29_corps;K29_leg1;
+30;R3;R3;#2B2B30;R;#FF8020;251.94;36.20;0;K30_corps;K30_leg1;
+31;R3;R3;#2B2B30;T · î;#FF8020,#FF8020;270.99;28.57;0;K31_corps;K31_leg1,K31_leg2;
+32;R3;R3;#2B2B30;I · ï;#4A8FE0,#4A8FE0;290.04;34.29;0;K32_corps;K32_leg1,K32_leg2;
+33;R3;R3;#2B2B30;U · ù;#4A8FE0,#4A8FE0;309.09;44.29;0;K33_corps;K33_leg1,K33_leg2;
+34;R4;R4;#2B2B30;. · : · |;#80D020,#80D020,#80D020;232.89;58.58;0;K34_corps;K34_leg1,K34_leg2,K34_leg3;
+35;R4;R4;#2B2B30;H;#80D020;251.94;55.24;0;K35_corps;K35_leg1;
+36;R4;R4;#2B2B30;G;#80D020;270.99;47.63;0;K36_corps;K36_leg1;
+37;R4;R4;#2B2B30;", · ; · :";#4A8FE0,#4A8FE0,#4A8FE0;290.04;53.34;0;K37_corps;K37_leg1,K37_leg2,K37_leg3;
+38;R4;R4;#2B2B30;K;#4A8FE0;309.09;63.34;0;K38_corps;K38_leg1;
+39;R2;R2;#F1DC6E;⏯;#0C2060;328.14;25.24;0;K39_corps;K39_leg1;« ⏯ » : pictogramme simplifié
+40;R3;R3;#E8604C;🎮;#0C2060;328.14;44.29;0;K40_corps;K40_leg1;« 🎮 » : pictogramme simplifié
+41;R4;R4;#F1DC6E;;;328.14;63.34;0;K41_corps;;
+42;Thumb;Pouce;#F1DC6E;libre;#0C2060;195.74;85.25;-44;K42_corps;K42_leg1;légende « libre » réduite à 99 % pour tenir sur le dessus (largeur disponible 10.7 mm)
+43;Thumb;Pouce;#E8604C;Fn;#0C2060;209.55;99.06;-44;K43_corps;K43_leg1;
+44;Thumb;Pouce;#E8604C;suppr;#0C2060;213.84;70.48;-35;K44_corps;K44_leg1;légende « suppr » réduite à 76 % pour tenir sur le dessus (largeur disponible 10.7 mm)
+45;Thumb;Pouce;#F1DC6E;↵ · Shift;#0C2060,#0C2060;224.79;86.20;-35;K45_corps;K45_leg1,K45_leg2;
+46;Thumb;Pouce;#E8604C;← · AltGr;#0C2060,#0C2060;244.32;76.68;-15;K46_corps;K46_leg1,K46_leg2;
+47;Thumb;Pouce;#F1DC6E;;;264.80;73.82;0;K47_corps;;

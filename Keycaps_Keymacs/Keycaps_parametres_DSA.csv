@@ -1,0 +1,35 @@
+﻿Alias (feuille Params);Valeur;Statut;Description (détail et source)
+pas;19,05;DONNÉE;"Pas entre touches 1U [DONNÉE : les x du CSV de Vincent sont des multiples de 19,05 ; cohérent avec la page keycapspecs.com (¾ de pouce)]"
+base_w;18,2;MESURÉ (référence);"Largeur de la base : 18,20 mm = 19 × 1 – 0,8 [README du dépôt dsa-keycap (Anh Thang) ; confirmé par la coupe]. Le DSA de WiRa mesure 18,32."
+base_d;18,2;MESURÉ (référence);Profondeur de la base : 18,20 mm
+r_base;0,3;MESURÉ (référence);"Rayon d'angle de la base, estimé sur la coupe à z = 0,5 mm (0,2) [modèle DSA « DSA 1u » de Anh Thang (GitHub dsa-keycap, MIT), coupé et mesuré le 30/10/2026 ; recoupé avec le modèle DSA de WiRa (Thingiverse, STEP) : base 18,32, hauteur 7,69, dessus ≈ 13]"
+top_w;12,3;MESURÉ (référence);"Largeur du plan du dessus à z = 7,91 mm : 12,3 mm, choisie pour que le galbe retombe sur la mesure (12,66 mm à z = 7,7, pente de 2,2 mm par mm) ; écart maximal sur tout le galbe 0,05 mm (balayage profils_ajuster_headless.py, largeurs exactes des coupes horizontales) [modèle DSA de Anh Thang, GitHub dsa-keycap, MIT, coupé le 30/10/2026]"
+top_d;12,3;MESURÉ (référence);Profondeur du plan du dessus : carré, comme top_w
+r_top;3,3;MESURÉ (référence);"Rayon d'angle du dessus, estimé à z = 7,5 mm (3,3) [modèle DSA « DSA 1u » de Anh Thang (GitHub dsa-keycap, MIT), coupé et mesuré le 30/10/2026 ; recoupé avec le modèle DSA de WiRa (Thingiverse, STEP) : base 18,32, hauteur 7,69, dessus ≈ 13]"
+paroi;1,8;MESURÉ (référence);"Épaisseur des parois à la base : 1,7 à 1,8 mm (cavité de 7,4 mm de demi-largeur à z = 0 ; README : épaisseur minimale 1,8 mm). La cavité de référence se rétrécit vers le plafond (demi-largeur 5,2 mm à z = 5,7), le modèle garde une paroi constante : cavité plus large d'environ 0,85 mm par côté au plafond [DSA de Anh Thang]"
+ep_dessus;2,2;MESURÉ (référence);Distance entre le plan du dessus (z = 7,91 mm) et le plafond de la cavité : 2,2 mm (plafond à z = 5,7 mm) [modèle DSA de Anh Thang, GitHub dsa-keycap, MIT, coupé le 30/10/2026]
+dish_prof;0,66;MESURÉ (référence);"Profondeur de la cuvette sous le point le plus haut : hauteur 7,91 – centre 7,25 [modèle DSA « DSA 1u » de Anh Thang (GitHub dsa-keycap, MIT), coupé et mesuré le 30/10/2026 ; recoupé avec le modèle DSA de WiRa (Thingiverse, STEP) : base 18,32, hauteur 7,69, dessus ≈ 13]"
+dish_R;37,0;MESURÉ (référence);"Rayon de la cuvette sphérique, déduit de la flèche (x = 6 mm : 0,49 mm) : 36,9 mm [modèle DSA « DSA 1u » de Anh Thang (GitHub dsa-keycap, MIT), coupé et mesuré le 30/10/2026 ; recoupé avec le modèle DSA de WiRa (Thingiverse, STEP) : base 18,32, hauteur 7,69, dessus ≈ 13]. Le README annonce 1 mm de profondeur au centre."
+h_R2;7,91;MESURÉ (référence);"Hauteur totale : 7,91 mm [modèle DSA « DSA 1u » de Anh Thang (GitHub dsa-keycap, MIT), coupé et mesuré le 30/10/2026 ; recoupé avec le modèle DSA de WiRa (Thingiverse, STEP) : base 18,32, hauteur 7,69, dessus ≈ 13] (WiRa : 7,69). Profil uniforme."
+h_R3;7,91;MESURÉ (référence);Hauteur totale (profil uniforme DSA)
+h_R4;7,91;MESURÉ (référence);Hauteur totale (profil uniforme DSA)
+h_Pouce;7,91;MESURÉ (référence);Hauteur totale (profil uniforme DSA)
+tilt_R2;0,0;MESURÉ (référence);Inclinaison du dessus : nulle sur un profil DSA (uniforme)
+tilt_R3;0,0;MESURÉ (référence);Inclinaison du dessus : nulle (DSA)
+tilt_R4;0,0;MESURÉ (référence);Inclinaison du dessus : nulle (DSA)
+tilt_Pouce;0,0;MESURÉ (référence);Inclinaison du dessus : nulle (DSA)
+pied_d;5,6;MESURÉ (référence);Diamètre extérieur du pied MX : 5,6 mm [mesuré sur le DSA de Anh Thang : rayon 2,80]
+pied_bas;0,0;MESURÉ (référence);Le tube du pied part du bas de la jupe [DSA de Anh Thang]
+croix_L;4,1;MESURÉ (référence);"Longueur de la croix : 4,10 mm [DSA de Anh Thang ; keycapspecs.com : 4,1]"
+croix_e;1,16;MESURÉ (référence);Épaisseur des branches : 1,16 mm [DSA de Anh Thang]
+croix_prof;4,7;MESURÉ (référence);Profondeur de la croix : 4,7 mm [DSA de Anh Thang]
+leg_prof;0,9;HYPOTHÈSE;Épaisseur de l'insert de légende sous la cuvette (légende affleurante) [HYPOTHÈSE simplifiée : dans la vidéo l'insert est coulé d'abord (Smooth-Cast 310), puis surmoulé en noir]
+leg_marge;0,8;HYPOTHÈSE;"Marge libre entre une légende et le bord du dessus ; une légende trop large est réduite pour la respecter [HYPOTHÈSE]"
+police_k;0,72;HYPOTHÈSE;Rapport hauteur de capitale / corps du CSV (police DejaVu Sans, pas Arial/Poppins) [HYPOTHÈSE]
+dish_sph;1,0;MESURÉ (référence);Cuvette sphérique
+mid1_z;0,3793;MESURÉ (référence);Section intermédiaire 1 à z = 3,0 mm (3,0 / 7,91) [modèle DSA de Anh Thang]
+mid1_w;17,63;MESURÉ (référence);Largeur à z = 3,0 mm : 17,63 mm (coupe horizontale du maillage) [modèle DSA de Anh Thang]
+mid1_d;17,63;MESURÉ (référence);Profondeur à z = 3,0 mm : 17,63 mm (carré)
+mid2_z;0,7585;MESURÉ (référence);Section intermédiaire 2 à z = 6,0 mm (6,0 / 7,91) [modèle DSA de Anh Thang]
+mid2_w;15,19;MESURÉ (référence);Largeur à z = 6,0 mm : 15,19 mm (coupe horizontale du maillage) [modèle DSA de Anh Thang]
+mid2_d;15,19;MESURÉ (référence);Profondeur à z = 6,0 mm : 15,19 mm (carré)

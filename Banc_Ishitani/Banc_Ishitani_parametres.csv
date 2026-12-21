@@ -1,0 +1,34 @@
+﻿Alias (feuille Params);Valeur;Statut / description
+L_banc;1400;Longueur hors-tout [ESTIMÉ ±15 % : aucune cote dans la vidéo] - cote maître possible
+H_banc;430;Hauteur d'assise [ESTIMÉ ±15 %] - cote maître possible
+W_banc;330;"Profondeur de l'assise = largeur des pieds [ESTIMÉ ±15 % ; pieds en 2 planches collées]"
+e_assise;24;Épaisseur de l'assise [ESTIMÉ ±15 %] - cote maître possible
+e_pied;24;"Épaisseur des pieds [ESTIMÉ ±15 % ; pieds plutôt >= assise sur la vidéo finale]"
+n_queues;4;"Nombre de QUEUES par angle ; n_queues+1 broches identiques, celles de rive collées aux onglets [INTERPRÉTÉ : 5 marques visibles sur la vidéo = 5 broches, donc 4 queues ; STRUCTUREL : relancer le script pour le changer]"
+marge_onglet;24;Largeur (selon Y) de la marge d'onglet avant/arrière = e_pied [déduit des images : bande de rive d'environ e_pied avant la première queue]
+pente_queue;6;"Pente des queues 1:pente [HYPOTHÈSE : 1:6, valeur usuelle ; non mesurable sur la vidéo]"
+pin_min;4;Largeur d'about de la plus étroite extrémité d'une broche [ESTIMÉ : broches fines vues sur la vidéo]
+pin_max;12;Largeur de l'autre extrémité de la broche (flare = pente sur l'épaisseur e_assise)
+p_queue;67,5;"Pas des queues = entraxe des broches (une queue + une broche) ; calculé pour que la broche de rive touche la marge d'onglet là où elle est la plus large"
+sens_queues;1;"+1 : queues larges vers le haut, broches étroites en haut (verrouillage vertical, choix par défaut pour la solidité) ; -1 : inverse, marques foncées larges en haut sur la face du pied (aspect vu sur la vidéo à 18:10) [INTERPRÉTATION non tranchée]"
+pin_haut;4;Largeur d'about des broches côté face du dessus
+pin_bas;12;Largeur d'about des broches côté bas de la zone (z = H - e_assise)
+w_queue_haut;63,5;Largeur des queues côté face du dessus
+w_queue_bas;55,5;Largeur des queues côté bas de la zone
+languette_rive;4;Décalage maximal entre le plan de la marge d'onglet (y = marge_onglet) et le flanc incliné de la broche de rive, au niveau où la broche est la plus étroite (nul à l'autre niveau) : c'était la largeur de la languette de la version précédente
+onglet_a_la_queue;1;"1 : l'onglet à 45° est prolongé jusqu'au flanc de la broche de rive (aucune languette, aucune fente) [correction demandée par Vincent le 29/10/2026] ; 0 : onglet limité à la marge e_pied, avec languette de bois du pied (version précédente)"
+prolong_onglet_bas;0;Prolongement de l'onglet au-delà de la marge, au niveau bas de la zone (z = H - e_assise)
+prolong_onglet_haut;4;Prolongement de l'onglet au-delà de la marge, au niveau du dessus (z = H)
+prolong_onglet_max;4;Prolongement maximal de l'onglet (borne de largeur des prismes d'onglet)
+fleche_arc;12;Flèche de l'arc de décaissé du bas des pieds [ESTIMÉ ±5]
+pied_plat;20;Longueur d'appui plat à chaque bout du bas du pied (avant et arrière) [ESTIMÉ ±8]
+R_arc;882;Rayon de l'arc (calculé)
+h_trav;105;Hauteur de la traverse [ESTIMÉ ±15 : ~ 1/4 de la hauteur d'assise sur la vidéo finale]
+e_trav;18;Épaisseur de la traverse [ESTIMÉ ±15]
+retrait_trav;156;Retrait de la face avant de la traverse par rapport au bord avant de l'assise : traverse CENTRÉE en profondeur [correction demandée par Vincent]
+l_tenon;18;Longueur des tenons de traverse dans les pieds (borgnes) [HYPOTHÈSE]
+ep_tenon;6;Épaisseur des tenons [HYPOTHÈSE : 1/3 de la traverse]
+epaul_tenon;12;Épaulement haut et bas des tenons [HYPOTHÈSE]
+h_tenon;81;Hauteur des tenons
+z_zone;406;Z du dessous de l'assise = bas de la zone d'assemblage
+L_trav;1352;Longueur entre pieds de la traverse (hors tenons)
