@@ -17,6 +17,7 @@ Projets de menuiserie, d'outillage et de fabrication modélisés dans FreeCAD
 | Dossier | Contenu |
 |---|---|
 | `Dai_HiraKanna/` | Corps (*dai*) de rabot japonais *hira-kanna*, 300 × 90 × 36 mm, lame à 38° : modèle paramétrique, plan A3 coté et export STEP. Cotes établies d'après les *Kanna Notes* de Gregory Merritt, un plan japonais de *dai* 寸八, un schéma de daiku-dougu et des tableaux de cours *Making Dai* (documents non redistribués) |
+| `Couteaux_Japonais/` | Lame de couteau *santoku* avec soie, sans manche (162 mm du talon à la pointe) : dos aminci vers la pointe, émoutures planes, biseau de 15° par face ; modèle FreeCAD, export STEP et script Python de génération |
 
 ### Mobilier et objets
 | Dossier | Contenu |
