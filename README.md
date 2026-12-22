@@ -13,6 +13,11 @@ Projets de menuiserie, d'outillage et de fabrication modélisés dans FreeCAD
 | `Nejire_Kumi_Tsugi/` | Queue d'aronde tordue (*nejire kumi tsugi* / *nejiri arigata*) |
 | `Sunrise_Dovetail/` | Queue d'aronde « sunrise » |
 
+### Outils japonais
+| Dossier | Contenu |
+|---|---|
+| `Dai_HiraKanna/` | Corps (*dai*) de rabot japonais *hira-kanna*, 300 × 90 × 36 mm, lame à 38° : modèle paramétrique, plan A3 coté et export STEP. Cotes établies d'après les *Kanna Notes* de Gregory Merritt, un plan japonais de *dai* 寸八, un schéma de daiku-dougu et des tableaux de cours *Making Dai* (documents non redistribués) |
+
 ### Mobilier et objets
 | Dossier | Contenu |
 |---|---|
