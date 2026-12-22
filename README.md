@@ -19,6 +19,7 @@ Projets de menuiserie, d'outillage et de fabrication modélisés dans FreeCAD
 | `Banc_Ishitani/` | Banc à pieds hexagonaux et queues d'aronde d'onglet, reconstruit d'après la vidéo d'ISHITANI *Making a Bench for Hexagonal Legs Dining Table* (https://www.youtube.com/watch?v=oFg3L0h7HyU) |
 | `Pietement Intersection/` | Piétement à intersection |
 | `BeoLab19/` | Coque polyédrique en panneaux de bois biseautés, inspirée de la forme de l'enceinte Bang & Olufsen BeoLab 19 |
+| `Oloide_Cuivre/` | Oloïde (rayon 35 mm) en tôle de cuivre de 0,8 mm : coque creuse, volume plein, développé DXF, gabarit de découpe PDF 1:1 et script paramétrique, d'après la vidéo de なんでもつくる人、三木 (https://www.youtube.com/watch?v=GpLX3EP1UzI) |
 | `Manche_Chene_Octogonal/`, `Manche_Hadi_Bois_de_fer/` | Manches d'outils (chêne octogonal, bois de fer) |
 | `Plateau_3_joueurs/` | Plateau d'échecs à trois joueurs (plateau seul) |
 
