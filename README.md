@@ -28,6 +28,7 @@ Projets de menuiserie, d'outillage et de fabrication modélisés dans FreeCAD
 | `Oloide_Cuivre/` | Oloïde (rayon 35 mm) en tôle de cuivre de 0,8 mm : coque creuse, volume plein, développé DXF, gabarit de découpe PDF 1:1 et script paramétrique, d'après la vidéo de なんでもつくる人、三木 (https://www.youtube.com/watch?v=GpLX3EP1UzI) |
 | `Manche_Chene_Octogonal/`, `Manche_Hadi_Bois_de_fer/` | Manches d'outils (chêne octogonal, bois de fer) |
 | `Plateau_3_joueurs/` | Plateau d'échecs à trois joueurs (plateau seul) |
+| `Tonneau_chene/` | Barrique bordelaise de 225 L en chêne, chaque pièce étant un solide à part : 30 douelles, deux fonds goujonnés, 6 cercles rivetés, trou de bonde. Modèle paramétrique (cinq tonneaux préréglés de 114 à 600 L, ou cotes libres) habillé d'une texture de chêne, macro pour reposer la texture, export STEP et aperçus. Cotes tirées de fiches de tonneliers ; celles qui sont estimées sont signalées |
 
 ### Claviers et CNC
 | Dossier | Contenu |

@@ -1,0 +1,282 @@
+# -*- coding: utf-8 -*-
+"""Habiller_tonneau : (re)pose la texture de chêne sur le tonneau paramétrique.
+
+À lancer après un changement de cotes (menu Macro > Macros > Exécuter).
+Les images de bois sont déjà dans le fichier FreeCAD : la macro les reprend et recalcule leur pose
+sur la géométrie actuelle. Aucun module à installer.
+"""
+import FreeCAD as App, Part, math, os, json, shutil, tempfile
+V = App.Vector
+PREF = 'Peau_'
+
+
+# ------------------------------------------------------------------ profil de la douelle
+class Profil:
+    def __init__(self, doc):
+        c = doc.getObject('Calculs'); p = doc.getObject('Parametres')
+        g = lambda n: float(getattr(c, n)); q = lambda n: float(getattr(p, n))
+        self.a, self.rho, self.cos, self.tan, self.xa, self.rb, self.h, self.rt = g('z_arc'), g('rho_e'), g('cos_e'), g('tan_e'), g('x_arc'), g('r_bouge'), g('demi_h'), g('r_tete')
+        self.sa = self.rho * math.asin(self.a / self.rho)
+        self.L = 2 * (self.sa + (self.h - self.a) / self.cos)      # longueur développée
+        self.zj = g('z_levre2'); self.rj = g('r_jable'); self.zjab = g('z_jable'); self.ef = q('ep_fond'); self.eb = q('ep_bout'); self.et = q('ep_tete')
+        self.rext, self.rint = q('bonde_ext') / 2, q('bonde_int') / 2
+
+    def r_ext(self, z):
+        z = abs(z)
+        return self.rb - self.rho + math.sqrt(max(self.rho ** 2 - z * z, 0)) if z <= self.a else self.xa - (z - self.a) * self.tan
+
+    def s(self, z):
+        k = -1.0 if z < 0 else 1.0; z = abs(z)
+        return k * (self.rho * math.asin(z / self.rho) if z <= self.a else self.sa + (z - self.a) / self.cos)
+
+
+# ------------------------------------------------------------------ zones d'image
+def uv(atlas, zone, a, b):
+    """a, b en mm dans la zone (a = en travers, b = suivant le fil) -> coordonnées d'image."""
+    x0, y0, w, h, a0, a1, b0, b1 = atlas['zones'][zone]
+    fa = (a - a0) / (a1 - a0); fb = (b - b0) / (b1 - b0)
+    fa = min(max(fa, 0.0), 1.0); fb = min(max(fb, 0.0), 1.0)
+    return ((x0 + 0.5 + fa * (w - 1)) / atlas['W'], 1.0 - (y0 + 0.5 + fb * (h - 1)) / atlas['H'])
+
+
+def adapter(atlas, zone, demi_a, demi_b):
+    """Facteurs d'échelle si la pièce déborde de l'image (cotes agrandies)."""
+    z = atlas['zones'][zone]
+    ka = min(1.0, (z[5] - z[4]) / 2 / demi_a) if demi_a else 1.0
+    kb = min(1.0, (z[7] - z[6]) / 2 / demi_b) if demi_b else 1.0
+    return ka, kb
+
+
+class Peau:
+    """Maillage texturé d'une pièce."""
+    def __init__(self):
+        self.p, self.n, self.t, self.f, self.l = [], [], [], [], []
+
+    def face(self, face, fonction, tol):
+        pts, tri = face.tessellate(tol)
+        i0 = len(self.p); surf = face.Surface
+        for q in pts:
+            u, v = surf.parameter(q)
+            try: n = face.normalAt(u, v)
+            except Exception: n = V(0, 0, 1)
+            self.p.append(q); self.n.append(n); self.t.append(fonction(q, n))
+        for a, b, c in tri: self.f.append((a + i0, b + i0, c + i0))
+
+    def ligne(self, pts): self.l.append([V(q) for q in pts])
+
+    def iv(self, image, mat, trait=(0.20, 0.12, 0.07), larg=1, repete=False):
+        o = ['#Inventor V2.1 ascii', '', 'Separator {', ' Complexity { textureQuality 1 }', ' ShapeHints { vertexOrdering COUNTERCLOCKWISE shapeType UNKNOWN_SHAPE_TYPE faceType CONVEX }',
+             ' Separator {', '  PolygonOffset { factor 1.5 units 2 }', '  Material { ambientColor %s diffuseColor %s specularColor %s shininess %s emissiveColor 0.09 0.09 0.09 }' % mat]
+        if image: o.append('  Texture2 { filename "%s" model MODULATE wrapS %s wrapT CLAMP }' % (image, 'REPEAT' if repete else 'CLAMP'))
+        o.append('  Coordinate3 { point [ ' + ', '.join('%.3f %.3f %.3f' % (q.x, q.y, q.z) for q in self.p) + ' ] }')
+        o.append('  NormalBinding { value PER_VERTEX_INDEXED }')
+        o.append('  Normal { vector [ ' + ', '.join('%.4f %.4f %.4f' % (q.x, q.y, q.z) for q in self.n) + ' ] }')
+        if image: o.append('  TextureCoordinate2 { point [ ' + ', '.join('%.5f %.5f' % q for q in self.t) + ' ] }')
+        o.append('  IndexedFaceSet { coordIndex [ ' + ', '.join('%d, %d, %d, -1' % q for q in self.f) + ' ] }')
+        o.append(' }')
+        if self.l:
+            k = 0; pts = []; idx = []
+            for l in self.l:
+                idx.append(', '.join(str(k + i) for i in range(len(l))) + ', -1'); k += len(l); pts += l
+            o += [' Separator {', '  LightModel { model BASE_COLOR }', '  BaseColor { rgb %.3f %.3f %.3f }' % trait, '  DrawStyle { lineWidth %g }' % larg,
+                  '  Coordinate3 { point [ ' + ', '.join('%.3f %.3f %.3f' % (q.x, q.y, q.z) for q in pts) + ' ] }', '  IndexedLineSet { coordIndex [ ' + ', '.join(idx) + ' ] }', ' }']
+        o.append('}'); return '\n'.join(o) + '\n'
+
+
+BOIS = ('0.40 0.40 0.40', '1 1 1', '0.10 0.09 0.08', '0.12')
+ACIER = ('0.36 0.36 0.37', '1 1 1', '0.55 0.55 0.57', '0.45')
+
+
+def arete_vive(sh, e, seuil=14.0):
+    """Vrai si l'arête marque un angle ; faux pour un simple raccord de surfaces."""
+    fs = sh.ancestorsOfType(e, Part.Face)
+    if len(fs) != 2: return len(fs) == 1 and not e.isClosed() and not fs[0].isPartner(fs[0])
+    a, b = e.ParameterRange; p = e.valueAt((a + b) / 2); n = []
+    for f in fs:
+        u, v = f.Surface.parameter(p); n.append(f.normalAt(u, v))
+    return math.degrees(n[0].getAngle(n[1])) > seuil
+
+
+def local(o):
+    s = o.Shape.copy(); s.Placement = App.Placement(); return s
+
+
+def peau_douelle(sh, pr, at, tol=0.06):
+    """sh : douelle dans son repère propre (plan médian y = 0, bonde vers +x)."""
+    P = Peau(); bb = sh.BoundBox
+    demi_w = max(abs(math.atan2(v.Point.y, v.Point.x)) for v in sh.Vertexes if math.hypot(v.Point.x, v.Point.y) > pr.rt - pr.et) * pr.rb
+    ka, kb = adapter(at, 'ext', demi_w, pr.L / 2); kc, kd = adapter(at, 'int', demi_w, pr.s(pr.zj))
+    ke = adapter(at, 'ch1', 0, pr.L / 2)[1]
+    larg = lambda q: math.atan2(q.y, q.x) * math.hypot(q.x, q.y)
+    ext = lambda q, n: uv(at, 'ext', larg(q) * ka, pr.s(q.z) * kb)
+    inte = lambda q, n: uv(at, 'int', larg(q) * kc, pr.s(q.z) * kd)
+    prof = lambda q: (math.hypot(q.x, q.y) - pr.r_ext(q.z)) * pr.cos        # profondeur (négative)
+    ch1 = lambda q, n: uv(at, 'ch1', prof(q), pr.s(q.z) * ke)
+    ch2 = lambda q, n: uv(at, 'ch2', prof(q), pr.s(q.z) * ke)
+    b1 = lambda q, n: uv(at, 'bout1', larg(q) * ka, math.hypot(q.x, q.y) - pr.rt)
+    b2 = lambda q, n: uv(at, 'bout2', larg(q) * ka, math.hypot(q.x, q.y) - pr.rt)
+    brule = lambda q, n: uv(at, 'brule', 0, 0)
+    for f in sh.Faces:
+        pts = [v.Point for v in f.Vertexes]; c = f.CenterOfMass; u0, u1, v0, v1 = f.ParameterRange
+        m = f.valueAt((u0 + u1) / 2, (v0 + v1) / 2); n = f.normalAt((u0 + u1) / 2, (v0 + v1) / 2); rr = math.hypot(m.x, m.y)
+        rad = (n.x * m.x + n.y * m.y) / rr
+        if isinstance(f.Surface, Part.Plane) and abs(n.z) < 1e-4 and abs(rad) < 1e-3: fn = ch1 if m.y > 0 else ch2
+        elif all(math.hypot(q.y, q.z) < pr.rext + 3 for q in pts) and abs(rad) < 0.5: fn = brule
+        elif abs(n.z) > 0.7 and abs(abs(m.z) - pr.h) < 12 and rr > pr.rt - pr.eb - 1: fn = b1 if m.z > 0 else b2
+        elif rad > 0: fn = ext
+        elif abs(c.z) < pr.zj: fn = inte
+        else: fn = ext      # peigne et jable : bois recoupé après la chauffe, donc clair
+        P.face(f, fn, tol)
+    for e in sh.Edges:      # joints et contours
+        if arete_vive(sh, e, 4.0): P.ligne(e.discretize(Deflection=0.1))
+    return P
+
+
+def peau_fond(sh, pr, at, y0, w, tol=0.06):
+    """Planche de fond, repère propre : fil suivant x, largeur suivant y, face vue vers +z."""
+    P = Peau(); yc = y0 + w / 2; dx = max(abs(sh.BoundBox.XMin), abs(sh.BoundBox.XMax))
+    ka, kb = adapter(at, 'ext', w / 2, dx); kc, kd = adapter(at, 'int', w / 2, dx); ke = adapter(at, 'ch1', 0, dx)[1]
+    ext = lambda q, n: uv(at, 'ext', (q.y - yc) * ka, q.x * kb); inte = lambda q, n: uv(at, 'int', (q.y - yc) * kc, q.x * kd)
+    ch1 = lambda q, n: uv(at, 'ch1', q.z - pr.ef / 2, q.x * ke); ch2 = lambda q, n: uv(at, 'ch2', q.z - pr.ef / 2, q.x * ke)
+    brule = lambda q, n: uv(at, 'brule', 0, 0)
+    for f in sh.Faces:
+        u0, u1, v0, v1 = f.ParameterRange; m = f.valueAt((u0 + u1) / 2, (v0 + v1) / 2); n = f.normalAt((u0 + u1) / 2, (v0 + v1) / 2)
+        if isinstance(f.Surface, Part.Plane) and abs(n.y) > 0.99: fn = ch1 if n.y > 0 else ch2
+        elif isinstance(f.Surface, Part.Cylinder) and f.Surface.Radius < 20: fn = brule        # perçage de goujon
+        elif n.z >= -1e-6: fn = ext
+        else: fn = inte
+        P.face(f, fn, tol)
+    for e in sh.Edges:
+        if e.Length > 24 and arete_vive(sh, e): P.ligne(e.discretize(Deflection=0.1))
+    return P
+
+
+def peau_cercle(sh, pr, at, tol=0.05):
+    P = Peau(); Hz = at['haut']; bb = sh.BoundBox; zm = (bb.ZMin + bb.ZMax) / 2
+    tours = max(1, round(math.pi * bb.XLength / at['lon']))      # nombre entier de répétitions sur la circonférence
+    def fn(q, n): return (math.atan2(q.y, q.x) % (2 * math.pi) * tours / (2 * math.pi), min(max(0.5 + (q.z - zm) / Hz, 0.01), 0.99))
+    for f in sh.Faces: P.face(f, fn, tol)
+    decoudre(P)
+    for e in sh.Edges:
+        if e.Length > 15 and arete_vive(sh, e): P.ligne(e.discretize(Deflection=0.08))
+    return P
+
+
+def decoudre(P):
+    """Reprend les triangles à cheval sur la couture (0 = 2 pi), pour ne pas y étirer l'image."""
+    neuf = []
+    for tri in P.f:
+        haut = max(P.t[i][0] for i in tri)
+        if haut - min(P.t[i][0] for i in tri) <= 1.0: neuf.append(tri); continue
+        idx = []
+        for i in tri:
+            if P.t[i][0] < haut - 1.0:      # sommet passé de l'autre côté : un tour de plus
+                P.p.append(P.p[i]); P.n.append(P.n[i]); P.t.append((P.t[i][0] + round(haut), P.t[i][1])); i = len(P.p) - 1
+            idx.append(i)
+        neuf.append(tuple(idx))
+    P.f = neuf
+
+
+def peau_bonde(sh, pr, at, tol=0.05):
+    P = Peau()
+    def fn(q, n):
+        if n.z > 0.5 or n.z < -0.5: return uv(at, 'ext', q.y, q.x)
+        return uv(at, 'ext', math.atan2(q.y, q.x) / math.pi * 26, q.z)
+    for f in sh.Faces: P.face(f, fn, tol)
+    for e in sh.Edges:
+        if isinstance(e.Curve, Part.Circle): P.ligne(e.discretize(Deflection=0.05))
+    return P
+
+
+# ------------------------------------------------------------------ pose dans le document
+def poser(doc, nom, label, groupe, peau, image, mat, atlas, place, visible, repete=False, trait=(0.20, 0.12, 0.07)):
+    """Crée ou met à jour l'objet texturé natif (App::VRMLObject) et range l'image dans le fichier FreeCAD."""
+    o = doc.getObject(nom)
+    if o is None:
+        o = doc.addObject('App::VRMLObject', nom)
+        o.addProperty('App::PropertyString', 'Atlas', 'Texture', 'Découpage de l\'image (pour la macro)'); o.setEditorMode('Atlas', 2)
+        groupe.addObject(o)
+    o.Label = label; o.Atlas = json.dumps(atlas)
+    dossier = os.path.join(doc.TransientDir, nom); os.makedirs(dossier, exist_ok=True)
+    fic = os.path.basename(image); dest = os.path.join(dossier, fic)
+    if os.path.abspath(image) != os.path.abspath(dest): shutil.copyfile(image, dest)
+    tmp = os.path.join(tempfile.mkdtemp(), nom + '.iv')
+    with open(tmp, 'w') as fo: fo.write(peau.iv(fic, mat, trait, 1, repete))
+    o.VrmlFile = tmp; o.Urls = [dest]
+    os.remove(tmp)
+    o.setExpression('Placement', place); o.setExpression('Visibility', visible)
+    return o
+
+
+def images_du_document(doc):
+    """Retrouve les images et leur découpage dans les peaux déjà présentes."""
+    d = {}
+    for o in doc.Objects:
+        if o.TypeId == 'App::VRMLObject' and o.Name.startswith(PREF) and hasattr(o, 'Atlas') and o.Urls and os.path.exists(o.Urls[0]):
+            d[o.Name[len(PREF):]] = (o.Urls[0], json.loads(o.Atlas))
+    return d
+
+
+def habiller(doc, images=None, tol=0.06, progres=None):
+    doc.recompute()
+    images = dict(images_du_document(doc), **(images or {}))
+    if not images: raise RuntimeError("Aucune image de bois dans ce document.")
+    pr = Profil(doc); par, fic = doc.getObject('Parametres'), doc.getObject('Fiche_debit')
+    ens = doc.getObject('Tonneau'); grp = doc.getObject('Habillage')
+    if grp is None:
+        grp = doc.addObject('App::DocumentObjectGroup', 'Habillage'); grp.Label = 'Habillage chêne (texture)'; ens.addObject(grp)
+        for n, l in (('Habillage_douelles', 'Douelles texturées'), ('Habillage_fonds', 'Fonds texturés'), ('Habillage_cercles', 'Cercles texturés')):
+            g = doc.addObject('App::DocumentObjectGroup', n); g.Label = l; grp.addObject(g)
+    gd, gf, gc = (doc.getObject('Habillage_' + k) for k in ('douelles', 'fonds', 'cercles'))
+    # sauvegarde temporaire des images, au cas où un objet serait réécrit
+    tampon = tempfile.mkdtemp(); src = {}
+    for k, (ch, at) in images.items():
+        c = os.path.join(tampon, k + os.path.splitext(ch)[1]); shutil.copyfile(ch, c); src[k] = (c, at)
+    dou = sorted(k for k in src if k.startswith('D')); fon = sorted(k for k in src if k.startswith('F'))
+    faits = set(); vt = 'Etat_texture.vue_texture'
+    nb = int(round(float(par.nb_douelles)))
+    for i in range(1, nb + 1):
+        cle = 'D%02d' % i; ch, at = src[cle] if cle in src else src[dou[1 + (i * 7) % (len(dou) - 1)]]
+        o = doc.getObject('Douelle_%02d' % i)
+        poser(doc, PREF + cle, 'Douelle %02d (texture)' % i, gd, peau_douelle(local(o), pr, at, tol), renommer(ch, tampon, cle), BOIS, at, 'Douelle_%02d.Placement' % i, '%s*Fiche_debit.act_%02d == 1' % (vt, i)); faits.add(PREF + cle)
+        if progres: progres()
+    nf = int(round(float(par.nb_fond)))
+    for t, sens in (('H', 'haut'), ('B', 'bas')):
+        for i in range(1, nf + 1):
+            cle = 'F%s%d' % (t, i); ch, at = src[cle] if cle in src else src[fon[(i * 5 + (3 if t == 'B' else 0)) % len(fon)]]
+            y0, w = float(getattr(fic, 'fdeb_%d' % i)), float(getattr(fic, 'flarg_%d' % i))
+            poser(doc, PREF + cle, 'Fond %s, pièce %d (texture)' % (sens, i), gf, peau_fond(local(doc.getObject('Piece_fond_%d' % i)), pr, at, y0, w, tol), renommer(ch, tampon, cle), BOIS, at, 'Fond_%s_%d.Placement' % (sens, i), '%s*Fiche_debit.fact_%d == 1' % (vt, i)); faits.add(PREF + cle)
+            if progres: progres()
+    for al in ('talus', 'collet1', 'collet2', 'collet3', 'bouge'):
+        if float(getattr(par, al + '_larg')) <= 0: continue
+        ch, at = src.get('C' + al + '_haut') or src[[k for k in src if k.startswith('C')][0]]
+        pe = peau_cercle(local(doc.getObject('Cercle_%s_haut' % al)), pr, at)
+        for sens in ('haut', 'bas'):
+            cle = 'C%s_%s' % (al, sens)
+            poser(doc, PREF + cle, 'Cercle de %s, %s (texture)' % (al.replace('collet', 'collet '), sens), gc, pe, renommer(ch, tampon, cle), ACIER, at, 'Cercle_%s_%s.Placement' % (al, sens), '%s*(Parametres.%s_larg > 0 ? 1 : 0) == 1' % (vt, al), True, (0.16, 0.16, 0.17)); faits.add(PREF + cle)
+    ch, at = src.get('Bonde') or src[dou[0]]
+    poser(doc, PREF + 'Bonde', 'Bonde (texture)', gd, peau_bonde(local(doc.getObject('Bonde')), pr, at), renommer(ch, tampon, 'Bonde'), BOIS, at, 'Bonde.Placement', vt + ' == 1'); faits.add(PREF + 'Bonde')
+    # peaux devenues inutiles (moins de douelles, cercle retiré) : gardées masquées, leurs images resservent
+    for o in doc.Objects:
+        if o.TypeId == 'App::VRMLObject' and o.Name.startswith(PREF) and o.Name not in faits: o.setExpression('Visibility', None); o.Visibility = False
+    e = doc.getObject('Etat_texture'); e.set(e.getCellFromAlias('empreinte_texture'), repr(float(e.empreinte)))
+    doc.recompute(); shutil.rmtree(tampon, ignore_errors=True)
+    return len(faits)
+
+
+def renommer(ch, dossier, cle):
+    c = os.path.join(dossier, 'pose', cle + os.path.splitext(ch)[1]); os.makedirs(os.path.dirname(c), exist_ok=True); shutil.copyfile(ch, c); return c
+
+
+if __name__ == '__main__' and App.GuiUp and App.ActiveDocument and App.ActiveDocument.getObject('Etat_texture'):
+    import FreeCADGui as Gui
+    _d = App.ActiveDocument
+    _n = int(round(float(_d.Parametres.nb_douelles))) + 2 * int(round(float(_d.Parametres.nb_fond)))
+    try: _p = App.Base.ProgressIndicator(); _p.start('Pose de la texture de chêne…', _n)
+    except Exception: _p = None
+    _d.openTransaction('Habiller le tonneau')
+    try: n = habiller(_d, progres=_p.next if _p else None)
+    finally:
+        _d.commitTransaction()
+        if _p: _p.stop()
+    App.Console.PrintMessage('Tonneau : %d pièces habillées.\n' % n)
