@@ -1,5 +1,7 @@
 # Manche de nomi, forme Ouchi (大内) : modèle FreeCAD paramétrique
 
+**[English summary](#english-summary)**
+
 Manche de ciseau japonais à frapper, repris de ceux de la marque Ouchi : bois tourné (柄), virole conique
 (口金), frette martelée (桂) et logement de la soie, carré de section constante puis pyramide à quatre pans. Les 13 largeurs
 courantes, de 3 à 54 mm, sont préréglées et toutes les cotes se changent dans un tableau. Le bois porte au
@@ -38,6 +40,21 @@ choix une texture de cassia du Siam (tagayasan, 鉄刀木) ou de chêne clair, e
 
 La texture suit toute seule les 13 largeurs. Après une cote modifiée ou une largeur libre, le bois passe en
 couleur unie : lancer `Habiller_manche.FCMacro` (menu Macro) pour refaire la texture sur la nouvelle forme.
+
+### Entrer la soie de son ciseau
+
+Chaque soie est différente : la mesurer avant de percer, puis entrer ses cotes dans la feuille « Cotes », colonne
+« Ma valeur ».
+
+| Case | Cote de la soie |
+|---|---|
+| `C15` | Côté du carré |
+| `C16` | Longueur du carré, sans la pointe |
+| `C17` | Hauteur de la pointe ; 0 = la moitié du côté |
+
+Ces valeurs restent en place quand on change de largeur. Pour garder les cotes de chaque ciseau, modifier plutôt le
+tableau du bas, colonnes `L` (côté) et `M` (longueur), à la ligne de sa largeur. Si `B35` affiche « soie trop large pour
+la virole », les angles du carré toucheraient la virole.
 
 ## Ce que valent les cotes
 
@@ -116,3 +133,48 @@ rayons et les couleurs de `Manche_Chene_Octogonal`. Pour recalculer les images (
 - Soie carrée et sa longueur, épaisseur de la virole, pose de la frette, 2 mm de dépassement : [blog d'un charpentier](https://amou.hatenadiary.jp/entry/2018/11/21/163713)
 - Côté du carré de la soie : [Tenmoku](https://tenmoku0701.myshopify.com/blogs/some-trivial-small-talk/komi-the-connection-between-the-blade-and-the-wooden-handle-of-the-japanese-chisel)
 - Aspect du tagayasan : [Mokuzaikan](https://mokuzaikan.com/item/tagayasan/)
+
+## English summary
+
+This is a parametric FreeCAD model of a striking handle for Japanese bench chisels (*oire nomi*), shaped like those of
+Ouchi (大内). It has a turned handle (柄), a conical ferrule (口金), a hammered hoop (桂) and a mortise for a square tang
+that ends in a four-sided pyramid. There are 13 preset widths, from 3 to 54 mm, and two computed wood textures: tagayasan
+(鉄刀木, Siamese cassia) and light oak. It was built and tested with FreeCAD 26.3 and needs no add-on. The `STEP/` folder
+holds one file per width for other software.
+
+Open `Manche_Nomi_Ouchi.FCStd`. The labels are in French:
+
+| In the model | What it does |
+|---|---|
+| « Réglages » > Largeur | Chisel width; « Autre » uses the value in Largeur_libre |
+| « Réglages » > Definition | Texture size: Ultra (8K), or Légère (2K) if the display is slow |
+| « Affichage » > Essence | Wood: Cassia du Siam (tagayasan) or Chêne clair (light oak) |
+| « Affichage » > Rendu | « Solides seuls » hides the texture |
+| « Affichage » > Eclatement, Montrer_la_soie | Exploded view from 0 to 100; shows the tang |
+| Sheet « Cotes », column « Ma valeur » | Your own value for a dimension; 0 goes back to the table |
+
+After you change a dimension, the wood turns to a plain colour. Run `Habiller_manche.FCMacro` from the Macro menu to
+rebuild the texture.
+
+**Every tang is different, so measure yours before you drill.** Then enter its size in the sheet « Cotes »:
+
+| Cell | Tang dimension |
+|---|---|
+| `C15` | Side of the square |
+| `C16` | Length of the square part, without the tip |
+| `C17` | Height of the pyramid; 0 = half the side |
+
+These values stay in place when you switch to another width. To keep the sizes of each chisel, change the table at the
+bottom instead: columns `L` (side) and `M` (length), on the row of that width. If `B35` reads « soie trop large pour la
+virole », the corners of the square would hit the ferrule.
+
+Where the dimensions come from:
+
+- **Handle, ferrule and hoop:** measured on shop photos of two Ouchi sets, to about ± 0.5 mm. The 21 and 27 mm sizes are
+  interpolated; 45 and 54 mm are extrapolated.
+- **Tang:** taken from photos of other chisels, because no Ouchi tang could be measured.
+- **Cove behind the ferrule:** a personal choice, like the thin rear edge of the ferrule that goes with it.
+- **End of the handle:** it stands 2 mm above the hoop, as it does once the hoop has been set. Set `B26` to 0 to get the
+  handle as delivered.
+
+No handle has been made from this model yet. The pictures are renders and FreeCAD screenshots, not photos.
