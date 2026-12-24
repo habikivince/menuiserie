@@ -47,6 +47,8 @@ automatiques de FreeCAD (`.FCBak`) ne sont pas publiées.
 Sauf mention contraire, les modèles, plans et scripts de ce dépôt sont publiés sous
 licence **Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International
 (CC BY-SA 4.0)** : voir `LICENSE`.
+La mention « All rights reserved », que FreeCAD inscrit par défaut dans les propriétés des fichiers
+`.FCStd`, ne compte pas comme une mention contraire : ces fichiers sont bien sous CC BY-SA 4.0.
 Cette licence ne couvre que mon propre travail de modélisation. Les objets reconstruits
 d'après le travail d'autres créateurs restent leur création : les sources sont citées ci-dessus.
 Les noms de marques sont cités à titre descriptif.
