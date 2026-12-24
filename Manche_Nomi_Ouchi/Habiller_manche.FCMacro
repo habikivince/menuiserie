@@ -1,0 +1,112 @@
+# -*- coding: utf-8 -*-
+"""Habille le manche de nomi (forme Ouchi) : pose les textures ultra haute définition sur le bois.
+
+Les 13 largeurs standard sont déjà habillées dans le modèle et suivent « Réglages > Largeur » toutes seules.
+Cette macro ne sert que pour une forme sur mesure : largeur libre ou cote modifiée dans la feuille « Cotes ».
+Elle recalcule alors la peau texturée d'après les cotes du moment.  Menu Macro > Macros > Exécuter, modèle ouvert.
+"""
+import math, os
+import FreeCAD as App
+
+ESSENCES = (('T', 'tagayasan', 'cassia du Siam (鉄刀木)'), ('C', 'chene_clair', 'chêne clair'))
+IMAGES = ('fil', 'bout', 'avant', 'tenon', 'logement')
+QUALITES = (('u', '.jpg'), ('l', '_leger.jpg'))          # « Ultra (8K) », « Légère (2K) »
+N = 144                                                    # facettes autour de l'axe
+# repère des images (voir textures/generer_textures.py) : manche de référence de 24 mm, longueur 115 mm
+X_FIL, X_TENON, LOG_REF, COTE_COUPE, R_TALON, R_AVANT, L_REF = (15., 115.), (0., 25.), (29.2, 45.), 28., 9.75, 10.25, 115.
+
+
+def cotes(doc):
+    """cotes du moment, lues dans les feuilles « Cotes » et « Calculs » (mm)"""
+    c, k = doc.Cotes, doc.Calculs; f = lambda s, a: float(getattr(s, a))
+    return dict(L=f(c, 'long_totale'), Lv=f(c, 'virole_long'), retrait=f(c, 'retrait'), r_bois=f(c, 'bois_d_av') / 2, r_talon=f(c, 'bois_d_talon') / 2,
+                **{a: f(k, a) for a in ('r_tenon_av', 'r_tenon_ar', 'x_bois', 'x_ventre', 'r_max', 'x_frette', 'log_cote', 'log_droite', 'log_bout')})
+
+
+def surfaces(q):
+    """surface du bois en grilles de points : [(image, [rangées de (point, normale, uv)])], normales vers l'extérieur"""
+    tours = [(i / N, math.cos(2 * math.pi * i / N), math.sin(2 * math.pi * i / N)) for i in range(N + 1)]
+    def tourne(rangs, plan=None):
+        """rangs = [(x, r, nx, nr, v)] ; plan = échelle de la coupe, sinon déroulé"""
+        G = []
+        for x, r, nx, nr, v in rangs:
+            G.append([((x, r * c, r * s), (nx, nr * c, nr * s), (.5 + r * c * plan / COTE_COUPE, .5 + r * s * plan / COTE_COUPE) if plan else (u, v)) for u, c, s in tours])
+        return G
+    S = []; lin = lambda a, b, n: [a + (b - a) * i / n for i in range(n + 1)]
+    vf = lambda x: (x * L_REF / q['L'] - X_FIL[0]) / (X_FIL[1] - X_FIL[0])
+    # galbe : deux arcs tangents au ventre, puis portée de la frette
+    rangs = []
+    for xe, re, sens in ((q['x_bois'], q['r_bois'], 0), (q['x_frette'], q['r_talon'], 1)):
+        d, h = abs(xe - q['x_ventre']), q['r_max'] - re; R = (d * d + h * h) / (2 * h); cy = q['r_max'] - R
+        xs = lin(xe, q['x_ventre'], 14) if not sens else lin(q['x_ventre'], xe, 22)[1:]
+        for x in xs: r = cy + math.sqrt(R * R - (x - q['x_ventre']) ** 2); rangs.append((x, r, (x - q['x_ventre']) / R, (r - cy) / R, vf(x)))
+    S.append(('fil', tourne(rangs)))
+    S.append(('fil', tourne([(x, q['r_talon'], 0, 1, vf(x)) for x in lin(q['x_frette'], q['L'], 3)])))
+    # bout à angle vif : coupe en travers, mise à l'échelle du talon
+    S.append(('bout', tourne([(q['L'], r, 1, 0, 0) for r in lin(q['r_talon'], 0, 2)], R_TALON / q['r_talon'])))
+    # épaulement : congé creux tangent à la pente du tenon, puis face avant du tenon
+    k = R_AVANT / q['r_bois']; b = math.atan2(q['r_tenon_ar'] - q['r_tenon_av'], q['Lv'] - q['retrait']); a, h = q['x_bois'] - q['Lv'], q['r_bois'] - q['r_tenon_ar']
+    R0 = (a * a + h * h) / (2 * (h * math.cos(b) - a * math.sin(b))); cx, cr = q['Lv'] - R0 * math.sin(b), q['r_tenon_ar'] + R0 * math.cos(b)
+    t0, t1 = math.atan2(q['r_tenon_ar'] - cr, q['Lv'] - cx), math.atan2(q['r_bois'] - cr, q['x_bois'] - cx)
+    S.append(('avant', tourne([(cx + R0 * math.cos(t), cr + R0 * math.sin(t), -math.cos(t), -math.sin(t), 0) for t in lin(t0, t1, 10)], k)))
+    a = q['log_cote'] / 2; trou = [((q['retrait'], c * a / max(abs(c), abs(s)), s * a / max(abs(c), abs(s))), (-1, 0, 0)) for u, c, s in tours]
+    bord = [((q['retrait'], c * q['r_tenon_av'], s * q['r_tenon_av']), (-1, 0, 0)) for u, c, s in tours]
+    S.append(('avant', [[(p, m, (.5 + p[1] * k / COTE_COUPE, .5 + p[2] * k / COTE_COUPE)) for p, m in rang] for rang in (trou, bord)]))
+    # tenon conique, caché par la virole
+    dx, dr = q['Lv'] - q['retrait'], q['r_tenon_ar'] - q['r_tenon_av']; n = math.hypot(dx, dr)
+    S.append(('tenon', tourne([(q['retrait'] + dx * t, q['r_tenon_av'] + dr * t, -dr / n, dx / n, (q['retrait'] + dx * t) / X_TENON[1]) for t in (0, .5, 1)])))
+    # logement de la soie : quatre parois, puis quatre pans de pyramide
+    for m, (cy, cz, ty, tz) in enumerate(((1, 0, 0, 1), (0, 1, -1, 0), (-1, 0, 0, -1), (0, -1, 1, 0))):
+        for (x0, a0), (x1, a1) in (((q['retrait'], a), (q['log_droite'], a)), ((q['log_droite'], a), (q['log_bout'], 0.))):
+            nx, nr = (a1 - a0), -(x1 - x0); n = math.hypot(nx, nr); G = []
+            for x, h in [(x0 + (x1 - x0) * t / 4, a0 + (a1 - a0) * t / 4) for t in range(5)]:
+                G.append([((x, cy * h + ty * h * f, cz * h + tz * h * f), (nx / n, cy * nr / n, cz * nr / n), ((m + (f + 1) / 2) / 4, x / q['log_bout'] * LOG_REF[0] / LOG_REF[1])) for f in lin(-1, 1, 6)])
+            S.append(('logement', G))
+    return S
+
+
+def fichier_peau(q, essence, suffixe, titre):
+    """texte Open Inventor : une grille par surface, l'image citée par son nom"""
+    t = ['#Inventor V2.1 ascii', '# Manche de nomi, forme Ouchi : peau texturee ' + titre, 'Separator {', ' Complexity { textureQuality 1 }',
+         ' ShapeHints { vertexOrdering UNKNOWN_ORDERING shapeType UNKNOWN_SHAPE_TYPE }',
+         ' Material { ambientColor .3 .3 .3 diffuseColor .92 .92 .92 emissiveColor .12 .12 .12 specularColor .55 .55 .55 shininess .34 }']
+    S = surfaces(q); g = lambda v: ('%.4f' % v).rstrip('0').rstrip('.') if abs(v) > 5e-5 else '0'
+    for im in IMAGES:
+        t.append(' Separator { VRMLImageTexture { url "%s_%s%s" repeatS TRUE repeatT FALSE }' % (essence, im, suffixe))
+        for nom, G in S:
+            if nom != im: continue
+            P = [p for rang in G for p in rang]
+            t.append('  Separator { Coordinate3 { point [' + ','.join(' '.join(g(v) for v in p[0]) for p in P) + '] }')
+            t.append('   Normal { vector [' + ','.join(' '.join(g(v) for v in p[1]) for p in P) + '] }')
+            t.append('   TextureCoordinate2 { point [' + ','.join('%.5f %.5f' % p[2] for p in P) + '] }')
+            t.append('   QuadMesh { verticesPerColumn %d verticesPerRow %d } }' % (len(G), len(G[0])))
+        t.append(' }')
+    return '\n'.join(t + ['}', ''])
+
+
+def ecrire_peaux(doc, numero, titre):
+    """écrit les fichiers de peau (deux essences, deux définitions) pour les cotes du moment"""
+    q = cotes(doc)
+    for code, essence, _ in ESSENCES:
+        rep = os.path.join(doc.TransientDir, 'Peau_' + code); os.makedirs(rep, exist_ok=True)
+        for lettre, suffixe in QUALITES:
+            with open(os.path.join(rep, '%s%d.iv' % (lettre, numero)), 'w', encoding='ascii') as f: f.write(fichier_peau(q, essence, suffixe, titre))
+
+
+def habiller(doc):
+    """peau sur mesure : numéro 13, empreinte des cotes mémorisée dans la feuille « Calculs »"""
+    if doc is None or not doc.getObject('Peau_T'): raise RuntimeError('Ouvrez d\'abord le modèle « Manche_Nomi_Ouchi ».')
+    doc.recompute()
+    if float(doc.Calculs.num_peau) < 13: return 'Largeur standard, cotes d\'origine : la texture suit déjà toute seule, il n\'y a rien à faire.'
+    ecrire_peaux(doc, 13, 'sur mesure'); doc.Calculs.set('emp_perso', repr(float(doc.Calculs.empreinte)))
+    doc.Peau_T.touch(); doc.Peau_C.touch(); doc.recompute()
+    return 'Texture refaite pour les cotes du moment (Ø au ventre %.1f mm, longueur %.1f mm).' % (2 * doc.Calculs.r_max, doc.Cotes.long_totale)
+
+
+if __name__ == '__main__' and not globals().get('MODULE'):
+    try: message = habiller(App.ActiveDocument)
+    except Exception as e: message = 'Habillage impossible : %s' % e
+    App.Console.PrintMessage(message + '\n')
+    if App.GuiUp:
+        from PySide import QtWidgets
+        QtWidgets.QMessageBox.information(None, 'Habiller le manche', message)
