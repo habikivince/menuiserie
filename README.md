@@ -8,10 +8,11 @@ Projets de menuiserie, d'outillage et de fabrication modélisés dans FreeCAD
 ### Assemblages japonais
 | Dossier | Contenu |
 |---|---|
-| `Kanawa_Tsugi/` | Enture en trait de Jupiter japonaise (*kanawa tsugi*), plusieurs sections de poutre |
-| `Kawai_Tsugite/` | Assemblage *kawai tsugite* |
-| `Nejire_Kumi_Tsugi/` | Queue d'aronde tordue (*nejire kumi tsugi* / *nejiri arigata*) |
-| `Sunrise_Dovetail/` | Queue d'aronde « sunrise » |
+| `Kawai_Tsugite/` | *Kawai tsugite* (河合継手) : deux pièces identiques qui s'assemblent bout à bout ou à angle droit, dans trois positions. Modèle paramétrique, quatre tailles, gabarit de traçage à plier autour de la barre, STEP et pièce à imprimer |
+| `Kanawa_Tsugi/` | *Kanawa tsugi* (金輪継ぎ), enture de poutre à clé, cousine du trait de Jupiter. Modèle paramétrique de sept entures, du carré de 50 mm à la poutre de 120 × 300 mm, relevées dans des vidéos ou tirées de documents ; épures cotées et STEP |
+| `Nejire_Kumi_Tsugi/` | Queues d'aronde tordues (*nejire kumi tsugi*, *nejiri arigata*). Modèle paramétrique, trois tracés relevés dans des vidéos et un tracé libre ; gabarits à l'échelle 1 et STEP |
+| `Sunrise_Dovetail/` | Queues d'aronde en rayons de soleil de Theo Cook : ses quatre tracés publiés et son soleil inversé (« toughest »). Modèle paramétrique, gabarits à l'échelle 1 et STEP |
+| `Outils_assemblages/` | Scripts communs à ces quatre dossiers : construction, contrôles, feuilles de traçage et rendus |
 
 ### Outils japonais
 | Dossier | Contenu |
